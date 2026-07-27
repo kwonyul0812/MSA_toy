@@ -1,0 +1,612 @@
+2026-07-14 12:27:11.543.main> INFO  T[] U[] M[] - Starting ClrApplication on I-Y-KWON-D1 with PID 24596 (C:\Source\study\msa-toy\clr-service\build\classes\java\main started by y.kwon in C:\Source\study\msa-toy\clr-service)
+2026-07-14 12:27:11.543.main> INFO  T[] U[] M[] - The following profiles are active: base
+2026-07-14 12:27:12.665.main> INFO  T[] U[] M[] - Multiple Spring Data modules found, entering strict repository configuration mode!
+2026-07-14 12:27:12.665.main> INFO  T[] U[] M[] - Bootstrapping Spring Data repositories in DEFAULT mode.
+2026-07-14 12:27:12.792.main> INFO  T[] U[] M[] - Finished Spring Data repository scanning in 127ms. Found 1 repository interfaces.
+2026-07-14 12:27:12.807.main> INFO  T[] U[] M[] - Multiple Spring Data modules found, entering strict repository configuration mode!
+2026-07-14 12:27:12.807.main> INFO  T[] U[] M[] - Bootstrapping Spring Data repositories in DEFAULT mode.
+2026-07-14 12:27:12.807.main> INFO  T[] U[] M[] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.example.clr.entity.GradleModuleRepository.
+2026-07-14 12:27:12.823.main> INFO  T[] U[] M[] - Finished Spring Data repository scanning in 16ms. Found 0 repository interfaces.
+2026-07-14 12:27:13.172.main> INFO  T[] U[] M[] - Bean 'org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration' of type [org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration$$EnhancerBySpringCGLIB$$92cf3749] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-07-14 12:27:13.902.main> WARN  T[] U[] M[] - UT026010: Buffer pool was not set on WebSocketDeploymentInfo, the default pool will be used
+2026-07-14 12:27:13.918.main> INFO  T[] U[] M[] - Initializing Spring embedded WebApplicationContext
+2026-07-14 12:27:13.918.main> INFO  T[] U[] M[] - Root WebApplicationContext: initialization completed in 2333 ms
+2026-07-14 12:27:14.483.main> INFO  T[] U[] M[] - HikariPool-1 - Starting...
+2026-07-14 12:27:15.132.main> INFO  T[] U[] M[] - HikariPool-1 - Start completed.
+2026-07-14 12:27:15.181.main> INFO  T[] U[] M[] - HHH000204: Processing PersistenceUnitInfo [
+	name: default
+	...]
+2026-07-14 12:27:15.229.main> INFO  T[] U[] M[] - HHH000412: Hibernate Core {5.3.11.Final}
+2026-07-14 12:27:15.229.main> INFO  T[] U[] M[] - HHH000206: hibernate.properties not found
+2026-07-14 12:27:15.367.main> INFO  T[] U[] M[] - HCANN000001: Hibernate Commons Annotations {5.0.4.Final}
+2026-07-14 12:27:15.529.main> INFO  T[] U[] M[] - HHH000400: Using dialect: org.hibernate.dialect.Oracle12cDialect
+2026-07-14 12:27:15.669.main> INFO  T[] U[] M[] - HHH000270: Type registration [byte[]] overrides previous : org.hibernate.type.BinaryType@5db04bd2
+2026-07-14 12:27:15.669.main> INFO  T[] U[] M[] - HHH000270: Type registration [[B] overrides previous : org.hibernate.type.BinaryType@5db04bd2
+2026-07-14 12:27:15.669.main> INFO  T[] U[] M[] - HHH000270: Type registration [Byte[]] overrides previous : org.hibernate.type.WrapperBinaryType@43df1377
+2026-07-14 12:27:15.669.main> INFO  T[] U[] M[] - HHH000270: Type registration [[Ljava.lang.Byte;] overrides previous : org.hibernate.type.WrapperBinaryType@43df1377
+2026-07-14 12:27:16.259.main> INFO  T[] U[] M[] - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-14 12:27:16.724.main> WARN  T[] U[] M[] - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-07-14 12:27:16.838.main> INFO  T[] U[] M[] - Exposing 2 endpoint(s) beneath base path ''
+2026-07-14 12:27:16.949.main> INFO  T[] U[] M[] - Initializing ExecutorService 'apiGatewayRequestExecutor'
+2026-07-14 12:27:17.152.main> INFO  T[] U[] M[] - Loaded masking rules >> 
+body {}, 
+header {}, 
+query param {}, 
+url path {},
+list{}
+2026-07-14 12:27:17.167.main> INFO  T[] U[] M[] - Mapped URL path [/v2/api-docs] onto method [public org.springframework.http.ResponseEntity<springfox.documentation.spring.web.json.Json> springfox.documentation.swagger2.web.Swagger2Controller.getDocumentation(java.lang.String,javax.servlet.http.HttpServletRequest)]
+2026-07-14 12:27:18.087.main> INFO  T[] U[] M[] - Context refreshed
+2026-07-14 12:27:18.113.main> INFO  T[] U[] M[] - Found 1 custom documentation plugin(s)
+2026-07-14 12:27:18.152.main> INFO  T[] U[] M[] - Scanning for api listing references
+2026-07-14 12:27:18.336.main> INFO  T[] U[] M[] - Generating unique operation named: handleUsingGET_1
+2026-07-14 12:27:18.338.main> INFO  T[] U[] M[] - Generating unique operation named: handleUsingGET_2
+2026-07-14 12:27:18.351.main> INFO  T[] U[] M[] - Attempting to connect to: [localhost:5672]
+2026-07-14 12:27:18.443.main> INFO  T[] U[] M[] - Created new connection: rabbitConnectionFactory#60743cdb:0/SimpleConnection@274b0c2a [delegate=amqp://guest@127.0.0.1:5672/, localPort= 60755]
+2026-07-14 12:27:18.486.org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-1> WARN  T[] U[] M[] - Failed to declare queue: payment.queue
+2026-07-14 12:27:18.488.org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-1> WARN  T[] U[] M[] - Queue declaration failed; retries left=3
+org.springframework.amqp.rabbit.listener.BlockingQueueConsumer$DeclarationException: Failed to declare queue(s):[payment.queue]
+	at org.springframework.amqp.rabbit.listener.BlockingQueueConsumer.attemptPassiveDeclarations(BlockingQueueConsumer.java:711)
+	at org.springframework.amqp.rabbit.listener.BlockingQueueConsumer.passiveDeclarations(BlockingQueueConsumer.java:595)
+	at org.springframework.amqp.rabbit.listener.BlockingQueueConsumer.start(BlockingQueueConsumer.java:582)
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer$AsyncMessageProcessingConsumer.initialize(SimpleMessageListenerContainer.java:1196)
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer$AsyncMessageProcessingConsumer.run(SimpleMessageListenerContainer.java:1041)
+	at java.lang.Thread.run(Thread.java:748)
+Caused by: java.io.IOException: null
+	at com.rabbitmq.client.impl.AMQChannel.wrap(AMQChannel.java:126)
+	at com.rabbitmq.client.impl.AMQChannel.wrap(AMQChannel.java:122)
+	at com.rabbitmq.client.impl.AMQChannel.exnWrappingRpc(AMQChannel.java:144)
+	at com.rabbitmq.client.impl.ChannelN.queueDeclarePassive(ChannelN.java:1006)
+	at com.rabbitmq.client.impl.ChannelN.queueDeclarePassive(ChannelN.java:52)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.springframework.amqp.rabbit.connection.CachingConnectionFactory$CachedChannelInvocationHandler.invoke(CachingConnectionFactory.java:1140)
+	at com.sun.proxy.$Proxy161.queueDeclarePassive(Unknown Source)
+	at org.springframework.amqp.rabbit.listener.BlockingQueueConsumer.attemptPassiveDeclarations(BlockingQueueConsumer.java:690)
+	... 5 common frames omitted
+Caused by: com.rabbitmq.client.ShutdownSignalException: channel error; protocol method: #method<channel.close>(reply-code=404, reply-text=NOT_FOUND - no queue 'payment.queue' in vhost '/', class-id=50, method-id=10)
+	at com.rabbitmq.utility.ValueOrException.getValue(ValueOrException.java:66)
+	at com.rabbitmq.utility.BlockingValueOrException.uninterruptibleGetValue(BlockingValueOrException.java:36)
+	at com.rabbitmq.client.impl.AMQChannel$BlockingRpcContinuation.getReply(AMQChannel.java:494)
+	at com.rabbitmq.client.impl.AMQChannel.privateRpc(AMQChannel.java:288)
+	at com.rabbitmq.client.impl.AMQChannel.exnWrappingRpc(AMQChannel.java:138)
+	... 14 common frames omitted
+Caused by: com.rabbitmq.client.ShutdownSignalException: channel error; protocol method: #method<channel.close>(reply-code=404, reply-text=NOT_FOUND - no queue 'payment.queue' in vhost '/', class-id=50, method-id=10)
+	at com.rabbitmq.client.impl.ChannelN.asyncShutdown(ChannelN.java:516)
+	at com.rabbitmq.client.impl.ChannelN.processAsync(ChannelN.java:346)
+	at com.rabbitmq.client.impl.AMQChannel.handleCompleteInboundCommand(AMQChannel.java:178)
+	at com.rabbitmq.client.impl.AMQChannel.handleFrame(AMQChannel.java:111)
+	at com.rabbitmq.client.impl.AMQConnection.readFrame(AMQConnection.java:670)
+	at com.rabbitmq.client.impl.AMQConnection.access$300(AMQConnection.java:48)
+	at com.rabbitmq.client.impl.AMQConnection$MainLoop.run(AMQConnection.java:597)
+	... 1 common frames omitted
+2026-07-14 12:27:23.500.org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-1> WARN  T[] U[] M[] - Failed to declare queue: payment.queue
+2026-07-14 12:27:23.501.org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-1> WARN  T[] U[] M[] - Queue declaration failed; retries left=2
+org.springframework.amqp.rabbit.listener.BlockingQueueConsumer$DeclarationException: Failed to declare queue(s):[payment.queue]
+	at org.springframework.amqp.rabbit.listener.BlockingQueueConsumer.attemptPassiveDeclarations(BlockingQueueConsumer.java:711)
+	at org.springframework.amqp.rabbit.listener.BlockingQueueConsumer.passiveDeclarations(BlockingQueueConsumer.java:595)
+	at org.springframework.amqp.rabbit.listener.BlockingQueueConsumer.start(BlockingQueueConsumer.java:582)
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer$AsyncMessageProcessingConsumer.initialize(SimpleMessageListenerContainer.java:1196)
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer$AsyncMessageProcessingConsumer.run(SimpleMessageListenerContainer.java:1041)
+	at java.lang.Thread.run(Thread.java:748)
+Caused by: java.io.IOException: null
+	at com.rabbitmq.client.impl.AMQChannel.wrap(AMQChannel.java:126)
+	at com.rabbitmq.client.impl.AMQChannel.wrap(AMQChannel.java:122)
+	at com.rabbitmq.client.impl.AMQChannel.exnWrappingRpc(AMQChannel.java:144)
+	at com.rabbitmq.client.impl.ChannelN.queueDeclarePassive(ChannelN.java:1006)
+	at com.rabbitmq.client.impl.ChannelN.queueDeclarePassive(ChannelN.java:52)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.springframework.amqp.rabbit.connection.CachingConnectionFactory$CachedChannelInvocationHandler.invoke(CachingConnectionFactory.java:1140)
+	at com.sun.proxy.$Proxy161.queueDeclarePassive(Unknown Source)
+	at org.springframework.amqp.rabbit.listener.BlockingQueueConsumer.attemptPassiveDeclarations(BlockingQueueConsumer.java:690)
+	... 5 common frames omitted
+Caused by: com.rabbitmq.client.ShutdownSignalException: channel error; protocol method: #method<channel.close>(reply-code=404, reply-text=NOT_FOUND - no queue 'payment.queue' in vhost '/', class-id=50, method-id=10)
+	at com.rabbitmq.utility.ValueOrException.getValue(ValueOrException.java:66)
+	at com.rabbitmq.utility.BlockingValueOrException.uninterruptibleGetValue(BlockingValueOrException.java:36)
+	at com.rabbitmq.client.impl.AMQChannel$BlockingRpcContinuation.getReply(AMQChannel.java:494)
+	at com.rabbitmq.client.impl.AMQChannel.privateRpc(AMQChannel.java:288)
+	at com.rabbitmq.client.impl.AMQChannel.exnWrappingRpc(AMQChannel.java:138)
+	... 14 common frames omitted
+Caused by: com.rabbitmq.client.ShutdownSignalException: channel error; protocol method: #method<channel.close>(reply-code=404, reply-text=NOT_FOUND - no queue 'payment.queue' in vhost '/', class-id=50, method-id=10)
+	at com.rabbitmq.client.impl.ChannelN.asyncShutdown(ChannelN.java:516)
+	at com.rabbitmq.client.impl.ChannelN.processAsync(ChannelN.java:346)
+	at com.rabbitmq.client.impl.AMQChannel.handleCompleteInboundCommand(AMQChannel.java:178)
+	at com.rabbitmq.client.impl.AMQChannel.handleFrame(AMQChannel.java:111)
+	at com.rabbitmq.client.impl.AMQConnection.readFrame(AMQConnection.java:670)
+	at com.rabbitmq.client.impl.AMQConnection.access$300(AMQConnection.java:48)
+	at com.rabbitmq.client.impl.AMQConnection$MainLoop.run(AMQConnection.java:597)
+	... 1 common frames omitted
+2026-07-14 12:27:28.517.org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-1> WARN  T[] U[] M[] - Failed to declare queue: payment.queue
+2026-07-14 12:27:28.517.org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-1> WARN  T[] U[] M[] - Queue declaration failed; retries left=1
+org.springframework.amqp.rabbit.listener.BlockingQueueConsumer$DeclarationException: Failed to declare queue(s):[payment.queue]
+	at org.springframework.amqp.rabbit.listener.BlockingQueueConsumer.attemptPassiveDeclarations(BlockingQueueConsumer.java:711)
+	at org.springframework.amqp.rabbit.listener.BlockingQueueConsumer.passiveDeclarations(BlockingQueueConsumer.java:595)
+	at org.springframework.amqp.rabbit.listener.BlockingQueueConsumer.start(BlockingQueueConsumer.java:582)
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer$AsyncMessageProcessingConsumer.initialize(SimpleMessageListenerContainer.java:1196)
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer$AsyncMessageProcessingConsumer.run(SimpleMessageListenerContainer.java:1041)
+	at java.lang.Thread.run(Thread.java:748)
+Caused by: java.io.IOException: null
+	at com.rabbitmq.client.impl.AMQChannel.wrap(AMQChannel.java:126)
+	at com.rabbitmq.client.impl.AMQChannel.wrap(AMQChannel.java:122)
+	at com.rabbitmq.client.impl.AMQChannel.exnWrappingRpc(AMQChannel.java:144)
+	at com.rabbitmq.client.impl.ChannelN.queueDeclarePassive(ChannelN.java:1006)
+	at com.rabbitmq.client.impl.ChannelN.queueDeclarePassive(ChannelN.java:52)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.springframework.amqp.rabbit.connection.CachingConnectionFactory$CachedChannelInvocationHandler.invoke(CachingConnectionFactory.java:1140)
+	at com.sun.proxy.$Proxy161.queueDeclarePassive(Unknown Source)
+	at org.springframework.amqp.rabbit.listener.BlockingQueueConsumer.attemptPassiveDeclarations(BlockingQueueConsumer.java:690)
+	... 5 common frames omitted
+Caused by: com.rabbitmq.client.ShutdownSignalException: channel error; protocol method: #method<channel.close>(reply-code=404, reply-text=NOT_FOUND - no queue 'payment.queue' in vhost '/', class-id=50, method-id=10)
+	at com.rabbitmq.utility.ValueOrException.getValue(ValueOrException.java:66)
+	at com.rabbitmq.utility.BlockingValueOrException.uninterruptibleGetValue(BlockingValueOrException.java:36)
+	at com.rabbitmq.client.impl.AMQChannel$BlockingRpcContinuation.getReply(AMQChannel.java:494)
+	at com.rabbitmq.client.impl.AMQChannel.privateRpc(AMQChannel.java:288)
+	at com.rabbitmq.client.impl.AMQChannel.exnWrappingRpc(AMQChannel.java:138)
+	... 14 common frames omitted
+Caused by: com.rabbitmq.client.ShutdownSignalException: channel error; protocol method: #method<channel.close>(reply-code=404, reply-text=NOT_FOUND - no queue 'payment.queue' in vhost '/', class-id=50, method-id=10)
+	at com.rabbitmq.client.impl.ChannelN.asyncShutdown(ChannelN.java:516)
+	at com.rabbitmq.client.impl.ChannelN.processAsync(ChannelN.java:346)
+	at com.rabbitmq.client.impl.AMQChannel.handleCompleteInboundCommand(AMQChannel.java:178)
+	at com.rabbitmq.client.impl.AMQChannel.handleFrame(AMQChannel.java:111)
+	at com.rabbitmq.client.impl.AMQConnection.readFrame(AMQConnection.java:670)
+	at com.rabbitmq.client.impl.AMQConnection.access$300(AMQConnection.java:48)
+	at com.rabbitmq.client.impl.AMQConnection$MainLoop.run(AMQConnection.java:597)
+	... 1 common frames omitted
+2026-07-14 12:27:33.528.org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-1> WARN  T[] U[] M[] - Failed to declare queue: payment.queue
+2026-07-14 12:27:33.529.org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-1> ERROR T[] U[] M[] - Consumer received fatal=false exception on startup
+org.springframework.amqp.rabbit.listener.QueuesNotAvailableException: Cannot prepare queue for listener. Either the queue doesn't exist or the broker will not allow us to use it.
+	at org.springframework.amqp.rabbit.listener.BlockingQueueConsumer.handleDeclarationException(BlockingQueueConsumer.java:662)
+	at org.springframework.amqp.rabbit.listener.BlockingQueueConsumer.passiveDeclarations(BlockingQueueConsumer.java:602)
+	at org.springframework.amqp.rabbit.listener.BlockingQueueConsumer.start(BlockingQueueConsumer.java:582)
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer$AsyncMessageProcessingConsumer.initialize(SimpleMessageListenerContainer.java:1196)
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer$AsyncMessageProcessingConsumer.run(SimpleMessageListenerContainer.java:1041)
+	at java.lang.Thread.run(Thread.java:748)
+Caused by: org.springframework.amqp.rabbit.listener.BlockingQueueConsumer$DeclarationException: Failed to declare queue(s):[payment.queue]
+	at org.springframework.amqp.rabbit.listener.BlockingQueueConsumer.attemptPassiveDeclarations(BlockingQueueConsumer.java:711)
+	at org.springframework.amqp.rabbit.listener.BlockingQueueConsumer.passiveDeclarations(BlockingQueueConsumer.java:595)
+	... 4 common frames omitted
+Caused by: java.io.IOException: null
+	at com.rabbitmq.client.impl.AMQChannel.wrap(AMQChannel.java:126)
+	at com.rabbitmq.client.impl.AMQChannel.wrap(AMQChannel.java:122)
+	at com.rabbitmq.client.impl.AMQChannel.exnWrappingRpc(AMQChannel.java:144)
+	at com.rabbitmq.client.impl.ChannelN.queueDeclarePassive(ChannelN.java:1006)
+	at com.rabbitmq.client.impl.ChannelN.queueDeclarePassive(ChannelN.java:52)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.springframework.amqp.rabbit.connection.CachingConnectionFactory$CachedChannelInvocationHandler.invoke(CachingConnectionFactory.java:1140)
+	at com.sun.proxy.$Proxy161.queueDeclarePassive(Unknown Source)
+	at org.springframework.amqp.rabbit.listener.BlockingQueueConsumer.attemptPassiveDeclarations(BlockingQueueConsumer.java:690)
+	... 5 common frames omitted
+Caused by: com.rabbitmq.client.ShutdownSignalException: channel error; protocol method: #method<channel.close>(reply-code=404, reply-text=NOT_FOUND - no queue 'payment.queue' in vhost '/', class-id=50, method-id=10)
+	at com.rabbitmq.utility.ValueOrException.getValue(ValueOrException.java:66)
+	at com.rabbitmq.utility.BlockingValueOrException.uninterruptibleGetValue(BlockingValueOrException.java:36)
+	at com.rabbitmq.client.impl.AMQChannel$BlockingRpcContinuation.getReply(AMQChannel.java:494)
+	at com.rabbitmq.client.impl.AMQChannel.privateRpc(AMQChannel.java:288)
+	at com.rabbitmq.client.impl.AMQChannel.exnWrappingRpc(AMQChannel.java:138)
+	... 14 common frames omitted
+Caused by: com.rabbitmq.client.ShutdownSignalException: channel error; protocol method: #method<channel.close>(reply-code=404, reply-text=NOT_FOUND - no queue 'payment.queue' in vhost '/', class-id=50, method-id=10)
+	at com.rabbitmq.client.impl.ChannelN.asyncShutdown(ChannelN.java:516)
+	at com.rabbitmq.client.impl.ChannelN.processAsync(ChannelN.java:346)
+	at com.rabbitmq.client.impl.AMQChannel.handleCompleteInboundCommand(AMQChannel.java:178)
+	at com.rabbitmq.client.impl.AMQChannel.handleFrame(AMQChannel.java:111)
+	at com.rabbitmq.client.impl.AMQConnection.readFrame(AMQConnection.java:670)
+	at com.rabbitmq.client.impl.AMQConnection.access$300(AMQConnection.java:48)
+	at com.rabbitmq.client.impl.AMQConnection$MainLoop.run(AMQConnection.java:597)
+	... 1 common frames omitted
+2026-07-14 12:27:33.532.main> WARN  T[] U[] M[] - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'org.springframework.amqp.rabbit.config.internalRabbitListenerEndpointRegistry'; nested exception is org.springframework.amqp.AmqpIllegalStateException: Fatal exception on listener startup
+2026-07-14 12:27:33.536.org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-1> ERROR T[] U[] M[] - Stopping container from aborted consumer
+2026-07-14 12:27:33.536.org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-1> INFO  T[] U[] M[] - Waiting for workers to finish.
+2026-07-14 12:27:33.536.org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-1> INFO  T[] U[] M[] - Successfully waited for workers to finish.
+2026-07-14 12:27:33.539.main> INFO  T[] U[] M[] - Shutdown ignored - container is not active already
+2026-07-14 12:27:33.554.main> INFO  T[] U[] M[] - Shutting down ExecutorService 'apiGatewayRequestExecutor'
+2026-07-14 12:27:33.554.main> INFO  T[] U[] M[] - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-07-14 12:27:33.554.main> INFO  T[] U[] M[] - HikariPool-1 - Shutdown initiated...
+2026-07-14 12:27:33.584.main> INFO  T[] U[] M[] - HikariPool-1 - Shutdown completed.
+2026-07-14 12:27:33.595.main> INFO  T[] U[] M[] - 
+
+Error starting ApplicationContext. To display the conditions report re-run your application with 'debug' enabled.
+2026-07-14 12:27:33.601.main> ERROR T[] U[] M[] - Application run failed
+org.springframework.context.ApplicationContextException: Failed to start bean 'org.springframework.amqp.rabbit.config.internalRabbitListenerEndpointRegistry'; nested exception is org.springframework.amqp.AmqpIllegalStateException: Fatal exception on listener startup
+	at org.springframework.context.support.DefaultLifecycleProcessor.doStart(DefaultLifecycleProcessor.java:185)
+	at org.springframework.context.support.DefaultLifecycleProcessor.access$200(DefaultLifecycleProcessor.java:53)
+	at org.springframework.context.support.DefaultLifecycleProcessor$LifecycleGroup.start(DefaultLifecycleProcessor.java:360)
+	at org.springframework.context.support.DefaultLifecycleProcessor.startBeans(DefaultLifecycleProcessor.java:158)
+	at org.springframework.context.support.DefaultLifecycleProcessor.onRefresh(DefaultLifecycleProcessor.java:122)
+	at org.springframework.context.support.AbstractApplicationContext.finishRefresh(AbstractApplicationContext.java:893)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.finishRefresh(ServletWebServerApplicationContext.java:162)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:552)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:141)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:744)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:391)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:312)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1215)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1204)
+	at com.example.clr.ClrApplication.main(ClrApplication.java:10)
+Caused by: org.springframework.amqp.AmqpIllegalStateException: Fatal exception on listener startup
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer.waitForConsumersToStart(SimpleMessageListenerContainer.java:553)
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer.doStart(SimpleMessageListenerContainer.java:511)
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.start(AbstractMessageListenerContainer.java:1296)
+	at org.springframework.amqp.rabbit.listener.RabbitListenerEndpointRegistry.startIfNecessary(RabbitListenerEndpointRegistry.java:299)
+	at org.springframework.amqp.rabbit.listener.RabbitListenerEndpointRegistry.start(RabbitListenerEndpointRegistry.java:249)
+	at org.springframework.context.support.DefaultLifecycleProcessor.doStart(DefaultLifecycleProcessor.java:182)
+	... 14 common frames omitted
+Caused by: org.springframework.amqp.rabbit.listener.QueuesNotAvailableException: Cannot prepare queue for listener. Either the queue doesn't exist or the broker will not allow us to use it.
+	at org.springframework.amqp.rabbit.listener.BlockingQueueConsumer.handleDeclarationException(BlockingQueueConsumer.java:662)
+	at org.springframework.amqp.rabbit.listener.BlockingQueueConsumer.passiveDeclarations(BlockingQueueConsumer.java:602)
+	at org.springframework.amqp.rabbit.listener.BlockingQueueConsumer.start(BlockingQueueConsumer.java:582)
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer$AsyncMessageProcessingConsumer.initialize(SimpleMessageListenerContainer.java:1196)
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer$AsyncMessageProcessingConsumer.run(SimpleMessageListenerContainer.java:1041)
+	at java.lang.Thread.run(Thread.java:748)
+Caused by: org.springframework.amqp.rabbit.listener.BlockingQueueConsumer$DeclarationException: Failed to declare queue(s):[payment.queue]
+	at org.springframework.amqp.rabbit.listener.BlockingQueueConsumer.attemptPassiveDeclarations(BlockingQueueConsumer.java:711)
+	at org.springframework.amqp.rabbit.listener.BlockingQueueConsumer.passiveDeclarations(BlockingQueueConsumer.java:595)
+	... 4 common frames omitted
+Caused by: java.io.IOException: null
+	at com.rabbitmq.client.impl.AMQChannel.wrap(AMQChannel.java:126)
+	at com.rabbitmq.client.impl.AMQChannel.wrap(AMQChannel.java:122)
+	at com.rabbitmq.client.impl.AMQChannel.exnWrappingRpc(AMQChannel.java:144)
+	at com.rabbitmq.client.impl.ChannelN.queueDeclarePassive(ChannelN.java:1006)
+	at com.rabbitmq.client.impl.ChannelN.queueDeclarePassive(ChannelN.java:52)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.springframework.amqp.rabbit.connection.CachingConnectionFactory$CachedChannelInvocationHandler.invoke(CachingConnectionFactory.java:1140)
+	at com.sun.proxy.$Proxy161.queueDeclarePassive(Unknown Source)
+	at org.springframework.amqp.rabbit.listener.BlockingQueueConsumer.attemptPassiveDeclarations(BlockingQueueConsumer.java:690)
+	... 5 common frames omitted
+Caused by: com.rabbitmq.client.ShutdownSignalException: channel error; protocol method: #method<channel.close>(reply-code=404, reply-text=NOT_FOUND - no queue 'payment.queue' in vhost '/', class-id=50, method-id=10)
+	at com.rabbitmq.utility.ValueOrException.getValue(ValueOrException.java:66)
+	at com.rabbitmq.utility.BlockingValueOrException.uninterruptibleGetValue(BlockingValueOrException.java:36)
+	at com.rabbitmq.client.impl.AMQChannel$BlockingRpcContinuation.getReply(AMQChannel.java:494)
+	at com.rabbitmq.client.impl.AMQChannel.privateRpc(AMQChannel.java:288)
+	at com.rabbitmq.client.impl.AMQChannel.exnWrappingRpc(AMQChannel.java:138)
+	... 14 common frames omitted
+Caused by: com.rabbitmq.client.ShutdownSignalException: channel error; protocol method: #method<channel.close>(reply-code=404, reply-text=NOT_FOUND - no queue 'payment.queue' in vhost '/', class-id=50, method-id=10)
+	at com.rabbitmq.client.impl.ChannelN.asyncShutdown(ChannelN.java:516)
+	at com.rabbitmq.client.impl.ChannelN.processAsync(ChannelN.java:346)
+	at com.rabbitmq.client.impl.AMQChannel.handleCompleteInboundCommand(AMQChannel.java:178)
+	at com.rabbitmq.client.impl.AMQChannel.handleFrame(AMQChannel.java:111)
+	at com.rabbitmq.client.impl.AMQConnection.readFrame(AMQConnection.java:670)
+	at com.rabbitmq.client.impl.AMQConnection.access$300(AMQConnection.java:48)
+	at com.rabbitmq.client.impl.AMQConnection$MainLoop.run(AMQConnection.java:597)
+	... 1 common frames omitted
+2026-07-14 17:34:26.661.main> INFO  T[] U[] M[] - Starting ClrApplication on I-Y-KWON-D1 with PID 25496 (C:\Source\study\msa-toy\clr-service\build\classes\java\main started by y.kwon in C:\Source\study\msa-toy\clr-service)
+2026-07-14 17:34:26.663.main> INFO  T[] U[] M[] - The following profiles are active: base
+2026-07-14 17:34:27.625.main> INFO  T[] U[] M[] - Multiple Spring Data modules found, entering strict repository configuration mode!
+2026-07-14 17:34:27.625.main> INFO  T[] U[] M[] - Bootstrapping Spring Data repositories in DEFAULT mode.
+2026-07-14 17:34:27.754.main> INFO  T[] U[] M[] - Finished Spring Data repository scanning in 129ms. Found 1 repository interfaces.
+2026-07-14 17:34:27.759.main> INFO  T[] U[] M[] - Multiple Spring Data modules found, entering strict repository configuration mode!
+2026-07-14 17:34:27.764.main> INFO  T[] U[] M[] - Bootstrapping Spring Data repositories in DEFAULT mode.
+2026-07-14 17:34:27.778.main> INFO  T[] U[] M[] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.example.clr.entity.GradleModuleRepository.
+2026-07-14 17:34:27.778.main> INFO  T[] U[] M[] - Finished Spring Data repository scanning in 10ms. Found 0 repository interfaces.
+2026-07-14 17:34:28.130.main> INFO  T[] U[] M[] - Bean 'org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration' of type [org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration$$EnhancerBySpringCGLIB$$8a402f1b] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-07-14 17:34:28.889.main> WARN  T[] U[] M[] - UT026010: Buffer pool was not set on WebSocketDeploymentInfo, the default pool will be used
+2026-07-14 17:34:28.905.main> INFO  T[] U[] M[] - Initializing Spring embedded WebApplicationContext
+2026-07-14 17:34:28.905.main> INFO  T[] U[] M[] - Root WebApplicationContext: initialization completed in 2215 ms
+2026-07-14 17:34:29.462.main> INFO  T[] U[] M[] - HikariPool-1 - Starting...
+2026-07-14 17:34:30.121.main> INFO  T[] U[] M[] - HikariPool-1 - Start completed.
+2026-07-14 17:34:30.168.main> INFO  T[] U[] M[] - HHH000204: Processing PersistenceUnitInfo [
+	name: default
+	...]
+2026-07-14 17:34:30.215.main> INFO  T[] U[] M[] - HHH000412: Hibernate Core {5.3.11.Final}
+2026-07-14 17:34:30.215.main> INFO  T[] U[] M[] - HHH000206: hibernate.properties not found
+2026-07-14 17:34:30.352.main> INFO  T[] U[] M[] - HCANN000001: Hibernate Commons Annotations {5.0.4.Final}
+2026-07-14 17:34:30.531.main> INFO  T[] U[] M[] - HHH000400: Using dialect: org.hibernate.dialect.Oracle12cDialect
+2026-07-14 17:34:30.678.main> INFO  T[] U[] M[] - HHH000270: Type registration [byte[]] overrides previous : org.hibernate.type.BinaryType@1203d787
+2026-07-14 17:34:30.678.main> INFO  T[] U[] M[] - HHH000270: Type registration [[B] overrides previous : org.hibernate.type.BinaryType@1203d787
+2026-07-14 17:34:30.679.main> INFO  T[] U[] M[] - HHH000270: Type registration [Byte[]] overrides previous : org.hibernate.type.WrapperBinaryType@443dae2
+2026-07-14 17:34:30.679.main> INFO  T[] U[] M[] - HHH000270: Type registration [[Ljava.lang.Byte;] overrides previous : org.hibernate.type.WrapperBinaryType@443dae2
+2026-07-14 17:34:31.218.main> INFO  T[] U[] M[] - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-14 17:34:31.682.main> WARN  T[] U[] M[] - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-07-14 17:34:31.788.main> INFO  T[] U[] M[] - Exposing 2 endpoint(s) beneath base path ''
+2026-07-14 17:34:31.892.main> INFO  T[] U[] M[] - Initializing ExecutorService 'apiGatewayRequestExecutor'
+2026-07-14 17:34:32.082.main> INFO  T[] U[] M[] - Loaded masking rules >> 
+body {}, 
+header {}, 
+query param {}, 
+url path {},
+list{}
+2026-07-14 17:34:32.100.main> INFO  T[] U[] M[] - Mapped URL path [/v2/api-docs] onto method [public org.springframework.http.ResponseEntity<springfox.documentation.spring.web.json.Json> springfox.documentation.swagger2.web.Swagger2Controller.getDocumentation(java.lang.String,javax.servlet.http.HttpServletRequest)]
+2026-07-14 17:34:32.963.main> INFO  T[] U[] M[] - Context refreshed
+2026-07-14 17:34:32.987.main> INFO  T[] U[] M[] - Found 1 custom documentation plugin(s)
+2026-07-14 17:34:33.019.main> INFO  T[] U[] M[] - Scanning for api listing references
+2026-07-14 17:34:33.177.main> INFO  T[] U[] M[] - Generating unique operation named: handleUsingGET_1
+2026-07-14 17:34:33.179.main> INFO  T[] U[] M[] - Generating unique operation named: handleUsingGET_2
+2026-07-14 17:34:33.196.main> INFO  T[] U[] M[] - Attempting to connect to: [localhost:5672]
+2026-07-14 17:34:33.282.main> INFO  T[] U[] M[] - Created new connection: rabbitConnectionFactory#41f4039e:0/SimpleConnection@caee26e [delegate=amqp://guest@127.0.0.1:5672/, localPort= 60541]
+2026-07-14 17:34:33.375.org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-1> WARN  T[] U[] M[] - Failed to declare queue: payment.queue
+2026-07-14 17:34:33.377.org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-1> WARN  T[] U[] M[] - Queue declaration failed; retries left=3
+org.springframework.amqp.rabbit.listener.BlockingQueueConsumer$DeclarationException: Failed to declare queue(s):[payment.queue]
+	at org.springframework.amqp.rabbit.listener.BlockingQueueConsumer.attemptPassiveDeclarations(BlockingQueueConsumer.java:711)
+	at org.springframework.amqp.rabbit.listener.BlockingQueueConsumer.passiveDeclarations(BlockingQueueConsumer.java:595)
+	at org.springframework.amqp.rabbit.listener.BlockingQueueConsumer.start(BlockingQueueConsumer.java:582)
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer$AsyncMessageProcessingConsumer.initialize(SimpleMessageListenerContainer.java:1196)
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer$AsyncMessageProcessingConsumer.run(SimpleMessageListenerContainer.java:1041)
+	at java.lang.Thread.run(Thread.java:748)
+Caused by: java.io.IOException: null
+	at com.rabbitmq.client.impl.AMQChannel.wrap(AMQChannel.java:126)
+	at com.rabbitmq.client.impl.AMQChannel.wrap(AMQChannel.java:122)
+	at com.rabbitmq.client.impl.AMQChannel.exnWrappingRpc(AMQChannel.java:144)
+	at com.rabbitmq.client.impl.ChannelN.queueDeclarePassive(ChannelN.java:1006)
+	at com.rabbitmq.client.impl.ChannelN.queueDeclarePassive(ChannelN.java:52)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.springframework.amqp.rabbit.connection.CachingConnectionFactory$CachedChannelInvocationHandler.invoke(CachingConnectionFactory.java:1140)
+	at com.sun.proxy.$Proxy161.queueDeclarePassive(Unknown Source)
+	at org.springframework.amqp.rabbit.listener.BlockingQueueConsumer.attemptPassiveDeclarations(BlockingQueueConsumer.java:690)
+	... 5 common frames omitted
+Caused by: com.rabbitmq.client.ShutdownSignalException: channel error; protocol method: #method<channel.close>(reply-code=404, reply-text=NOT_FOUND - no queue 'payment.queue' in vhost '/', class-id=50, method-id=10)
+	at com.rabbitmq.utility.ValueOrException.getValue(ValueOrException.java:66)
+	at com.rabbitmq.utility.BlockingValueOrException.uninterruptibleGetValue(BlockingValueOrException.java:36)
+	at com.rabbitmq.client.impl.AMQChannel$BlockingRpcContinuation.getReply(AMQChannel.java:494)
+	at com.rabbitmq.client.impl.AMQChannel.privateRpc(AMQChannel.java:288)
+	at com.rabbitmq.client.impl.AMQChannel.exnWrappingRpc(AMQChannel.java:138)
+	... 14 common frames omitted
+Caused by: com.rabbitmq.client.ShutdownSignalException: channel error; protocol method: #method<channel.close>(reply-code=404, reply-text=NOT_FOUND - no queue 'payment.queue' in vhost '/', class-id=50, method-id=10)
+	at com.rabbitmq.client.impl.ChannelN.asyncShutdown(ChannelN.java:516)
+	at com.rabbitmq.client.impl.ChannelN.processAsync(ChannelN.java:346)
+	at com.rabbitmq.client.impl.AMQChannel.handleCompleteInboundCommand(AMQChannel.java:178)
+	at com.rabbitmq.client.impl.AMQChannel.handleFrame(AMQChannel.java:111)
+	at com.rabbitmq.client.impl.AMQConnection.readFrame(AMQConnection.java:670)
+	at com.rabbitmq.client.impl.AMQConnection.access$300(AMQConnection.java:48)
+	at com.rabbitmq.client.impl.AMQConnection$MainLoop.run(AMQConnection.java:597)
+	... 1 common frames omitted
+2026-07-14 17:34:38.403.org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-1> WARN  T[] U[] M[] - Failed to declare queue: payment.queue
+2026-07-14 17:34:38.404.org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-1> WARN  T[] U[] M[] - Queue declaration failed; retries left=2
+org.springframework.amqp.rabbit.listener.BlockingQueueConsumer$DeclarationException: Failed to declare queue(s):[payment.queue]
+	at org.springframework.amqp.rabbit.listener.BlockingQueueConsumer.attemptPassiveDeclarations(BlockingQueueConsumer.java:711)
+	at org.springframework.amqp.rabbit.listener.BlockingQueueConsumer.passiveDeclarations(BlockingQueueConsumer.java:595)
+	at org.springframework.amqp.rabbit.listener.BlockingQueueConsumer.start(BlockingQueueConsumer.java:582)
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer$AsyncMessageProcessingConsumer.initialize(SimpleMessageListenerContainer.java:1196)
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer$AsyncMessageProcessingConsumer.run(SimpleMessageListenerContainer.java:1041)
+	at java.lang.Thread.run(Thread.java:748)
+Caused by: java.io.IOException: null
+	at com.rabbitmq.client.impl.AMQChannel.wrap(AMQChannel.java:126)
+	at com.rabbitmq.client.impl.AMQChannel.wrap(AMQChannel.java:122)
+	at com.rabbitmq.client.impl.AMQChannel.exnWrappingRpc(AMQChannel.java:144)
+	at com.rabbitmq.client.impl.ChannelN.queueDeclarePassive(ChannelN.java:1006)
+	at com.rabbitmq.client.impl.ChannelN.queueDeclarePassive(ChannelN.java:52)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.springframework.amqp.rabbit.connection.CachingConnectionFactory$CachedChannelInvocationHandler.invoke(CachingConnectionFactory.java:1140)
+	at com.sun.proxy.$Proxy161.queueDeclarePassive(Unknown Source)
+	at org.springframework.amqp.rabbit.listener.BlockingQueueConsumer.attemptPassiveDeclarations(BlockingQueueConsumer.java:690)
+	... 5 common frames omitted
+Caused by: com.rabbitmq.client.ShutdownSignalException: channel error; protocol method: #method<channel.close>(reply-code=404, reply-text=NOT_FOUND - no queue 'payment.queue' in vhost '/', class-id=50, method-id=10)
+	at com.rabbitmq.utility.ValueOrException.getValue(ValueOrException.java:66)
+	at com.rabbitmq.utility.BlockingValueOrException.uninterruptibleGetValue(BlockingValueOrException.java:36)
+	at com.rabbitmq.client.impl.AMQChannel$BlockingRpcContinuation.getReply(AMQChannel.java:494)
+	at com.rabbitmq.client.impl.AMQChannel.privateRpc(AMQChannel.java:288)
+	at com.rabbitmq.client.impl.AMQChannel.exnWrappingRpc(AMQChannel.java:138)
+	... 14 common frames omitted
+Caused by: com.rabbitmq.client.ShutdownSignalException: channel error; protocol method: #method<channel.close>(reply-code=404, reply-text=NOT_FOUND - no queue 'payment.queue' in vhost '/', class-id=50, method-id=10)
+	at com.rabbitmq.client.impl.ChannelN.asyncShutdown(ChannelN.java:516)
+	at com.rabbitmq.client.impl.ChannelN.processAsync(ChannelN.java:346)
+	at com.rabbitmq.client.impl.AMQChannel.handleCompleteInboundCommand(AMQChannel.java:178)
+	at com.rabbitmq.client.impl.AMQChannel.handleFrame(AMQChannel.java:111)
+	at com.rabbitmq.client.impl.AMQConnection.readFrame(AMQConnection.java:670)
+	at com.rabbitmq.client.impl.AMQConnection.access$300(AMQConnection.java:48)
+	at com.rabbitmq.client.impl.AMQConnection$MainLoop.run(AMQConnection.java:597)
+	... 1 common frames omitted
+2026-07-14 17:34:43.416.org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-1> WARN  T[] U[] M[] - Failed to declare queue: payment.queue
+2026-07-14 17:34:43.417.org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-1> WARN  T[] U[] M[] - Queue declaration failed; retries left=1
+org.springframework.amqp.rabbit.listener.BlockingQueueConsumer$DeclarationException: Failed to declare queue(s):[payment.queue]
+	at org.springframework.amqp.rabbit.listener.BlockingQueueConsumer.attemptPassiveDeclarations(BlockingQueueConsumer.java:711)
+	at org.springframework.amqp.rabbit.listener.BlockingQueueConsumer.passiveDeclarations(BlockingQueueConsumer.java:595)
+	at org.springframework.amqp.rabbit.listener.BlockingQueueConsumer.start(BlockingQueueConsumer.java:582)
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer$AsyncMessageProcessingConsumer.initialize(SimpleMessageListenerContainer.java:1196)
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer$AsyncMessageProcessingConsumer.run(SimpleMessageListenerContainer.java:1041)
+	at java.lang.Thread.run(Thread.java:748)
+Caused by: java.io.IOException: null
+	at com.rabbitmq.client.impl.AMQChannel.wrap(AMQChannel.java:126)
+	at com.rabbitmq.client.impl.AMQChannel.wrap(AMQChannel.java:122)
+	at com.rabbitmq.client.impl.AMQChannel.exnWrappingRpc(AMQChannel.java:144)
+	at com.rabbitmq.client.impl.ChannelN.queueDeclarePassive(ChannelN.java:1006)
+	at com.rabbitmq.client.impl.ChannelN.queueDeclarePassive(ChannelN.java:52)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.springframework.amqp.rabbit.connection.CachingConnectionFactory$CachedChannelInvocationHandler.invoke(CachingConnectionFactory.java:1140)
+	at com.sun.proxy.$Proxy161.queueDeclarePassive(Unknown Source)
+	at org.springframework.amqp.rabbit.listener.BlockingQueueConsumer.attemptPassiveDeclarations(BlockingQueueConsumer.java:690)
+	... 5 common frames omitted
+Caused by: com.rabbitmq.client.ShutdownSignalException: channel error; protocol method: #method<channel.close>(reply-code=404, reply-text=NOT_FOUND - no queue 'payment.queue' in vhost '/', class-id=50, method-id=10)
+	at com.rabbitmq.utility.ValueOrException.getValue(ValueOrException.java:66)
+	at com.rabbitmq.utility.BlockingValueOrException.uninterruptibleGetValue(BlockingValueOrException.java:36)
+	at com.rabbitmq.client.impl.AMQChannel$BlockingRpcContinuation.getReply(AMQChannel.java:494)
+	at com.rabbitmq.client.impl.AMQChannel.privateRpc(AMQChannel.java:288)
+	at com.rabbitmq.client.impl.AMQChannel.exnWrappingRpc(AMQChannel.java:138)
+	... 14 common frames omitted
+Caused by: com.rabbitmq.client.ShutdownSignalException: channel error; protocol method: #method<channel.close>(reply-code=404, reply-text=NOT_FOUND - no queue 'payment.queue' in vhost '/', class-id=50, method-id=10)
+	at com.rabbitmq.client.impl.ChannelN.asyncShutdown(ChannelN.java:516)
+	at com.rabbitmq.client.impl.ChannelN.processAsync(ChannelN.java:346)
+	at com.rabbitmq.client.impl.AMQChannel.handleCompleteInboundCommand(AMQChannel.java:178)
+	at com.rabbitmq.client.impl.AMQChannel.handleFrame(AMQChannel.java:111)
+	at com.rabbitmq.client.impl.AMQConnection.readFrame(AMQConnection.java:670)
+	at com.rabbitmq.client.impl.AMQConnection.access$300(AMQConnection.java:48)
+	at com.rabbitmq.client.impl.AMQConnection$MainLoop.run(AMQConnection.java:597)
+	... 1 common frames omitted
+2026-07-14 17:34:48.425.org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-1> WARN  T[] U[] M[] - Failed to declare queue: payment.queue
+2026-07-14 17:34:48.426.org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-1> ERROR T[] U[] M[] - Consumer received fatal=false exception on startup
+org.springframework.amqp.rabbit.listener.QueuesNotAvailableException: Cannot prepare queue for listener. Either the queue doesn't exist or the broker will not allow us to use it.
+	at org.springframework.amqp.rabbit.listener.BlockingQueueConsumer.handleDeclarationException(BlockingQueueConsumer.java:662)
+	at org.springframework.amqp.rabbit.listener.BlockingQueueConsumer.passiveDeclarations(BlockingQueueConsumer.java:602)
+	at org.springframework.amqp.rabbit.listener.BlockingQueueConsumer.start(BlockingQueueConsumer.java:582)
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer$AsyncMessageProcessingConsumer.initialize(SimpleMessageListenerContainer.java:1196)
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer$AsyncMessageProcessingConsumer.run(SimpleMessageListenerContainer.java:1041)
+	at java.lang.Thread.run(Thread.java:748)
+Caused by: org.springframework.amqp.rabbit.listener.BlockingQueueConsumer$DeclarationException: Failed to declare queue(s):[payment.queue]
+	at org.springframework.amqp.rabbit.listener.BlockingQueueConsumer.attemptPassiveDeclarations(BlockingQueueConsumer.java:711)
+	at org.springframework.amqp.rabbit.listener.BlockingQueueConsumer.passiveDeclarations(BlockingQueueConsumer.java:595)
+	... 4 common frames omitted
+Caused by: java.io.IOException: null
+	at com.rabbitmq.client.impl.AMQChannel.wrap(AMQChannel.java:126)
+	at com.rabbitmq.client.impl.AMQChannel.wrap(AMQChannel.java:122)
+	at com.rabbitmq.client.impl.AMQChannel.exnWrappingRpc(AMQChannel.java:144)
+	at com.rabbitmq.client.impl.ChannelN.queueDeclarePassive(ChannelN.java:1006)
+	at com.rabbitmq.client.impl.ChannelN.queueDeclarePassive(ChannelN.java:52)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.springframework.amqp.rabbit.connection.CachingConnectionFactory$CachedChannelInvocationHandler.invoke(CachingConnectionFactory.java:1140)
+	at com.sun.proxy.$Proxy161.queueDeclarePassive(Unknown Source)
+	at org.springframework.amqp.rabbit.listener.BlockingQueueConsumer.attemptPassiveDeclarations(BlockingQueueConsumer.java:690)
+	... 5 common frames omitted
+Caused by: com.rabbitmq.client.ShutdownSignalException: channel error; protocol method: #method<channel.close>(reply-code=404, reply-text=NOT_FOUND - no queue 'payment.queue' in vhost '/', class-id=50, method-id=10)
+	at com.rabbitmq.utility.ValueOrException.getValue(ValueOrException.java:66)
+	at com.rabbitmq.utility.BlockingValueOrException.uninterruptibleGetValue(BlockingValueOrException.java:36)
+	at com.rabbitmq.client.impl.AMQChannel$BlockingRpcContinuation.getReply(AMQChannel.java:494)
+	at com.rabbitmq.client.impl.AMQChannel.privateRpc(AMQChannel.java:288)
+	at com.rabbitmq.client.impl.AMQChannel.exnWrappingRpc(AMQChannel.java:138)
+	... 14 common frames omitted
+Caused by: com.rabbitmq.client.ShutdownSignalException: channel error; protocol method: #method<channel.close>(reply-code=404, reply-text=NOT_FOUND - no queue 'payment.queue' in vhost '/', class-id=50, method-id=10)
+	at com.rabbitmq.client.impl.ChannelN.asyncShutdown(ChannelN.java:516)
+	at com.rabbitmq.client.impl.ChannelN.processAsync(ChannelN.java:346)
+	at com.rabbitmq.client.impl.AMQChannel.handleCompleteInboundCommand(AMQChannel.java:178)
+	at com.rabbitmq.client.impl.AMQChannel.handleFrame(AMQChannel.java:111)
+	at com.rabbitmq.client.impl.AMQConnection.readFrame(AMQConnection.java:670)
+	at com.rabbitmq.client.impl.AMQConnection.access$300(AMQConnection.java:48)
+	at com.rabbitmq.client.impl.AMQConnection$MainLoop.run(AMQConnection.java:597)
+	... 1 common frames omitted
+2026-07-14 17:34:48.427.main> WARN  T[] U[] M[] - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'org.springframework.amqp.rabbit.config.internalRabbitListenerEndpointRegistry'; nested exception is org.springframework.amqp.AmqpIllegalStateException: Fatal exception on listener startup
+2026-07-14 17:34:48.430.org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-1> ERROR T[] U[] M[] - Stopping container from aborted consumer
+2026-07-14 17:34:48.431.org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-1> INFO  T[] U[] M[] - Waiting for workers to finish.
+2026-07-14 17:34:48.431.org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-1> INFO  T[] U[] M[] - Successfully waited for workers to finish.
+2026-07-14 17:34:48.440.main> INFO  T[] U[] M[] - Shutdown ignored - container is not active already
+2026-07-14 17:34:48.440.main> INFO  T[] U[] M[] - Shutting down ExecutorService 'apiGatewayRequestExecutor'
+2026-07-14 17:34:48.440.main> INFO  T[] U[] M[] - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-07-14 17:34:48.450.main> INFO  T[] U[] M[] - HikariPool-1 - Shutdown initiated...
+2026-07-14 17:34:48.464.main> INFO  T[] U[] M[] - HikariPool-1 - Shutdown completed.
+2026-07-14 17:34:48.475.main> INFO  T[] U[] M[] - 
+
+Error starting ApplicationContext. To display the conditions report re-run your application with 'debug' enabled.
+2026-07-14 17:34:48.477.main> ERROR T[] U[] M[] - Application run failed
+org.springframework.context.ApplicationContextException: Failed to start bean 'org.springframework.amqp.rabbit.config.internalRabbitListenerEndpointRegistry'; nested exception is org.springframework.amqp.AmqpIllegalStateException: Fatal exception on listener startup
+	at org.springframework.context.support.DefaultLifecycleProcessor.doStart(DefaultLifecycleProcessor.java:185)
+	at org.springframework.context.support.DefaultLifecycleProcessor.access$200(DefaultLifecycleProcessor.java:53)
+	at org.springframework.context.support.DefaultLifecycleProcessor$LifecycleGroup.start(DefaultLifecycleProcessor.java:360)
+	at org.springframework.context.support.DefaultLifecycleProcessor.startBeans(DefaultLifecycleProcessor.java:158)
+	at org.springframework.context.support.DefaultLifecycleProcessor.onRefresh(DefaultLifecycleProcessor.java:122)
+	at org.springframework.context.support.AbstractApplicationContext.finishRefresh(AbstractApplicationContext.java:893)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.finishRefresh(ServletWebServerApplicationContext.java:162)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:552)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:141)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:744)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:391)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:312)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1215)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1204)
+	at com.example.clr.ClrApplication.main(ClrApplication.java:10)
+Caused by: org.springframework.amqp.AmqpIllegalStateException: Fatal exception on listener startup
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer.waitForConsumersToStart(SimpleMessageListenerContainer.java:553)
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer.doStart(SimpleMessageListenerContainer.java:511)
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.start(AbstractMessageListenerContainer.java:1296)
+	at org.springframework.amqp.rabbit.listener.RabbitListenerEndpointRegistry.startIfNecessary(RabbitListenerEndpointRegistry.java:299)
+	at org.springframework.amqp.rabbit.listener.RabbitListenerEndpointRegistry.start(RabbitListenerEndpointRegistry.java:249)
+	at org.springframework.context.support.DefaultLifecycleProcessor.doStart(DefaultLifecycleProcessor.java:182)
+	... 14 common frames omitted
+Caused by: org.springframework.amqp.rabbit.listener.QueuesNotAvailableException: Cannot prepare queue for listener. Either the queue doesn't exist or the broker will not allow us to use it.
+	at org.springframework.amqp.rabbit.listener.BlockingQueueConsumer.handleDeclarationException(BlockingQueueConsumer.java:662)
+	at org.springframework.amqp.rabbit.listener.BlockingQueueConsumer.passiveDeclarations(BlockingQueueConsumer.java:602)
+	at org.springframework.amqp.rabbit.listener.BlockingQueueConsumer.start(BlockingQueueConsumer.java:582)
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer$AsyncMessageProcessingConsumer.initialize(SimpleMessageListenerContainer.java:1196)
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer$AsyncMessageProcessingConsumer.run(SimpleMessageListenerContainer.java:1041)
+	at java.lang.Thread.run(Thread.java:748)
+Caused by: org.springframework.amqp.rabbit.listener.BlockingQueueConsumer$DeclarationException: Failed to declare queue(s):[payment.queue]
+	at org.springframework.amqp.rabbit.listener.BlockingQueueConsumer.attemptPassiveDeclarations(BlockingQueueConsumer.java:711)
+	at org.springframework.amqp.rabbit.listener.BlockingQueueConsumer.passiveDeclarations(BlockingQueueConsumer.java:595)
+	... 4 common frames omitted
+Caused by: java.io.IOException: null
+	at com.rabbitmq.client.impl.AMQChannel.wrap(AMQChannel.java:126)
+	at com.rabbitmq.client.impl.AMQChannel.wrap(AMQChannel.java:122)
+	at com.rabbitmq.client.impl.AMQChannel.exnWrappingRpc(AMQChannel.java:144)
+	at com.rabbitmq.client.impl.ChannelN.queueDeclarePassive(ChannelN.java:1006)
+	at com.rabbitmq.client.impl.ChannelN.queueDeclarePassive(ChannelN.java:52)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.springframework.amqp.rabbit.connection.CachingConnectionFactory$CachedChannelInvocationHandler.invoke(CachingConnectionFactory.java:1140)
+	at com.sun.proxy.$Proxy161.queueDeclarePassive(Unknown Source)
+	at org.springframework.amqp.rabbit.listener.BlockingQueueConsumer.attemptPassiveDeclarations(BlockingQueueConsumer.java:690)
+	... 5 common frames omitted
+Caused by: com.rabbitmq.client.ShutdownSignalException: channel error; protocol method: #method<channel.close>(reply-code=404, reply-text=NOT_FOUND - no queue 'payment.queue' in vhost '/', class-id=50, method-id=10)
+	at com.rabbitmq.utility.ValueOrException.getValue(ValueOrException.java:66)
+	at com.rabbitmq.utility.BlockingValueOrException.uninterruptibleGetValue(BlockingValueOrException.java:36)
+	at com.rabbitmq.client.impl.AMQChannel$BlockingRpcContinuation.getReply(AMQChannel.java:494)
+	at com.rabbitmq.client.impl.AMQChannel.privateRpc(AMQChannel.java:288)
+	at com.rabbitmq.client.impl.AMQChannel.exnWrappingRpc(AMQChannel.java:138)
+	... 14 common frames omitted
+Caused by: com.rabbitmq.client.ShutdownSignalException: channel error; protocol method: #method<channel.close>(reply-code=404, reply-text=NOT_FOUND - no queue 'payment.queue' in vhost '/', class-id=50, method-id=10)
+	at com.rabbitmq.client.impl.ChannelN.asyncShutdown(ChannelN.java:516)
+	at com.rabbitmq.client.impl.ChannelN.processAsync(ChannelN.java:346)
+	at com.rabbitmq.client.impl.AMQChannel.handleCompleteInboundCommand(AMQChannel.java:178)
+	at com.rabbitmq.client.impl.AMQChannel.handleFrame(AMQChannel.java:111)
+	at com.rabbitmq.client.impl.AMQConnection.readFrame(AMQConnection.java:670)
+	at com.rabbitmq.client.impl.AMQConnection.access$300(AMQConnection.java:48)
+	at com.rabbitmq.client.impl.AMQConnection$MainLoop.run(AMQConnection.java:597)
+	... 1 common frames omitted
+2026-07-14 17:36:25.721.main> INFO  T[] U[] M[] - Starting ClrApplication on I-Y-KWON-D1 with PID 14216 (C:\Source\study\msa-toy\clr-service\build\classes\java\main started by y.kwon in C:\Source\study\msa-toy\clr-service)
+2026-07-14 17:36:25.721.main> INFO  T[] U[] M[] - The following profiles are active: base
+2026-07-14 17:36:26.672.main> INFO  T[] U[] M[] - Multiple Spring Data modules found, entering strict repository configuration mode!
+2026-07-14 17:36:26.672.main> INFO  T[] U[] M[] - Bootstrapping Spring Data repositories in DEFAULT mode.
+2026-07-14 17:36:26.782.main> INFO  T[] U[] M[] - Finished Spring Data repository scanning in 110ms. Found 1 repository interfaces.
+2026-07-14 17:36:26.798.main> INFO  T[] U[] M[] - Multiple Spring Data modules found, entering strict repository configuration mode!
+2026-07-14 17:36:26.798.main> INFO  T[] U[] M[] - Bootstrapping Spring Data repositories in DEFAULT mode.
+2026-07-14 17:36:26.814.main> INFO  T[] U[] M[] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.example.clr.entity.GradleModuleRepository.
+2026-07-14 17:36:26.814.main> INFO  T[] U[] M[] - Finished Spring Data repository scanning in 16ms. Found 0 repository interfaces.
+2026-07-14 17:36:27.146.main> INFO  T[] U[] M[] - Bean 'org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration' of type [org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration$$EnhancerBySpringCGLIB$$8c3cea36] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-07-14 17:36:27.890.main> WARN  T[] U[] M[] - UT026010: Buffer pool was not set on WebSocketDeploymentInfo, the default pool will be used
+2026-07-14 17:36:27.922.main> INFO  T[] U[] M[] - Initializing Spring embedded WebApplicationContext
+2026-07-14 17:36:27.922.main> INFO  T[] U[] M[] - Root WebApplicationContext: initialization completed in 2170 ms
+2026-07-14 17:36:28.473.main> INFO  T[] U[] M[] - HikariPool-1 - Starting...
+2026-07-14 17:36:29.148.main> INFO  T[] U[] M[] - HikariPool-1 - Start completed.
+2026-07-14 17:36:29.190.main> INFO  T[] U[] M[] - HHH000204: Processing PersistenceUnitInfo [
+	name: default
+	...]
+2026-07-14 17:36:29.240.main> INFO  T[] U[] M[] - HHH000412: Hibernate Core {5.3.11.Final}
+2026-07-14 17:36:29.240.main> INFO  T[] U[] M[] - HHH000206: hibernate.properties not found
+2026-07-14 17:36:29.373.main> INFO  T[] U[] M[] - HCANN000001: Hibernate Commons Annotations {5.0.4.Final}
+2026-07-14 17:36:29.534.main> INFO  T[] U[] M[] - HHH000400: Using dialect: org.hibernate.dialect.Oracle12cDialect
+2026-07-14 17:36:29.675.main> INFO  T[] U[] M[] - HHH000270: Type registration [byte[]] overrides previous : org.hibernate.type.BinaryType@3c116f26
+2026-07-14 17:36:29.675.main> INFO  T[] U[] M[] - HHH000270: Type registration [[B] overrides previous : org.hibernate.type.BinaryType@3c116f26
+2026-07-14 17:36:29.675.main> INFO  T[] U[] M[] - HHH000270: Type registration [Byte[]] overrides previous : org.hibernate.type.WrapperBinaryType@b340615
+2026-07-14 17:36:29.675.main> INFO  T[] U[] M[] - HHH000270: Type registration [[Ljava.lang.Byte;] overrides previous : org.hibernate.type.WrapperBinaryType@b340615
+2026-07-14 17:36:30.224.main> INFO  T[] U[] M[] - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-14 17:36:30.669.main> WARN  T[] U[] M[] - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-07-14 17:36:30.765.main> INFO  T[] U[] M[] - Exposing 2 endpoint(s) beneath base path ''
+2026-07-14 17:36:30.864.main> INFO  T[] U[] M[] - Initializing ExecutorService 'apiGatewayRequestExecutor'
+2026-07-14 17:36:31.057.main> INFO  T[] U[] M[] - Loaded masking rules >> 
+body {}, 
+header {}, 
+query param {}, 
+url path {},
+list{}
+2026-07-14 17:36:31.072.main> INFO  T[] U[] M[] - Mapped URL path [/v2/api-docs] onto method [public org.springframework.http.ResponseEntity<springfox.documentation.spring.web.json.Json> springfox.documentation.swagger2.web.Swagger2Controller.getDocumentation(java.lang.String,javax.servlet.http.HttpServletRequest)]
+2026-07-14 17:36:31.919.main> INFO  T[] U[] M[] - Context refreshed
+2026-07-14 17:36:31.944.main> INFO  T[] U[] M[] - Found 1 custom documentation plugin(s)
+2026-07-14 17:36:31.991.main> INFO  T[] U[] M[] - Scanning for api listing references
+2026-07-14 17:36:32.165.main> INFO  T[] U[] M[] - Generating unique operation named: handleUsingGET_1
+2026-07-14 17:36:32.167.main> INFO  T[] U[] M[] - Generating unique operation named: handleUsingGET_2
+2026-07-14 17:36:32.173.main> INFO  T[] U[] M[] - Attempting to connect to: [localhost:5672]
+2026-07-14 17:36:32.252.main> INFO  T[] U[] M[] - Created new connection: rabbitConnectionFactory#52454457:0/SimpleConnection@10b063fd [delegate=amqp://guest@127.0.0.1:5672/, localPort= 52677]
+2026-07-14 17:36:32.320.main> INFO  T[] U[] M[] - XNIO version 3.3.8.Final
+2026-07-14 17:36:32.320.main> INFO  T[] U[] M[] - XNIO NIO Implementation Version 3.3.8.Final
+2026-07-14 17:36:32.653.main> INFO  T[] U[] M[] - Undertow started on port(s) 8083 (http) with context path ''
+2026-07-14 17:36:32.669.main> INFO  T[] U[] M[] - Started ClrApplication in 7.266 seconds (JVM running for 8.426)

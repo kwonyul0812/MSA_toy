@@ -1,0 +1,73 @@
+buildscript{
+	ext{
+        springBootVersion = '2.1.8.RELEASE'
+    }
+    repositories{
+        maven {url 'http://nexus2.konaserver.com/content/repositories/public'}
+    }
+    dependencies{
+        classpath("org.springframework.boot:spring-boot-gradle-plugin:${springBootVersion}")
+    }
+}
+
+apply plugin: 'java'
+apply plugin: 'org.springframework.boot'
+apply plugin: 'io.spring.dependency-management'
+
+group = 'com.konai'
+version = '0.0.1-SNAPSHOT'
+sourceCompatibility = '1.8'
+
+// 환경별 운영 설정(DB주소·포트 등)과 로그 설정은 jar 안에 넣지 않고 배포서버의 cfg/ 에서 읽는다.
+//  - 실행 시 -Dspring.config.location=classpath:/,file:cfg/ , -Dlogging.config=cfg/logback.xml 로 외부 cfg 지정
+//  - 같은 jar 를 개발/dev3/운영에 그대로 올리고 cfg 만 환경별로 교체 (재빌드 불필요)
+//  ※ application.properties(프로파일 지정)는 jar 에 남기고, 환경별 application-base.properties 와
+//     logback.xml 만 빼서 cfg/ 로 분리한다.
+processResources {
+//    exclude 'application-base.properties'
+//    exclude 'logback.xml'
+}
+
+repositories {
+    maven { url "http://nexus2.konaserver.com/content/repositories/central" }
+    maven { url "http://nexus2.konaserver.com/content/repositories/public" }
+    maven { url "http://nexus2.konaserver.com/content/repositories/release" }
+    maven { url "http://nexus2.konaserver.com/content/repositories/jcenter" }
+    maven { url "http://nexus2.konaserver.com/content/repositories/thirdparty" }
+    maven { url "http://nexus.konasldev.com:8082/repository/thirdparty" }
+}
+
+configurations {
+    compile.exclude module: "spring-boot-starter-tomcat"
+}
+
+dependencies {
+    // ===== 회사 공통 라이브러리 =====
+    implementation('com.konasl.commonlibs:logger:3.5.0.1-nexuspay')  // 로그/추적ID(correlationId) 자동
+    implementation('com.konasl.commonlibs.sb2:spring-web:4.0.0')     // RestTemplate(@EnableRestTemplate)/correlation
+    implementation('com.konasl.commonlibs:swagger-ui:4.0.1-nexuspay')
+    // springfox (SwaggerConfig 가 쓰는 springfox.documentation.* 제공)
+    implementation('io.springfox:springfox-swagger2:2.9.2')
+    implementation('io.springfox:springfox-swagger-ui:2.9.2')
+
+    // ===== Spring Boot 표준 =====
+    implementation("org.springframework.boot:spring-boot-starter-web")
+    implementation("org.springframework.boot:spring-boot-starter-undertow")
+    implementation('org.springframework.boot:spring-boot-starter-actuator')
+    compile('org.springframework.boot:spring-boot-starter-data-jpa')
+    runtimeOnly 'com.oracle.ojdbc:ojdbc8:19.3.0.0'
+    implementation('org.apache.commons:commons-lang3:3.9')
+
+    // Lombok (@Data/@Getter 등이 getter/생성자 자동 생성)
+    // Gradle 4.5에는 annotationProcessor 설정이 없으므로 compile 로 넣어 컴파일 클래스패스에 둔다.
+    compile('org.projectlombok:lombok:1.16.16')
+
+    // ===== 토이 프로젝트에서 추가로 쓰는 의존성 (Day5~8) — 필요 시 주석 해제 =====
+    // implementation('org.springframework.boot:spring-boot-starter-validation')  // @Valid/@NotBlank 검증
+     implementation('org.springframework.boot:spring-boot-starter-data-redis')  // Redis 멱등키 / 캐시
+     implementation('org.springframework.boot:spring-boot-starter-amqp')        // RabbitMQ 이벤트
+
+    testImplementation ('org.springframework.boot:spring-boot-starter-test'){
+        exclude module: 'junit'
+    }
+}

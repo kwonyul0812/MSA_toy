@@ -1,0 +1,732 @@
+2026-07-10 08:10:16.422.main> INFO  T[] U[] M[] - Starting DemoApplication on I-Y-KWON-D1 with PID 12576 (C:\Source\study\msa-toy\payment-service\build\classes\java\main started by y.kwon in C:\Source\study\msa-toy\payment-service)
+2026-07-10 08:10:16.438.main> INFO  T[] U[] M[] - The following profiles are active: base
+2026-07-10 08:10:17.672.main> INFO  T[] U[] M[] - Multiple Spring Data modules found, entering strict repository configuration mode!
+2026-07-10 08:10:17.672.main> INFO  T[] U[] M[] - Bootstrapping Spring Data repositories in DEFAULT mode.
+2026-07-10 08:10:17.835.main> INFO  T[] U[] M[] - Finished Spring Data repository scanning in 163ms. Found 3 repository interfaces.
+2026-07-10 08:10:17.846.main> INFO  T[] U[] M[] - Multiple Spring Data modules found, entering strict repository configuration mode!
+2026-07-10 08:10:17.846.main> INFO  T[] U[] M[] - Bootstrapping Spring Data repositories in DEFAULT mode.
+2026-07-10 08:10:17.894.main> INFO  T[] U[] M[] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.example.payment.core.repository.CardRepository.
+2026-07-10 08:10:17.894.main> INFO  T[] U[] M[] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.example.payment.core.repository.PaymentRepository.
+2026-07-10 08:10:17.894.main> INFO  T[] U[] M[] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.example.payment.entity.GradleModuleRepository.
+2026-07-10 08:10:17.894.main> INFO  T[] U[] M[] - Finished Spring Data repository scanning in 32ms. Found 0 repository interfaces.
+2026-07-10 08:10:18.289.main> INFO  T[] U[] M[] - Bean 'org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration' of type [org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration$$EnhancerBySpringCGLIB$$bc47450f] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-07-10 08:10:19.095.main> WARN  T[] U[] M[] - UT026010: Buffer pool was not set on WebSocketDeploymentInfo, the default pool will be used
+2026-07-10 08:10:19.114.main> INFO  T[] U[] M[] - Initializing Spring embedded WebApplicationContext
+2026-07-10 08:10:19.114.main> INFO  T[] U[] M[] - Root WebApplicationContext: initialization completed in 2629 ms
+2026-07-10 08:10:19.708.main> INFO  T[] U[] M[] - HikariPool-1 - Starting...
+2026-07-10 08:10:20.398.main> INFO  T[] U[] M[] - HikariPool-1 - Start completed.
+2026-07-10 08:10:20.458.main> INFO  T[] U[] M[] - HHH000204: Processing PersistenceUnitInfo [
+	name: default
+	...]
+2026-07-10 08:10:20.538.main> INFO  T[] U[] M[] - HHH000412: Hibernate Core {5.3.11.Final}
+2026-07-10 08:10:20.539.main> INFO  T[] U[] M[] - HHH000206: hibernate.properties not found
+2026-07-10 08:10:20.745.main> INFO  T[] U[] M[] - HCANN000001: Hibernate Commons Annotations {5.0.4.Final}
+2026-07-10 08:10:20.954.main> INFO  T[] U[] M[] - HHH000400: Using dialect: org.hibernate.dialect.Oracle12cDialect
+2026-07-10 08:10:21.102.main> INFO  T[] U[] M[] - HHH000270: Type registration [byte[]] overrides previous : org.hibernate.type.BinaryType@72288480
+2026-07-10 08:10:21.103.main> INFO  T[] U[] M[] - HHH000270: Type registration [[B] overrides previous : org.hibernate.type.BinaryType@72288480
+2026-07-10 08:10:21.103.main> INFO  T[] U[] M[] - HHH000270: Type registration [Byte[]] overrides previous : org.hibernate.type.WrapperBinaryType@2ee095c9
+2026-07-10 08:10:21.103.main> INFO  T[] U[] M[] - HHH000270: Type registration [[Ljava.lang.Byte;] overrides previous : org.hibernate.type.WrapperBinaryType@2ee095c9
+2026-07-10 08:10:21.734.main> INFO  T[] U[] M[] - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-10 08:10:22.279.main> INFO  T[] U[] M[] - HHH000397: Using ASTQueryTranslatorFactory
+2026-07-10 08:10:22.706.main> WARN  T[] U[] M[] - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-07-10 08:10:22.805.main> INFO  T[] U[] M[] - Exposing 2 endpoint(s) beneath base path ''
+2026-07-10 08:10:22.906.main> INFO  T[] U[] M[] - Initializing ExecutorService 'apiGatewayRequestExecutor'
+2026-07-10 08:10:23.133.main> INFO  T[] U[] M[] - Loaded masking rules >> 
+body {}, 
+header {}, 
+query param {}, 
+url path {},
+list{}
+2026-07-10 08:10:23.145.main> INFO  T[] U[] M[] - Mapped URL path [/v2/api-docs] onto method [public org.springframework.http.ResponseEntity<springfox.documentation.spring.web.json.Json> springfox.documentation.swagger2.web.Swagger2Controller.getDocumentation(java.lang.String,javax.servlet.http.HttpServletRequest)]
+2026-07-10 08:10:23.777.main> INFO  T[] U[] M[] - Context refreshed
+2026-07-10 08:10:23.809.main> INFO  T[] U[] M[] - Found 1 custom documentation plugin(s)
+2026-07-10 08:10:23.841.main> INFO  T[] U[] M[] - Scanning for api listing references
+2026-07-10 08:10:24.008.main> INFO  T[] U[] M[] - Generating unique operation named: handleUsingGET_1
+2026-07-10 08:10:24.014.main> INFO  T[] U[] M[] - Generating unique operation named: handleUsingGET_2
+2026-07-10 08:10:24.062.main> INFO  T[] U[] M[] - XNIO version 3.3.8.Final
+2026-07-10 08:10:24.086.main> INFO  T[] U[] M[] - XNIO NIO Implementation Version 3.3.8.Final
+2026-07-10 08:10:24.426.main> INFO  T[] U[] M[] - Undertow started on port(s) 8082 (http) with context path ''
+2026-07-10 08:10:24.431.main> INFO  T[] U[] M[] - Started DemoApplication in 8.372 seconds (JVM running for 9.528)
+2026-07-10 08:12:21.204.main> INFO  T[] U[] M[] - Starting DemoApplication on I-Y-KWON-D1 with PID 5912 (C:\Source\study\msa-toy\payment-service\build\classes\java\main started by y.kwon in C:\Source\study\msa-toy\payment-service)
+2026-07-10 08:12:21.209.main> INFO  T[] U[] M[] - The following profiles are active: base
+2026-07-10 08:12:22.158.main> INFO  T[] U[] M[] - Multiple Spring Data modules found, entering strict repository configuration mode!
+2026-07-10 08:12:22.165.main> INFO  T[] U[] M[] - Bootstrapping Spring Data repositories in DEFAULT mode.
+2026-07-10 08:12:22.289.main> INFO  T[] U[] M[] - Finished Spring Data repository scanning in 120ms. Found 3 repository interfaces.
+2026-07-10 08:12:22.302.main> INFO  T[] U[] M[] - Multiple Spring Data modules found, entering strict repository configuration mode!
+2026-07-10 08:12:22.304.main> INFO  T[] U[] M[] - Bootstrapping Spring Data repositories in DEFAULT mode.
+2026-07-10 08:12:22.316.main> INFO  T[] U[] M[] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.example.payment.core.repository.CardRepository.
+2026-07-10 08:12:22.316.main> INFO  T[] U[] M[] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.example.payment.core.repository.PaymentRepository.
+2026-07-10 08:12:22.316.main> INFO  T[] U[] M[] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.example.payment.entity.GradleModuleRepository.
+2026-07-10 08:12:22.316.main> INFO  T[] U[] M[] - Finished Spring Data repository scanning in 12ms. Found 0 repository interfaces.
+2026-07-10 08:12:22.657.main> INFO  T[] U[] M[] - Bean 'org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration' of type [org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration$$EnhancerBySpringCGLIB$$7bfd313f] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-07-10 08:12:23.377.main> WARN  T[] U[] M[] - UT026010: Buffer pool was not set on WebSocketDeploymentInfo, the default pool will be used
+2026-07-10 08:12:23.400.main> INFO  T[] U[] M[] - Initializing Spring embedded WebApplicationContext
+2026-07-10 08:12:23.400.main> INFO  T[] U[] M[] - Root WebApplicationContext: initialization completed in 2173 ms
+2026-07-10 08:12:23.890.main> INFO  T[] U[] M[] - HikariPool-1 - Starting...
+2026-07-10 08:12:24.515.main> INFO  T[] U[] M[] - HikariPool-1 - Start completed.
+2026-07-10 08:12:24.566.main> INFO  T[] U[] M[] - HHH000204: Processing PersistenceUnitInfo [
+	name: default
+	...]
+2026-07-10 08:12:24.603.main> INFO  T[] U[] M[] - HHH000412: Hibernate Core {5.3.11.Final}
+2026-07-10 08:12:24.603.main> INFO  T[] U[] M[] - HHH000206: hibernate.properties not found
+2026-07-10 08:12:24.753.main> INFO  T[] U[] M[] - HCANN000001: Hibernate Commons Annotations {5.0.4.Final}
+2026-07-10 08:12:24.927.main> INFO  T[] U[] M[] - HHH000400: Using dialect: org.hibernate.dialect.Oracle12cDialect
+2026-07-10 08:12:25.069.main> INFO  T[] U[] M[] - HHH000270: Type registration [byte[]] overrides previous : org.hibernate.type.BinaryType@1324e70a
+2026-07-10 08:12:25.069.main> INFO  T[] U[] M[] - HHH000270: Type registration [[B] overrides previous : org.hibernate.type.BinaryType@1324e70a
+2026-07-10 08:12:25.070.main> INFO  T[] U[] M[] - HHH000270: Type registration [Byte[]] overrides previous : org.hibernate.type.WrapperBinaryType@7b0525a8
+2026-07-10 08:12:25.070.main> INFO  T[] U[] M[] - HHH000270: Type registration [[Ljava.lang.Byte;] overrides previous : org.hibernate.type.WrapperBinaryType@7b0525a8
+2026-07-10 08:12:25.585.main> INFO  T[] U[] M[] - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-10 08:12:26.005.main> INFO  T[] U[] M[] - HHH000397: Using ASTQueryTranslatorFactory
+2026-07-10 08:12:26.381.main> WARN  T[] U[] M[] - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-07-10 08:12:26.474.main> INFO  T[] U[] M[] - Exposing 2 endpoint(s) beneath base path ''
+2026-07-10 08:12:26.569.main> INFO  T[] U[] M[] - Initializing ExecutorService 'apiGatewayRequestExecutor'
+2026-07-10 08:12:26.759.main> INFO  T[] U[] M[] - Loaded masking rules >> 
+body {}, 
+header {}, 
+query param {}, 
+url path {},
+list{}
+2026-07-10 08:12:26.775.main> INFO  T[] U[] M[] - Mapped URL path [/v2/api-docs] onto method [public org.springframework.http.ResponseEntity<springfox.documentation.spring.web.json.Json> springfox.documentation.swagger2.web.Swagger2Controller.getDocumentation(java.lang.String,javax.servlet.http.HttpServletRequest)]
+2026-07-10 08:12:27.361.main> INFO  T[] U[] M[] - Context refreshed
+2026-07-10 08:12:27.389.main> INFO  T[] U[] M[] - Found 1 custom documentation plugin(s)
+2026-07-10 08:12:27.408.main> INFO  T[] U[] M[] - Scanning for api listing references
+2026-07-10 08:12:27.578.main> INFO  T[] U[] M[] - Generating unique operation named: handleUsingGET_1
+2026-07-10 08:12:27.578.main> INFO  T[] U[] M[] - Generating unique operation named: handleUsingGET_2
+2026-07-10 08:12:27.630.main> INFO  T[] U[] M[] - XNIO version 3.3.8.Final
+2026-07-10 08:12:27.646.main> INFO  T[] U[] M[] - XNIO NIO Implementation Version 3.3.8.Final
+2026-07-10 08:12:27.981.main> INFO  T[] U[] M[] - Undertow started on port(s) 8082 (http) with context path ''
+2026-07-10 08:12:27.981.main> INFO  T[] U[] M[] - Started DemoApplication in 7.088 seconds (JVM running for 8.144)
+2026-07-10 08:12:37.151.XNIO-1 task-3> INFO  T[] U[] M[] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-07-10 08:12:37.151.XNIO-1 task-3> INFO  T[] U[] M[] - Initializing Servlet 'dispatcherServlet'
+2026-07-10 08:12:37.151.XNIO-1 task-3> INFO  T[] U[] M[] - Completed initialization in 0 ms
+2026-07-10 08:12:37.191.XNIO-1 task-2> INFO  T[260710081237-e9951d2] U[] M[] - [CLIENT-REQ] GET /webjars/springfox-swagger-ui/swagger-ui.css?v=2.9.2 
+2026-07-10 08:12:37.191.XNIO-1 task-1> INFO  T[260710081237-2ace6a5] U[] M[] - [CLIENT-REQ] GET /webjars/springfox-swagger-ui/springfox.js?v=2.9.2 
+2026-07-10 08:12:37.191.XNIO-1 task-4> INFO  T[260710081237-f274268] U[] M[] - [CLIENT-REQ] GET /webjars/springfox-swagger-ui/swagger-ui-bundle.js?v=2.9.2 
+2026-07-10 08:12:37.191.XNIO-1 task-5> INFO  T[260710081237-6deca30] U[] M[] - [CLIENT-REQ] GET /webjars/springfox-swagger-ui/swagger-ui-standalone-preset.js?v=2.9.2 
+2026-07-10 08:12:37.191.XNIO-1 task-3> INFO  T[260710081237-8ce199c] U[] M[] - [CLIENT-REQ] GET /webjars/springfox-swagger-ui/springfox.css?v=2.9.2 
+2026-07-10 08:12:37.226.XNIO-1 task-5> INFO  T[260710081237-6deca30] U[] M[] - [CLIENT-RES] GET /webjars/springfox-swagger-ui/swagger-ui-standalone-preset.js 304 49ms	
+2026-07-10 08:12:37.226.XNIO-1 task-4> INFO  T[260710081237-f274268] U[] M[] - [CLIENT-RES] GET /webjars/springfox-swagger-ui/swagger-ui-bundle.js 304 49ms	
+2026-07-10 08:12:37.226.XNIO-1 task-2> INFO  T[260710081237-e9951d2] U[] M[] - [CLIENT-RES] GET /webjars/springfox-swagger-ui/swagger-ui.css 304 49ms	
+2026-07-10 08:12:37.226.XNIO-1 task-1> INFO  T[260710081237-2ace6a5] U[] M[] - [CLIENT-RES] GET /webjars/springfox-swagger-ui/springfox.js 304 49ms	
+2026-07-10 08:12:37.226.XNIO-1 task-3> INFO  T[260710081237-8ce199c] U[] M[] - [CLIENT-RES] GET /webjars/springfox-swagger-ui/springfox.css 304 49ms	
+2026-07-10 08:12:37.807.XNIO-1 task-6> INFO  T[260710081237-4b49af6] U[] M[] - [CLIENT-REQ] GET /swagger-resources/configuration/ui
+2026-07-10 08:12:37.860.XNIO-1 task-6> INFO  T[260710081237-4b49af6] U[] M[] - [CLIENT-RES] GET /swagger-resources/configuration/ui 200 52ms	{"deepLinking":true,"displayOperationId":false,"defaultModelsExpandDepth":1,"defaultModelExpandDepth":1,"defaultModelRendering":"example","displayRequestDuration":false,"docExpansion":"none","filter":false,"operationsSorter":"alpha","showExtensions":false,"tagsSorter":"alpha","validatorUrl":"","apisSorter":"alpha","jsonEditor":false,"showRequestHeaders":false,"supportedSubmitMethods":["get","put","post","delete","options","head","patch","trace"]}
+2026-07-10 08:12:37.868.XNIO-1 task-7> INFO  T[260710081237-1ecb3ef] U[] M[] - [CLIENT-REQ] GET /swagger-resources/configuration/security
+2026-07-10 08:12:37.875.XNIO-1 task-7> INFO  T[260710081237-1ecb3ef] U[] M[] - [CLIENT-RES] GET /swagger-resources/configuration/security 200 6ms	{}
+2026-07-10 08:12:37.881.XNIO-1 task-8> INFO  T[260710081237-8194fc1] U[] M[] - [CLIENT-REQ] GET /swagger-resources
+2026-07-10 08:12:37.887.XNIO-1 task-8> INFO  T[260710081237-8194fc1] U[] M[] - [CLIENT-RES] GET /swagger-resources 200 5ms	[{"name":"EMP","url":"/v2/api-docs?group=EMP","swaggerVersion":"2.0","location":"/v2/api-docs?group=EMP"}]
+2026-07-10 08:12:37.911.XNIO-1 task-9> INFO  T[260710081237-c7d4db4] U[] M[] - [CLIENT-REQ] GET /v2/api-docs?group=EMP 
+2026-07-10 08:12:37.921.XNIO-1 task-10> INFO  T[260710081237-bd90ae8] U[] M[] - [CLIENT-REQ] GET /
+2026-07-10 08:12:37.924.XNIO-1 task-10> INFO  T[260710081237-bd90ae8] U[] M[] - [CLIENT-RES] GET / 200 2ms	HelloWorld
+2026-07-10 08:12:38.008.XNIO-1 task-9> INFO  T[260710081237-c7d4db4] U[] M[] - [CLIENT-RES] GET /v2/api-docs 200 90ms	{"swagger":"2.0","info":{"description":"ê²°ì œAPI","version":"1.0.0","title":"Payment-serviceAPI","license":{"name":"License:KONAI"}},"host":"localhost:8082","basePath":"/","tags":[{"name":"basic-error-controller","description":"BasicErrorController"},{"name":"demo-controller","description":"DemoController"},{"name":"gradle-module-controller","description":"GradleModuleController"},{"name":"health-controller","description":"HealthController"},{"name":"operation-handler","description":"OperationHandler"},{"name":"pay-api","description":"PayApi"}],"paths":{"/":{"get":{"tags":["demo-controller"],"summary":"hello","operationId":"helloUsingGET","produces":["*/*"],"responses":{"200":{"description":"OK","schema":{"type":"string"}},"401":{"description":"Unauthorized"},"403":{"description":"Forbidden"},"404":{"description":"NotFound"}},"deprecated":false}},"/api/GradleModule":{"put":{"tags":["gradle-module-controller"],"summary":"ëª¨ë“ˆ? •ë³??ˆ˜? •","description":"ëª¨ë“ˆ? •ë³??ˆ˜? •(id,name,description,script,group_name,group_owner,relation_config)","operationId":"updateModuleUsingPUT","consumes":["application/json"],"produces":["application/json;charset=UTF-8"],"parameters":[{"in":"body","name":"req","description":"?ˆ˜? •?• ëª¨ë“ˆ","required":true,"schema":{"$ref":"#/definitions/GradleModuleUpdateReq"}}],"responses":{"200":{"description":"?„±ê³?","schema":{"$ref":"#/definitions/ResponseEntity"}},"201":{"description":"Created"},"400":{"description":"?‹¤?Œ¨"},"401":{"description":"Unauthorized"},"403":{"description":"Forbidden"},"404":{"description":"NotFound"}},"deprecated":false},"delete":{"tags":["gradle-module-controller"],"summary":"ëª¨ë“ˆ? •ë³??‚­? œ","description":"ëª¨ë“ˆ? •ë³??‚­? œ(id)","operationId":"deleteModuleUsingDELETE","produces":["application/json;charset=UTF-8"],"parameters":[{"in":"body","name":"req","description":"?‚­? œ?• ëª¨ë“ˆ","required":true,"schema":{"$ref":"#/definitions/GradleModuleDeleteReq"}}],"responses":{"200":{"description":"?„±ê³?","schema":{"$ref":"#/definitions/ResponseEntity"}},"204":{"description":"NoContent"},"400":{"description":"?‹¤?Œ¨"},"401":{"description":"Unauthorized"},"403":{"description":"Forbidden"}},"deprecated":false}},"/api/GradleModule/gradle-module":{"post":{"tags":["gradle-module-controller"],"summary":"ëª¨ë“ˆ? •ë³????ž¥","description":"ëª¨ë“ˆ? •ë³????ž¥(name,description,script,group_name,group_owner,relation_config)","operationId":"saveModuleUsingPOST","consumes":["application/json"],"produces":["application/json;charset=UTF-8"],"parameters":[{"in":"body","name":"request","description":"???ž¥?• ëª¨ë“ˆ","required":true,"schema":{"$ref":"#/definitions/GradleModuleRequestDto"}}],"responses":{"200":{"description":"?„±ê³?","schema":{"type":"object"}},"201":{"description":"Created"},"400":{"description":"?‹¤?Œ¨"},"401":{"description":"Unauthorized"},"403":{"description":"Forbidden"},"404":{"description":"NotFound"}},"deprecated":false}},"/api/GradleModule/gradle-module/{id}":{"get":{"tags":["gradle-module-controller"],"summary":"?‹¨?¼ëª¨ë“ˆ? •ë³?ì¡°íšŒ","description":"?‹¨?¼ëª¨ë“ˆ? •ë³?ì¡°íšŒ","operationId":"getModuleUsingGET","produces":["application/json;charset=UTF-8"],"parameters":[{"name":"id","in":"query","description":"id","required":true,"type":"string"}],"responses":{"200":{"description":"?„±ê³?","schema":{"$ref":"#/definitions/GradleModuleResponseDto"}},"400":{"description":"?‹¤?Œ¨"},"401":{"description":"Unauthorized"},"403":{"description":"Forbidden"},"404":{"description":"NotFound"}},"deprecated":false}},"/api/payments":{"post":{"tags":["pay-api"],"summary":"approve","operationId":"approveUsingPOST","consumes":["application/json"],"produces":["*/*"],"parameters":[{"in":"body","name":"request","description":"request","required":true,"schema":{"$ref":"#/definitions/PaymentRequest"}}],"responses":{"200":{"description":"OK","schema":{"$ref":"#/definitions/BaseResponseÂ«PaymentResponseÂ»"}},"201":{"description":"Created"},"401":{"description":"Unauthorized"},"403":{"description":"Forbidden"},"404":{"description":"NotFound"}},"deprecated":false}},"/api/payments/test":{"post":{"tags":["pay-api"],"summary":"test","operationId":"testUsingPOST","consumes":["application/json"],"produces":["*/*"],"parameters":[{"in":"body","name":"request","description":"request","required":true,"schema":{"$ref":"#/definitions/PaymentRequest"}}],"responses":{"200":{"description":"OK"},"201":{"description":"Created"},"401":{"description":"Unauthorized"},"403":{"description":"Forbidden"},"404":{"description":"NotFound"}},"deprecated":false}},"/error":{"get":{"tags":["basic-error-controller"],"summary":"errorHtml","operationId":"errorHtmlUsingGET","produces":["text/html"],"responses":{"200":{"description":"OK","schema":{"$ref":"#/definitions/ModelAndView"}},"401":{"description":"Unauthorized"},"403":{"description":"Forbidden"},"404":{"description":"NotFound"}},"deprecated":false},"head":{"tags":["basic-error-controller"],"summary":"errorHtml","operationId":"errorHtmlUsingHEAD","consumes":["application/json"],"produces":["text/html"],"responses":{"200":{"description":"OK","schema":{"$ref":"#/definitions/ModelAndView"}},"204":{"description":"NoContent"},"401":{"description":"Unauthorized"},"403":{"description":"Forbidden"}},"deprecated":false},"post":{"tags":["basic-error-controller"],"summary":"errorHtml","operationId":"errorHtmlUsingPOST","consumes":["application/json"],"produces":["text/html"],"responses":{"200":{"description":"OK","schema":{"$ref":"#/definitions/ModelAndView"}},"201":{"description":"Created"},"401":{"description":"Unauthorized"},"403":{"description":"Forbidden"},"404":{"description":"NotFound"}},"deprecated":false},"put":{"tags":["basic-error-controller"],"summary":"errorHtml","operationId":"errorHtmlUsingPUT","consumes":["application/json"],"produces":["text/html"],"responses":{"200":{"description":"OK","schema":{"$ref":"#/definitions/ModelAndView"}},"201":{"description":"Created"},"401":{"description":"Unauthorized"},"403":{"description":"Forbidden"},"404":{"description":"NotFound"}},"deprecated":false},"delete":{"tags":["basic-error-controller"],"summary":"errorHtml","operationId":"errorHtmlUsingDELETE","produces":["text/html"],"responses":{"200":{"description":"OK","schema":{"$ref":"#/definitions/ModelAndView"}},"204":{"description":"NoContent"},"401":{"description":"Unauthorized"},"403":{"description":"Forbidden"}},"deprecated":false},"options":{"tags":["basic-error-controller"],"summary":"errorHtml","operationId":"errorHtmlUsingOPTIONS","consumes":["application/json"],"produces":["text/html"],"responses":{"200":{"description":"OK","schema":{"$ref":"#/definitions/ModelAndView"}},"204":{"description":"NoContent"},"401":{"description":"Unauthorized"},"403":{"description":"Forbidden"}},"deprecated":false},"patch":{"tags":["basic-error-controller"],"summary":"errorHtml","operationId":"errorHtmlUsingPATCH","consumes":["application/json"],"produces":["text/html"],"responses":{"200":{"description":"OK","schema":{"$ref":"#/definitions/ModelAndView"}},"204":{"description":"NoContent"},"401":{"description":"Unauthorized"},"403":{"description":"Forbidden"}},"deprecated":false}},"/health":{"get":{"tags":["operation-handler"],"summary":"handle","operationId":"handleUsingGET_2","produces":["application/json","application/vnd.spring-boot.actuator.v2+json"],"parameters":[{"in":"body","name":"body","description":"body","required":false,"schema":{"type":"object","additionalProperties":{"type":"string"}}}],"responses":{"200":{"description":"OK","schema":{"type":"object"}},"401":{"description":"Unauthorized"},"403":{"description":"Forbidden"},"404":{"description":"NotFound"}},"deprecated":false}},"/health/{component}":{"get":{"tags":["operation-handler"],"summary":"handle","operationId":"handleUsingGET_1","produces":["application/json","application/vnd.spring-boot.actuator.v2+json"],"parameters":[{"in":"body","name":"body","description":"body","required":false,"schema":{"type":"object","additionalProperties":{"type":"string"}}}],"responses":{"200":{"description":"OK","schema":{"type":"object"}},"401":{"description":"Unauthorized"},"403":{"description":"Forbidden"},"404":{"description":"NotFound"}},"deprecated":false}},"/health/{component}/{instance}":{"get":{"tags":["operation-handler"],"summary":"handle","operationId":"handleUsingGET","produces":["application/json","application/vnd.spring-boot.actuator.v2+json"],"parameters":[{"in":"body","name":"body","description":"body","required":false,"schema":{"type":"object","additionalProperties":{"type":"string"}}}],"responses":{"200":{"description":"OK","schema":{"type":"object"}},"401":{"description":"Unauthorized"},"403":{"description":"Forbidden"},"404":{"description":"NotFound"}},"deprecated":false}},"/ping":{"get":{"tags":["health-controller"],"summary":"ping","operationId":"pingUsingGET","produces":["*/*"],"responses":{"200":{"description":"OK","schema":{"type":"string"}},"401":{"description":"Unauthorized"},"403":{"description":"Forbidden"},"404":{"description":"NotFound"}},"deprecated":false}},"/shutdown":{"post":{"tags":["operation-handler"],"summary":"handle","operationId":"handleUsingPOST","consumes":["application/json"],"produces":["application/json","application/vnd.spring-boot.actuator.v2+json"],"parameters":[{"in":"body","name":"body","description":"body","required":false,"schema":{"type":"object","additionalProperties":{"type":"string"}}}],"responses":{"200":{"description":"OK","schema":{"type":"object"}},"201":{"description":"Created"},"401":{"description":"Unauthorized"},"403":{"description":"Forbidden"},"404":{"description":"NotFound"}},"deprecated":false}}},"definitions":{"BaseResponseÂ«PaymentResponseÂ»":{"type":"object","properties":{"code":{"type":"string"},"data":{"$ref":"#/definitions/PaymentResponse"},"message":{"type":"string"}},"title":"BaseResponseÂ«PaymentResponseÂ»"},"GradleModuleDeleteReq":{"type":"object","properties":{"id":{"type":"string","description":"?‹œ???Š¤"}},"title":"GradleModuleDeleteReq"},"GradleModuleRequestDto":{"type":"object","properties":{"name":{"type":"string","example":"swagger","description":"?¼?´ë¸ŒëŸ¬ë¦??´ë¦?"},"description":{"type":"string","example":"APIDocument","description":"?¼?´ë¸ŒëŸ¬ë¦??„¤ëª?"},"script":{"type":"string","example":"compile(\"com.konasl.commonlibs:swagger-ui:4.0.1-nexuspay\")","description":"?Š¤?¬ë¦½íŠ¸"},"groupName":{"type":"string","example":"dependencies(default=NONE)","description":"ê·¸ë£¹?´ë¦?"},"groupOwner":{"type":"string","example":"buildscript(default=NONE)","description":"ê·¸ë£¹?†Œ?œ ?ž"},"relationConfig":{"type":"string","example":"ApplicationHealthIndicator(default=NONE)","description":"?¼?´ë¸ŒëŸ¬ë¦?defaultconfig?ŒŒ?¼"}},"title":"GradleModuleRequestDto"},"GradleModuleResponseDto":{"type":"object","properties":{"id":{"type":"string","example":1,"description":"ê³ ìœ ?•„?´?””"},"name":{"type":"string","example":"swagger","description":"?¼?´ë¸ŒëŸ¬ë¦??´ë¦?"},"description":{"type":"string","example":"APIDocument","description":"?¼?´ë¸ŒëŸ¬ë¦??„¤ëª?"},"script":{"type":"string","example":"compile(\"com.konasl.commonlibs:swagger-ui:4.0.1-nexuspay\")","description":"?Š¤?¬ë¦½íŠ¸"},"groupName":{"type":"string","example":"dependencies(default=NONE)","description":"ê·¸ë£¹?´ë¦?"},"groupOwner":{"type":"string","example":"buildscript(default=NONE)","description":"ê·¸ë£¹?†Œ?œ ?ž"},"relationConfig":{"type":"string","example":"ApplicationHealthIndicator(default=NONE)","description":"?¼?´ë¸ŒëŸ¬ë¦?defaultconfig?ŒŒ?¼"}},"title":"GradleModuleResponseDto"},"GradleModuleUpdateReq":{"type":"object","properties":{"id":{"type":"string","description":"?‹œ???Š¤"},"name":{"type":"string","description":"?¼?´ë¸ŒëŸ¬ë¦??´ë¦?"},"description":{"type":"string","description":"?¼?´ë¸ŒëŸ¬ë¦??„¤ëª?"},"script":{"type":"string","description":"?Š¤?¬ë¦½íŠ¸"},"groupName":{"type":"string","description":"ê·¸ë£¹?´ë¦?"},"groupOwner":{"type":"string","description":"ê·¸ë£¹?†Œ?œ ?ž"},"relationConfig":{"type":"string","description":"?¼?´ë¸ŒëŸ¬ë¦?defaultconfig?ŒŒ?¼"}},"title":"GradleModuleUpdateReq"},"ModelAndView":{"type":"object","properties":{"empty":{"type":"boolean"},"model":{"type":"object"},"modelMap":{"type":"object","additionalProperties":{"type":"object"}},"reference":{"type":"boolean"},"status":{"type":"string","enum":["100CONTINUE","101SWITCHING_PROTOCOLS","102PROCESSING","103CHECKPOINT","200OK","201CREATED","202ACCEPTED","203NON_AUTHORITATIVE_INFORMATION","204NO_CONTENT","205RESET_CONTENT","206PARTIAL_CONTENT","207MULTI_STATUS","208ALREADY_REPORTED","226IM_USED","300MULTIPLE_CHOICES","301MOVED_PERMANENTLY","302FOUND","302MOVED_TEMPORARILY","303SEE_OTHER","304NOT_MODIFIED","305USE_PROXY","307TEMPORARY_REDIRECT","308PERMANENT_REDIRECT","400BAD_REQUEST","401UNAUTHORIZED","402PAYMENT_REQUIRED","403FORBIDDEN","404NOT_FOUND","405METHOD_NOT_ALLOWED","406NOT_ACCEPTABLE","407PROXY_AUTHENTICATION_REQUIRED","408REQUEST_TIMEOUT","409CONFLICT","410GONE","411LENGTH_REQUIRED","412PRECONDITION_FAILED","413PAYLOAD_TOO_LARGE","413REQUEST_ENTITY_TOO_LARGE","414URI_TOO_LONG","414REQUEST_URI_TOO_LONG","415UNSUPPORTED_MEDIA_TYPE","416REQUESTED_RANGE_NOT_SATISFIABLE","417EXPECTATION_FAILED","418I_AM_A_TEAPOT","419INSUFFICIENT_SPACE_ON_RESOURCE","420METHOD_FAILURE","421DESTINATION_LOCKED","422UNPROCESSABLE_ENTITY","423LOCKED","424FAILED_DEPENDENCY","426UPGRADE_REQUIRED","428PRECONDITION_REQUIRED","429TOO_MANY_REQUESTS","431REQUEST_HEADER_FIELDS_TOO_LARGE","451UNAVAILABLE_FOR_LEGAL_REASONS","500INTERNAL_SERVER_ERROR","501NOT_IMPLEMENTED","502BAD_GATEWAY","503SERVICE_UNAVAILABLE","504GATEWAY_TIMEOUT","505HTTP_VERSION_NOT_SUPPORTED","506VARIANT_ALSO_NEGOTIATES","507INSUFFICIENT_STORAGE","508LOOP_DETECTED","509BANDWIDTH_LIMIT_EXCEEDED","510NOT_EXTENDED","511NETWORK_AUTHENTICATION_REQUIRED"]},"view":{"$ref":"#/definitions/View"},"viewName":{"type":"string"}},"title":"ModelAndView"},"PaymentRequest":{"type":"object","properties":{"amount":{"type":"integer","format":"int64"},"cardId":{"type":"integer","format":"int64"},"correlationId":{"type":"string"},"tranId":{"type":"integer","format":"int64"}},"title":"PaymentRequest"},"PaymentResponse":{"type":"object","properties":{"amount":{"type":"integer","format":"int64"},"cardId":{"type":"integer","format":"int64"},"correlationId":{"type":"string"},"createdAt":{"type":"string","example":"yyyy-MM-dd'T'HH:mm:ss"},"paymentId":{"type":"integer","format":"int64"},"responseCode":{"type":"string"},"status":{"type":"string"},"tranId":{"type":"integer","format":"int64"}},"title":"PaymentResponse"},"ResponseEntity":{"type":"object","properties":{"body":{"type":"object"},"statusCode":{"type":"string","enum":["100CONTINUE","101SWITCHING_PROTOCOLS","102PROCESSING","103CHECKPOINT","200OK","201CREATED","202ACCEPTED","203NON_AUTHORITATIVE_INFORMATION","204NO_CONTENT","205RESET_CONTENT","206PARTIAL_CONTENT","207MULTI_STATUS","208ALREADY_REPORTED","226IM_USED","300MULTIPLE_CHOICES","301MOVED_PERMANENTLY","302FOUND","302MOVED_TEMPORARILY","303SEE_OTHER","304NOT_MODIFIED","305USE_PROXY","307TEMPORARY_REDIRECT","308PERMANENT_REDIRECT","400BAD_REQUEST","401UNAUTHORIZED","402PAYMENT_REQUIRED","403FORBIDDEN","404NOT_FOUND","405METHOD_NOT_ALLOWED","406NOT_ACCEPTABLE","407PROXY_AUTHENTICATION_REQUIRED","408REQUEST_TIMEOUT","409CONFLICT","410GONE","411LENGTH_REQUIRED","412PRECONDITION_FAILED","413PAYLOAD_TOO_LARGE","413REQUEST_ENTITY_TOO_LARGE","414URI_TOO_LONG","414REQUEST_URI_TOO_LONG","415UNSUPPORTED_MEDIA_TYPE","416REQUESTED_RANGE_NOT_SATISFIABLE","417EXPECTATION_FAILED","418I_AM_A_TEAPOT","419INSUFFICIENT_SPACE_ON_RESOURCE","420METHOD_FAILURE","421DESTINATION_LOCKED","422UNPROCESSABLE_ENTITY","423LOCKED","424FAILED_DEPENDENCY","426UPGRADE_REQUIRED","428PRECONDITION_REQUIRED","429TOO_MANY_REQUESTS","431REQUEST_HEADER_FIELDS_TOO_LARGE","451UNAVAILABLE_FOR_LEGAL_REASONS","500INTERNAL_SERVER_ERROR","501NOT_IMPLEMENTED","502BAD_GATEWAY","503SERVICE_UNAVAILABLE","504GATEWAY_TIMEOUT","505HTTP_VERSION_NOT_SUPPORTED","506VARIANT_ALSO_NEGOTIATES","507INSUFFICIENT_STORAGE","508LOOP_DETECTED","509BANDWIDTH_LIMIT_EXCEEDED","510NOT_EXTENDED","511NETWORK_AUTHENTICATION_REQUIRED"]},"statusCodeValue":{"type":"integer","format":"int32"}},"title":"ResponseEntity"},"View":{"type":"object","properties":{"contentType":{"type":"string"}},"title":"View"}}}
+2026-07-10 08:12:38.054.XNIO-1 task-11> INFO  T[260710081238-296c11f] U[] M[] - [CLIENT-REQ] GET /webjars/springfox-swagger-ui/fonts/titillium-web-v6-latin-700.woff2
+2026-07-10 08:12:38.056.XNIO-1 task-12> INFO  T[260710081238-6f9b0eb] U[] M[] - [CLIENT-REQ] GET /webjars/springfox-swagger-ui/fonts/open-sans-v15-latin-regular.woff2
+2026-07-10 08:12:38.057.XNIO-1 task-13> INFO  T[260710081238-31692b2] U[] M[] - [CLIENT-REQ] GET /csrf
+2026-07-10 08:12:38.059.XNIO-1 task-11> INFO  T[260710081238-296c11f] U[] M[] - [CLIENT-RES] GET /webjars/springfox-swagger-ui/fonts/titillium-web-v6-latin-700.woff2 304 4ms	
+2026-07-10 08:12:38.059.XNIO-1 task-12> INFO  T[260710081238-6f9b0eb] U[] M[] - [CLIENT-RES] GET /webjars/springfox-swagger-ui/fonts/open-sans-v15-latin-regular.woff2 304 3ms	
+2026-07-10 08:12:38.061.XNIO-1 task-13> INFO  T[260710081238-31692b2] U[] M[] - [CLIENT-RES] GET /csrf 404 3ms	
+2026-07-10 08:12:38.151.XNIO-1 task-14> INFO  T[260710081238-59bc6ac] U[] M[] - [CLIENT-REQ] GET /webjars/springfox-swagger-ui/fonts/open-sans-v15-latin-700.woff2
+2026-07-10 08:12:38.151.XNIO-1 task-15> INFO  T[260710081238-fdcc5e2] U[] M[] - [CLIENT-REQ] GET /webjars/springfox-swagger-ui/fonts/source-code-pro-v7-latin-300.woff2
+2026-07-10 08:12:38.154.XNIO-1 task-15> INFO  T[260710081238-fdcc5e2] U[] M[] - [CLIENT-RES] GET /webjars/springfox-swagger-ui/fonts/source-code-pro-v7-latin-300.woff2 304 2ms	
+2026-07-10 08:12:38.154.XNIO-1 task-14> INFO  T[260710081238-59bc6ac] U[] M[] - [CLIENT-RES] GET /webjars/springfox-swagger-ui/fonts/open-sans-v15-latin-700.woff2 304 3ms	
+2026-07-10 08:12:59.548.XNIO-1 task-16> INFO  T[260710081259-c98cb8c] U[] M[] - [CLIENT-REQ] GET /webjars/springfox-swagger-ui/fonts/source-code-pro-v7-latin-600.woff2
+2026-07-10 08:12:59.550.XNIO-1 task-16> INFO  T[260710081259-c98cb8c] U[] M[] - [CLIENT-RES] GET /webjars/springfox-swagger-ui/fonts/source-code-pro-v7-latin-600.woff2 304 1ms	
+2026-07-10 08:13:05.794.XNIO-1 task-17> INFO  T[260710081305-1eb65b2] U[] M[] - [CLIENT-REQ] GET /webjars/springfox-swagger-ui/fonts/titillium-web-v6-latin-regular.woff2
+2026-07-10 08:13:05.800.XNIO-1 task-17> INFO  T[260710081305-1eb65b2] U[] M[] - [CLIENT-RES] GET /webjars/springfox-swagger-ui/fonts/titillium-web-v6-latin-regular.woff2 304 2ms	
+2026-07-10 08:13:29.860.XNIO-1 task-18> INFO  T[260710081329-e80d355] U[] M[] - [CLIENT-REQ] POST /api/payments/test	{"amount":1000,"cardId":41,"correlationId":"12345","tranId":1}
+2026-07-10 08:13:29.905.pool-4-thread-7> INFO  T[] U[] M[] - card Á¶È¸
+2026-07-10 08:13:29.905.pool-4-thread-1> INFO  T[] U[] M[] - card Á¶È¸
+2026-07-10 08:13:29.905.pool-4-thread-10> INFO  T[] U[] M[] - card Á¶È¸
+2026-07-10 08:13:29.905.pool-4-thread-6> INFO  T[] U[] M[] - card Á¶È¸
+2026-07-10 08:13:29.905.pool-4-thread-3> INFO  T[] U[] M[] - card Á¶È¸
+2026-07-10 08:13:29.905.pool-4-thread-9> INFO  T[] U[] M[] - card Á¶È¸
+2026-07-10 08:13:29.905.pool-4-thread-8> INFO  T[] U[] M[] - card Á¶È¸
+2026-07-10 08:13:29.905.pool-4-thread-2> INFO  T[] U[] M[] - card Á¶È¸
+2026-07-10 08:13:29.905.pool-4-thread-4> INFO  T[] U[] M[] - card Á¶È¸
+2026-07-10 08:13:29.905.pool-4-thread-5> INFO  T[] U[] M[] - card Á¶È¸
+2026-07-10 08:13:30.090.XNIO-1 task-18> INFO  T[260710081329-e80d355] U[] M[] - [CLIENT-RES] POST /api/payments/test 200 229ms	
+2026-07-10 09:24:29.639.main> INFO  T[] U[] M[] - Starting DemoApplication on I-Y-KWON-D1 with PID 10348 (C:\Source\study\msa-toy\payment-service\build\classes\java\main started by y.kwon in C:\Source\study\msa-toy\payment-service)
+2026-07-10 09:24:29.639.main> INFO  T[] U[] M[] - The following profiles are active: base
+2026-07-10 09:24:30.575.main> INFO  T[] U[] M[] - Multiple Spring Data modules found, entering strict repository configuration mode!
+2026-07-10 09:24:30.575.main> INFO  T[] U[] M[] - Bootstrapping Spring Data repositories in DEFAULT mode.
+2026-07-10 09:24:30.708.main> INFO  T[] U[] M[] - Finished Spring Data repository scanning in 133ms. Found 3 repository interfaces.
+2026-07-10 09:24:30.718.main> INFO  T[] U[] M[] - Multiple Spring Data modules found, entering strict repository configuration mode!
+2026-07-10 09:24:30.718.main> INFO  T[] U[] M[] - Bootstrapping Spring Data repositories in DEFAULT mode.
+2026-07-10 09:24:30.734.main> INFO  T[] U[] M[] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.example.payment.core.repository.CardRepository.
+2026-07-10 09:24:30.734.main> INFO  T[] U[] M[] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.example.payment.core.repository.PaymentRepository.
+2026-07-10 09:24:30.734.main> INFO  T[] U[] M[] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.example.payment.entity.GradleModuleRepository.
+2026-07-10 09:24:30.734.main> INFO  T[] U[] M[] - Finished Spring Data repository scanning in 9ms. Found 0 repository interfaces.
+2026-07-10 09:24:31.082.main> INFO  T[] U[] M[] - Bean 'org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration' of type [org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration$$EnhancerBySpringCGLIB$$c9cadafc] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-07-10 09:24:31.829.main> WARN  T[] U[] M[] - UT026010: Buffer pool was not set on WebSocketDeploymentInfo, the default pool will be used
+2026-07-10 09:24:31.851.main> INFO  T[] U[] M[] - Initializing Spring embedded WebApplicationContext
+2026-07-10 09:24:31.851.main> INFO  T[] U[] M[] - Root WebApplicationContext: initialization completed in 2181 ms
+2026-07-10 09:24:32.452.main> INFO  T[] U[] M[] - HikariPool-1 - Starting...
+2026-07-10 09:24:33.144.main> INFO  T[] U[] M[] - HikariPool-1 - Start completed.
+2026-07-10 09:24:33.184.main> INFO  T[] U[] M[] - HHH000204: Processing PersistenceUnitInfo [
+	name: default
+	...]
+2026-07-10 09:24:33.232.main> INFO  T[] U[] M[] - HHH000412: Hibernate Core {5.3.11.Final}
+2026-07-10 09:24:33.232.main> INFO  T[] U[] M[] - HHH000206: hibernate.properties not found
+2026-07-10 09:24:33.390.main> INFO  T[] U[] M[] - HCANN000001: Hibernate Commons Annotations {5.0.4.Final}
+2026-07-10 09:24:33.570.main> INFO  T[] U[] M[] - HHH000400: Using dialect: org.hibernate.dialect.Oracle12cDialect
+2026-07-10 09:24:33.709.main> INFO  T[] U[] M[] - HHH000270: Type registration [byte[]] overrides previous : org.hibernate.type.BinaryType@796fe2b5
+2026-07-10 09:24:33.709.main> INFO  T[] U[] M[] - HHH000270: Type registration [[B] overrides previous : org.hibernate.type.BinaryType@796fe2b5
+2026-07-10 09:24:33.709.main> INFO  T[] U[] M[] - HHH000270: Type registration [Byte[]] overrides previous : org.hibernate.type.WrapperBinaryType@14fff5e7
+2026-07-10 09:24:33.709.main> INFO  T[] U[] M[] - HHH000270: Type registration [[Ljava.lang.Byte;] overrides previous : org.hibernate.type.WrapperBinaryType@14fff5e7
+2026-07-10 09:24:34.242.main> INFO  T[] U[] M[] - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-10 09:24:34.691.main> INFO  T[] U[] M[] - HHH000397: Using ASTQueryTranslatorFactory
+2026-07-10 09:24:35.087.main> WARN  T[] U[] M[] - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-07-10 09:24:35.172.main> INFO  T[] U[] M[] - Exposing 2 endpoint(s) beneath base path ''
+2026-07-10 09:24:35.266.main> INFO  T[] U[] M[] - Initializing ExecutorService 'apiGatewayRequestExecutor'
+2026-07-10 09:24:35.468.main> INFO  T[] U[] M[] - Loaded masking rules >> 
+body {}, 
+header {}, 
+query param {}, 
+url path {},
+list{}
+2026-07-10 09:24:35.486.main> INFO  T[] U[] M[] - Mapped URL path [/v2/api-docs] onto method [public org.springframework.http.ResponseEntity<springfox.documentation.spring.web.json.Json> springfox.documentation.swagger2.web.Swagger2Controller.getDocumentation(java.lang.String,javax.servlet.http.HttpServletRequest)]
+2026-07-10 09:24:36.085.main> INFO  T[] U[] M[] - Context refreshed
+2026-07-10 09:24:36.117.main> INFO  T[] U[] M[] - Found 1 custom documentation plugin(s)
+2026-07-10 09:24:36.157.main> INFO  T[] U[] M[] - Scanning for api listing references
+2026-07-10 09:24:36.338.main> INFO  T[] U[] M[] - Generating unique operation named: handleUsingGET_1
+2026-07-10 09:24:36.343.main> INFO  T[] U[] M[] - Generating unique operation named: handleUsingGET_2
+2026-07-10 09:24:36.401.main> INFO  T[] U[] M[] - XNIO version 3.3.8.Final
+2026-07-10 09:24:36.422.main> INFO  T[] U[] M[] - XNIO NIO Implementation Version 3.3.8.Final
+2026-07-10 09:24:36.751.main> INFO  T[] U[] M[] - Undertow started on port(s) 8082 (http) with context path ''
+2026-07-10 09:24:36.751.main> INFO  T[] U[] M[] - Started DemoApplication in 7.411 seconds (JVM running for 8.495)
+2026-07-10 09:25:35.025.XNIO-1 task-1> INFO  T[] U[] M[] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-07-10 09:25:35.025.XNIO-1 task-1> INFO  T[] U[] M[] - Initializing Servlet 'dispatcherServlet'
+2026-07-10 09:25:35.036.XNIO-1 task-1> INFO  T[] U[] M[] - Completed initialization in 11 ms
+2026-07-10 09:25:35.063.XNIO-1 task-1> INFO  T[260710092535-5211c4f] U[] M[] - [CLIENT-REQ] POST /api/payments/test	{"amount":1000,"cardId":41,"correlationId":"12345","tranId":1}
+2026-07-10 09:25:35.076.XNIO-1 task-1> INFO  T[260710092535-5211c4f] U[] M[] - [CLIENT-RES] POST /api/payments/test 404 45ms	
+2026-07-10 09:25:35.175.XNIO-1 task-2> INFO  T[260710092535-c9f9bd8] U[] M[] - [CLIENT-REQ] GET /webjars/springfox-swagger-ui/fonts/titillium-web-v6-latin-600.woff2
+2026-07-10 09:25:35.175.XNIO-1 task-2> INFO  T[260710092535-c9f9bd8] U[] M[] - [CLIENT-RES] GET /webjars/springfox-swagger-ui/fonts/titillium-web-v6-latin-600.woff2 304 5ms	
+2026-07-10 09:26:14.246.XNIO-1 task-3> INFO  T[260710092614-45607cf] U[] M[] - [CLIENT-REQ] GET /swagger-ui.html
+2026-07-10 09:26:14.251.XNIO-1 task-3> INFO  T[260710092614-45607cf] U[] M[] - [CLIENT-RES] GET /swagger-ui.html 304 4ms	
+2026-07-10 09:26:14.448.XNIO-1 task-4> INFO  T[260710092614-2d3df2f] U[] M[] - [CLIENT-REQ] GET /swagger-resources/configuration/ui
+2026-07-10 09:26:14.450.XNIO-1 task-5> INFO  T[260710092614-124ec60] U[] M[] - [CLIENT-REQ] GET /webjars/springfox-swagger-ui/favicon-32x32.png?v=2.9.2 
+2026-07-10 09:26:14.456.XNIO-1 task-5> INFO  T[260710092614-124ec60] U[] M[] - [CLIENT-RES] GET /webjars/springfox-swagger-ui/favicon-32x32.png 304 5ms	
+2026-07-10 09:26:14.482.XNIO-1 task-4> INFO  T[260710092614-2d3df2f] U[] M[] - [CLIENT-RES] GET /swagger-resources/configuration/ui 200 32ms	{"deepLinking":true,"displayOperationId":false,"defaultModelsExpandDepth":1,"defaultModelExpandDepth":1,"defaultModelRendering":"example","displayRequestDuration":false,"docExpansion":"none","filter":false,"operationsSorter":"alpha","showExtensions":false,"tagsSorter":"alpha","validatorUrl":"","apisSorter":"alpha","jsonEditor":false,"showRequestHeaders":false,"supportedSubmitMethods":["get","put","post","delete","options","head","patch","trace"]}
+2026-07-10 09:26:14.488.XNIO-1 task-6> INFO  T[260710092614-bd73407] U[] M[] - [CLIENT-REQ] GET /swagger-resources/configuration/security
+2026-07-10 09:26:14.495.XNIO-1 task-6> INFO  T[260710092614-bd73407] U[] M[] - [CLIENT-RES] GET /swagger-resources/configuration/security 200 6ms	{}
+2026-07-10 09:26:14.502.XNIO-1 task-7> INFO  T[260710092614-e59b103] U[] M[] - [CLIENT-REQ] GET /swagger-resources
+2026-07-10 09:26:14.507.XNIO-1 task-7> INFO  T[260710092614-e59b103] U[] M[] - [CLIENT-RES] GET /swagger-resources 200 4ms	[{"name":"EMP","url":"/v2/api-docs?group=EMP","swaggerVersion":"2.0","location":"/v2/api-docs?group=EMP"}]
+2026-07-10 09:26:14.526.XNIO-1 task-8> INFO  T[260710092614-d392765] U[] M[] - [CLIENT-REQ] GET /v2/api-docs?group=EMP 
+2026-07-10 09:26:14.534.XNIO-1 task-9> INFO  T[260710092614-bae9cea] U[] M[] - [CLIENT-REQ] GET /
+2026-07-10 09:26:14.535.XNIO-1 task-9> INFO  T[260710092614-bae9cea] U[] M[] - [CLIENT-RES] GET / 200 2ms	HelloWorld
+2026-07-10 09:26:14.543.XNIO-1 task-10> INFO  T[260710092614-9639359] U[] M[] - [CLIENT-REQ] GET /csrf
+2026-07-10 09:26:14.543.XNIO-1 task-10> INFO  T[260710092614-9639359] U[] M[] - [CLIENT-RES] GET /csrf 404 2ms	
+2026-07-10 09:26:14.618.XNIO-1 task-8> INFO  T[260710092614-d392765] U[] M[] - [CLIENT-RES] GET /v2/api-docs 200 89ms	{"swagger":"2.0","info":{"description":"ê²°ì œAPI","version":"1.0.0","title":"Payment-serviceAPI","license":{"name":"License:KONAI"}},"host":"localhost:8082","basePath":"/","tags":[{"name":"basic-error-controller","description":"BasicErrorController"},{"name":"demo-controller","description":"DemoController"},{"name":"gradle-module-controller","description":"GradleModuleController"},{"name":"health-controller","description":"HealthController"},{"name":"operation-handler","description":"OperationHandler"},{"name":"pay-api","description":"PayApi"}],"paths":{"/":{"get":{"tags":["demo-controller"],"summary":"hello","operationId":"helloUsingGET","produces":["*/*"],"responses":{"200":{"description":"OK","schema":{"type":"string"}},"401":{"description":"Unauthorized"},"403":{"description":"Forbidden"},"404":{"description":"NotFound"}},"deprecated":false}},"/api/GradleModule":{"put":{"tags":["gradle-module-controller"],"summary":"ëª¨ë“ˆ? •ë³??ˆ˜? •","description":"ëª¨ë“ˆ? •ë³??ˆ˜? •(id,name,description,script,group_name,group_owner,relation_config)","operationId":"updateModuleUsingPUT","consumes":["application/json"],"produces":["application/json;charset=UTF-8"],"parameters":[{"in":"body","name":"req","description":"?ˆ˜? •?• ëª¨ë“ˆ","required":true,"schema":{"$ref":"#/definitions/GradleModuleUpdateReq"}}],"responses":{"200":{"description":"?„±ê³?","schema":{"$ref":"#/definitions/ResponseEntity"}},"201":{"description":"Created"},"400":{"description":"?‹¤?Œ¨"},"401":{"description":"Unauthorized"},"403":{"description":"Forbidden"},"404":{"description":"NotFound"}},"deprecated":false},"delete":{"tags":["gradle-module-controller"],"summary":"ëª¨ë“ˆ? •ë³??‚­? œ","description":"ëª¨ë“ˆ? •ë³??‚­? œ(id)","operationId":"deleteModuleUsingDELETE","produces":["application/json;charset=UTF-8"],"parameters":[{"in":"body","name":"req","description":"?‚­? œ?• ëª¨ë“ˆ","required":true,"schema":{"$ref":"#/definitions/GradleModuleDeleteReq"}}],"responses":{"200":{"description":"?„±ê³?","schema":{"$ref":"#/definitions/ResponseEntity"}},"204":{"description":"NoContent"},"400":{"description":"?‹¤?Œ¨"},"401":{"description":"Unauthorized"},"403":{"description":"Forbidden"}},"deprecated":false}},"/api/GradleModule/gradle-module":{"post":{"tags":["gradle-module-controller"],"summary":"ëª¨ë“ˆ? •ë³????ž¥","description":"ëª¨ë“ˆ? •ë³????ž¥(name,description,script,group_name,group_owner,relation_config)","operationId":"saveModuleUsingPOST","consumes":["application/json"],"produces":["application/json;charset=UTF-8"],"parameters":[{"in":"body","name":"request","description":"???ž¥?• ëª¨ë“ˆ","required":true,"schema":{"$ref":"#/definitions/GradleModuleRequestDto"}}],"responses":{"200":{"description":"?„±ê³?","schema":{"type":"object"}},"201":{"description":"Created"},"400":{"description":"?‹¤?Œ¨"},"401":{"description":"Unauthorized"},"403":{"description":"Forbidden"},"404":{"description":"NotFound"}},"deprecated":false}},"/api/GradleModule/gradle-module/{id}":{"get":{"tags":["gradle-module-controller"],"summary":"?‹¨?¼ëª¨ë“ˆ? •ë³?ì¡°íšŒ","description":"?‹¨?¼ëª¨ë“ˆ? •ë³?ì¡°íšŒ","operationId":"getModuleUsingGET","produces":["application/json;charset=UTF-8"],"parameters":[{"name":"id","in":"query","description":"id","required":true,"type":"string"}],"responses":{"200":{"description":"?„±ê³?","schema":{"$ref":"#/definitions/GradleModuleResponseDto"}},"400":{"description":"?‹¤?Œ¨"},"401":{"description":"Unauthorized"},"403":{"description":"Forbidden"},"404":{"description":"NotFound"}},"deprecated":false}},"/api/payments":{"post":{"tags":["pay-api"],"summary":"approve","operationId":"approveUsingPOST","consumes":["application/json"],"produces":["*/*"],"parameters":[{"in":"body","name":"request","description":"request","required":true,"schema":{"$ref":"#/definitions/PaymentRequest"}}],"responses":{"200":{"description":"OK","schema":{"$ref":"#/definitions/BaseResponseÂ«PaymentResponseÂ»"}},"201":{"description":"Created"},"401":{"description":"Unauthorized"},"403":{"description":"Forbidden"},"404":{"description":"NotFound"}},"deprecated":false}},"/error":{"get":{"tags":["basic-error-controller"],"summary":"errorHtml","operationId":"errorHtmlUsingGET","produces":["text/html"],"responses":{"200":{"description":"OK","schema":{"$ref":"#/definitions/ModelAndView"}},"401":{"description":"Unauthorized"},"403":{"description":"Forbidden"},"404":{"description":"NotFound"}},"deprecated":false},"head":{"tags":["basic-error-controller"],"summary":"errorHtml","operationId":"errorHtmlUsingHEAD","consumes":["application/json"],"produces":["text/html"],"responses":{"200":{"description":"OK","schema":{"$ref":"#/definitions/ModelAndView"}},"204":{"description":"NoContent"},"401":{"description":"Unauthorized"},"403":{"description":"Forbidden"}},"deprecated":false},"post":{"tags":["basic-error-controller"],"summary":"errorHtml","operationId":"errorHtmlUsingPOST","consumes":["application/json"],"produces":["text/html"],"responses":{"200":{"description":"OK","schema":{"$ref":"#/definitions/ModelAndView"}},"201":{"description":"Created"},"401":{"description":"Unauthorized"},"403":{"description":"Forbidden"},"404":{"description":"NotFound"}},"deprecated":false},"put":{"tags":["basic-error-controller"],"summary":"errorHtml","operationId":"errorHtmlUsingPUT","consumes":["application/json"],"produces":["text/html"],"responses":{"200":{"description":"OK","schema":{"$ref":"#/definitions/ModelAndView"}},"201":{"description":"Created"},"401":{"description":"Unauthorized"},"403":{"description":"Forbidden"},"404":{"description":"NotFound"}},"deprecated":false},"delete":{"tags":["basic-error-controller"],"summary":"errorHtml","operationId":"errorHtmlUsingDELETE","produces":["text/html"],"responses":{"200":{"description":"OK","schema":{"$ref":"#/definitions/ModelAndView"}},"204":{"description":"NoContent"},"401":{"description":"Unauthorized"},"403":{"description":"Forbidden"}},"deprecated":false},"options":{"tags":["basic-error-controller"],"summary":"errorHtml","operationId":"errorHtmlUsingOPTIONS","consumes":["application/json"],"produces":["text/html"],"responses":{"200":{"description":"OK","schema":{"$ref":"#/definitions/ModelAndView"}},"204":{"description":"NoContent"},"401":{"description":"Unauthorized"},"403":{"description":"Forbidden"}},"deprecated":false},"patch":{"tags":["basic-error-controller"],"summary":"errorHtml","operationId":"errorHtmlUsingPATCH","consumes":["application/json"],"produces":["text/html"],"responses":{"200":{"description":"OK","schema":{"$ref":"#/definitions/ModelAndView"}},"204":{"description":"NoContent"},"401":{"description":"Unauthorized"},"403":{"description":"Forbidden"}},"deprecated":false}},"/health":{"get":{"tags":["operation-handler"],"summary":"handle","operationId":"handleUsingGET_2","produces":["application/json","application/vnd.spring-boot.actuator.v2+json"],"parameters":[{"in":"body","name":"body","description":"body","required":false,"schema":{"type":"object","additionalProperties":{"type":"string"}}}],"responses":{"200":{"description":"OK","schema":{"type":"object"}},"401":{"description":"Unauthorized"},"403":{"description":"Forbidden"},"404":{"description":"NotFound"}},"deprecated":false}},"/health/{component}":{"get":{"tags":["operation-handler"],"summary":"handle","operationId":"handleUsingGET_1","produces":["application/json","application/vnd.spring-boot.actuator.v2+json"],"parameters":[{"in":"body","name":"body","description":"body","required":false,"schema":{"type":"object","additionalProperties":{"type":"string"}}}],"responses":{"200":{"description":"OK","schema":{"type":"object"}},"401":{"description":"Unauthorized"},"403":{"description":"Forbidden"},"404":{"description":"NotFound"}},"deprecated":false}},"/health/{component}/{instance}":{"get":{"tags":["operation-handler"],"summary":"handle","operationId":"handleUsingGET","produces":["application/json","application/vnd.spring-boot.actuator.v2+json"],"parameters":[{"in":"body","name":"body","description":"body","required":false,"schema":{"type":"object","additionalProperties":{"type":"string"}}}],"responses":{"200":{"description":"OK","schema":{"type":"object"}},"401":{"description":"Unauthorized"},"403":{"description":"Forbidden"},"404":{"description":"NotFound"}},"deprecated":false}},"/ping":{"get":{"tags":["health-controller"],"summary":"ping","operationId":"pingUsingGET","produces":["*/*"],"responses":{"200":{"description":"OK","schema":{"type":"string"}},"401":{"description":"Unauthorized"},"403":{"description":"Forbidden"},"404":{"description":"NotFound"}},"deprecated":false}},"/shutdown":{"post":{"tags":["operation-handler"],"summary":"handle","operationId":"handleUsingPOST","consumes":["application/json"],"produces":["application/json","application/vnd.spring-boot.actuator.v2+json"],"parameters":[{"in":"body","name":"body","description":"body","required":false,"schema":{"type":"object","additionalProperties":{"type":"string"}}}],"responses":{"200":{"description":"OK","schema":{"type":"object"}},"201":{"description":"Created"},"401":{"description":"Unauthorized"},"403":{"description":"Forbidden"},"404":{"description":"NotFound"}},"deprecated":false}}},"definitions":{"BaseResponseÂ«PaymentResponseÂ»":{"type":"object","properties":{"code":{"type":"string"},"data":{"$ref":"#/definitions/PaymentResponse"},"message":{"type":"string"}},"title":"BaseResponseÂ«PaymentResponseÂ»"},"GradleModuleDeleteReq":{"type":"object","properties":{"id":{"type":"string","description":"?‹œ???Š¤"}},"title":"GradleModuleDeleteReq"},"GradleModuleRequestDto":{"type":"object","properties":{"name":{"type":"string","example":"swagger","description":"?¼?´ë¸ŒëŸ¬ë¦??´ë¦?"},"description":{"type":"string","example":"APIDocument","description":"?¼?´ë¸ŒëŸ¬ë¦??„¤ëª?"},"script":{"type":"string","example":"compile(\"com.konasl.commonlibs:swagger-ui:4.0.1-nexuspay\")","description":"?Š¤?¬ë¦½íŠ¸"},"groupName":{"type":"string","example":"dependencies(default=NONE)","description":"ê·¸ë£¹?´ë¦?"},"groupOwner":{"type":"string","example":"buildscript(default=NONE)","description":"ê·¸ë£¹?†Œ?œ ?ž"},"relationConfig":{"type":"string","example":"ApplicationHealthIndicator(default=NONE)","description":"?¼?´ë¸ŒëŸ¬ë¦?defaultconfig?ŒŒ?¼"}},"title":"GradleModuleRequestDto"},"GradleModuleResponseDto":{"type":"object","properties":{"id":{"type":"string","example":1,"description":"ê³ ìœ ?•„?´?””"},"name":{"type":"string","example":"swagger","description":"?¼?´ë¸ŒëŸ¬ë¦??´ë¦?"},"description":{"type":"string","example":"APIDocument","description":"?¼?´ë¸ŒëŸ¬ë¦??„¤ëª?"},"script":{"type":"string","example":"compile(\"com.konasl.commonlibs:swagger-ui:4.0.1-nexuspay\")","description":"?Š¤?¬ë¦½íŠ¸"},"groupName":{"type":"string","example":"dependencies(default=NONE)","description":"ê·¸ë£¹?´ë¦?"},"groupOwner":{"type":"string","example":"buildscript(default=NONE)","description":"ê·¸ë£¹?†Œ?œ ?ž"},"relationConfig":{"type":"string","example":"ApplicationHealthIndicator(default=NONE)","description":"?¼?´ë¸ŒëŸ¬ë¦?defaultconfig?ŒŒ?¼"}},"title":"GradleModuleResponseDto"},"GradleModuleUpdateReq":{"type":"object","properties":{"id":{"type":"string","description":"?‹œ???Š¤"},"name":{"type":"string","description":"?¼?´ë¸ŒëŸ¬ë¦??´ë¦?"},"description":{"type":"string","description":"?¼?´ë¸ŒëŸ¬ë¦??„¤ëª?"},"script":{"type":"string","description":"?Š¤?¬ë¦½íŠ¸"},"groupName":{"type":"string","description":"ê·¸ë£¹?´ë¦?"},"groupOwner":{"type":"string","description":"ê·¸ë£¹?†Œ?œ ?ž"},"relationConfig":{"type":"string","description":"?¼?´ë¸ŒëŸ¬ë¦?defaultconfig?ŒŒ?¼"}},"title":"GradleModuleUpdateReq"},"ModelAndView":{"type":"object","properties":{"empty":{"type":"boolean"},"model":{"type":"object"},"modelMap":{"type":"object","additionalProperties":{"type":"object"}},"reference":{"type":"boolean"},"status":{"type":"string","enum":["100CONTINUE","101SWITCHING_PROTOCOLS","102PROCESSING","103CHECKPOINT","200OK","201CREATED","202ACCEPTED","203NON_AUTHORITATIVE_INFORMATION","204NO_CONTENT","205RESET_CONTENT","206PARTIAL_CONTENT","207MULTI_STATUS","208ALREADY_REPORTED","226IM_USED","300MULTIPLE_CHOICES","301MOVED_PERMANENTLY","302FOUND","302MOVED_TEMPORARILY","303SEE_OTHER","304NOT_MODIFIED","305USE_PROXY","307TEMPORARY_REDIRECT","308PERMANENT_REDIRECT","400BAD_REQUEST","401UNAUTHORIZED","402PAYMENT_REQUIRED","403FORBIDDEN","404NOT_FOUND","405METHOD_NOT_ALLOWED","406NOT_ACCEPTABLE","407PROXY_AUTHENTICATION_REQUIRED","408REQUEST_TIMEOUT","409CONFLICT","410GONE","411LENGTH_REQUIRED","412PRECONDITION_FAILED","413PAYLOAD_TOO_LARGE","413REQUEST_ENTITY_TOO_LARGE","414URI_TOO_LONG","414REQUEST_URI_TOO_LONG","415UNSUPPORTED_MEDIA_TYPE","416REQUESTED_RANGE_NOT_SATISFIABLE","417EXPECTATION_FAILED","418I_AM_A_TEAPOT","419INSUFFICIENT_SPACE_ON_RESOURCE","420METHOD_FAILURE","421DESTINATION_LOCKED","422UNPROCESSABLE_ENTITY","423LOCKED","424FAILED_DEPENDENCY","426UPGRADE_REQUIRED","428PRECONDITION_REQUIRED","429TOO_MANY_REQUESTS","431REQUEST_HEADER_FIELDS_TOO_LARGE","451UNAVAILABLE_FOR_LEGAL_REASONS","500INTERNAL_SERVER_ERROR","501NOT_IMPLEMENTED","502BAD_GATEWAY","503SERVICE_UNAVAILABLE","504GATEWAY_TIMEOUT","505HTTP_VERSION_NOT_SUPPORTED","506VARIANT_ALSO_NEGOTIATES","507INSUFFICIENT_STORAGE","508LOOP_DETECTED","509BANDWIDTH_LIMIT_EXCEEDED","510NOT_EXTENDED","511NETWORK_AUTHENTICATION_REQUIRED"]},"view":{"$ref":"#/definitions/View"},"viewName":{"type":"string"}},"title":"ModelAndView"},"PaymentRequest":{"type":"object","properties":{"amount":{"type":"integer","format":"int64"},"cardId":{"type":"integer","format":"int64"},"correlationId":{"type":"string"},"tranId":{"type":"integer","format":"int64"}},"title":"PaymentRequest"},"PaymentResponse":{"type":"object","properties":{"amount":{"type":"integer","format":"int64"},"cardId":{"type":"integer","format":"int64"},"correlationId":{"type":"string"},"createdAt":{"type":"string","example":"yyyy-MM-dd'T'HH:mm:ss"},"paymentId":{"type":"integer","format":"int64"},"responseCode":{"type":"string"},"status":{"type":"string"},"tranId":{"type":"integer","format":"int64"}},"title":"PaymentResponse"},"ResponseEntity":{"type":"object","properties":{"body":{"type":"object"},"statusCode":{"type":"string","enum":["100CONTINUE","101SWITCHING_PROTOCOLS","102PROCESSING","103CHECKPOINT","200OK","201CREATED","202ACCEPTED","203NON_AUTHORITATIVE_INFORMATION","204NO_CONTENT","205RESET_CONTENT","206PARTIAL_CONTENT","207MULTI_STATUS","208ALREADY_REPORTED","226IM_USED","300MULTIPLE_CHOICES","301MOVED_PERMANENTLY","302FOUND","302MOVED_TEMPORARILY","303SEE_OTHER","304NOT_MODIFIED","305USE_PROXY","307TEMPORARY_REDIRECT","308PERMANENT_REDIRECT","400BAD_REQUEST","401UNAUTHORIZED","402PAYMENT_REQUIRED","403FORBIDDEN","404NOT_FOUND","405METHOD_NOT_ALLOWED","406NOT_ACCEPTABLE","407PROXY_AUTHENTICATION_REQUIRED","408REQUEST_TIMEOUT","409CONFLICT","410GONE","411LENGTH_REQUIRED","412PRECONDITION_FAILED","413PAYLOAD_TOO_LARGE","413REQUEST_ENTITY_TOO_LARGE","414URI_TOO_LONG","414REQUEST_URI_TOO_LONG","415UNSUPPORTED_MEDIA_TYPE","416REQUESTED_RANGE_NOT_SATISFIABLE","417EXPECTATION_FAILED","418I_AM_A_TEAPOT","419INSUFFICIENT_SPACE_ON_RESOURCE","420METHOD_FAILURE","421DESTINATION_LOCKED","422UNPROCESSABLE_ENTITY","423LOCKED","424FAILED_DEPENDENCY","426UPGRADE_REQUIRED","428PRECONDITION_REQUIRED","429TOO_MANY_REQUESTS","431REQUEST_HEADER_FIELDS_TOO_LARGE","451UNAVAILABLE_FOR_LEGAL_REASONS","500INTERNAL_SERVER_ERROR","501NOT_IMPLEMENTED","502BAD_GATEWAY","503SERVICE_UNAVAILABLE","504GATEWAY_TIMEOUT","505HTTP_VERSION_NOT_SUPPORTED","506VARIANT_ALSO_NEGOTIATES","507INSUFFICIENT_STORAGE","508LOOP_DETECTED","509BANDWIDTH_LIMIT_EXCEEDED","510NOT_EXTENDED","511NETWORK_AUTHENTICATION_REQUIRED"]},"statusCodeValue":{"type":"integer","format":"int32"}},"title":"ResponseEntity"},"View":{"type":"object","properties":{"contentType":{"type":"string"}},"title":"View"}}}
+2026-07-10 09:26:31.432.XNIO-1 task-11> INFO  T[260710092631-fa7f9b7] U[] M[] - [CLIENT-REQ] POST /api/payments	{"amount":1000,"cardId":41,"correlationId":"12345","tranId":1}
+2026-07-10 09:26:31.562.XNIO-1 task-11> INFO  T[260710092631-fa7f9b7] U[] M[] - Starting without optional epoll library
+2026-07-10 09:26:31.562.XNIO-1 task-11> INFO  T[260710092631-fa7f9b7] U[] M[] - Starting without optional kqueue library
+2026-07-10 09:26:32.447.XNIO-1 task-11> INFO  T[260710092631-fa7f9b7] U[] M[] - card Á¶È¸
+2026-07-10 09:26:32.568.XNIO-1 task-11> INFO  T[260710092631-fa7f9b7] U[] M[] - [CLIENT-RES] POST /api/payments 200 1132ms	{"code":"22_0000_000","message":"SUCCESS","data":{"paymentId":101,"tranId":1,"cardId":41,"amount":1000,"status":"APPROVED","responseCode":"00","correlationId":"12345","createdAt":"2026-07-10T09:26:32"}}
+2026-07-10 09:29:56.136.XNIO-1 task-12> INFO  T[260710092956-ec28a36] U[] M[] - [CLIENT-REQ] POST /api/payments	{"tranId":1,"cardId":41,"amount":1000,"correlationId":"1234"}
+2026-07-10 09:29:56.148.XNIO-1 task-12> WARN  T[260710092956-ec28a36] U[] M[] - biz error: 22_1001_000
+2026-07-10 09:29:56.149.XNIO-1 task-12> INFO  T[260710092956-ec28a36] U[] M[] - [CLIENT-RES] POST /api/payments 200 13ms	{"code":"22_1001_000","message":"?ž˜ëª»ëœ?š”ì²?"}
+2026-07-10 09:29:56.155.XNIO-1 task-13> INFO  T[260710092956-a135c37] U[] M[] - [CLIENT-REQ] POST /api/payments	{"tranId":1,"cardId":41,"amount":1000,"correlationId":"1234"}
+2026-07-10 09:29:56.160.XNIO-1 task-13> WARN  T[260710092956-a135c37] U[] M[] - biz error: 22_1001_000
+2026-07-10 09:29:56.161.XNIO-1 task-13> INFO  T[260710092956-a135c37] U[] M[] - [CLIENT-RES] POST /api/payments 200 5ms	{"code":"22_1001_000","message":"?ž˜ëª»ëœ?š”ì²?"}
+2026-07-10 09:29:56.280.XNIO-1 task-14> INFO  T[260710092956-b2fe186] U[] M[] - [CLIENT-REQ] POST /api/payments	{"tranId":1,"cardId":41,"amount":1000,"correlationId":"1234"}
+2026-07-10 09:29:56.284.XNIO-1 task-14> WARN  T[260710092956-b2fe186] U[] M[] - biz error: 22_1001_000
+2026-07-10 09:29:56.285.XNIO-1 task-14> INFO  T[260710092956-b2fe186] U[] M[] - [CLIENT-RES] POST /api/payments 200 5ms	{"code":"22_1001_000","message":"?ž˜ëª»ëœ?š”ì²?"}
+2026-07-10 09:29:56.393.XNIO-1 task-15> INFO  T[260710092956-db638b0] U[] M[] - [CLIENT-REQ] POST /api/payments	{"tranId":1,"cardId":41,"amount":1000,"correlationId":"1234"}
+2026-07-10 09:29:56.398.XNIO-1 task-15> WARN  T[260710092956-db638b0] U[] M[] - biz error: 22_1001_000
+2026-07-10 09:29:56.399.XNIO-1 task-15> INFO  T[260710092956-db638b0] U[] M[] - [CLIENT-RES] POST /api/payments 200 5ms	{"code":"22_1001_000","message":"?ž˜ëª»ëœ?š”ì²?"}
+2026-07-10 09:29:56.515.XNIO-1 task-16> INFO  T[260710092956-d0192df] U[] M[] - [CLIENT-REQ] POST /api/payments	{"tranId":1,"cardId":41,"amount":1000,"correlationId":"1234"}
+2026-07-10 09:29:56.519.XNIO-1 task-16> WARN  T[260710092956-d0192df] U[] M[] - biz error: 22_1001_000
+2026-07-10 09:29:56.520.XNIO-1 task-16> INFO  T[260710092956-d0192df] U[] M[] - [CLIENT-RES] POST /api/payments 200 5ms	{"code":"22_1001_000","message":"?ž˜ëª»ëœ?š”ì²?"}
+2026-07-10 09:29:56.639.XNIO-1 task-17> INFO  T[260710092956-6c7e171] U[] M[] - [CLIENT-REQ] POST /api/payments	{"tranId":1,"cardId":41,"amount":1000,"correlationId":"1234"}
+2026-07-10 09:29:56.643.XNIO-1 task-17> WARN  T[260710092956-6c7e171] U[] M[] - biz error: 22_1001_000
+2026-07-10 09:29:56.644.XNIO-1 task-17> INFO  T[260710092956-6c7e171] U[] M[] - [CLIENT-RES] POST /api/payments 200 5ms	{"code":"22_1001_000","message":"?ž˜ëª»ëœ?š”ì²?"}
+2026-07-10 09:29:56.765.XNIO-1 task-18> INFO  T[260710092956-8a952f3] U[] M[] - [CLIENT-REQ] POST /api/payments	{"tranId":1,"cardId":41,"amount":1000,"correlationId":"1234"}
+2026-07-10 09:29:56.769.XNIO-1 task-18> WARN  T[260710092956-8a952f3] U[] M[] - biz error: 22_1001_000
+2026-07-10 09:29:56.770.XNIO-1 task-18> INFO  T[260710092956-8a952f3] U[] M[] - [CLIENT-RES] POST /api/payments 200 5ms	{"code":"22_1001_000","message":"?ž˜ëª»ëœ?š”ì²?"}
+2026-07-10 09:29:56.888.XNIO-1 task-19> INFO  T[260710092956-73b9227] U[] M[] - [CLIENT-REQ] POST /api/payments	{"tranId":1,"cardId":41,"amount":1000,"correlationId":"1234"}
+2026-07-10 09:29:56.892.XNIO-1 task-19> WARN  T[260710092956-73b9227] U[] M[] - biz error: 22_1001_000
+2026-07-10 09:29:56.893.XNIO-1 task-19> INFO  T[260710092956-73b9227] U[] M[] - [CLIENT-RES] POST /api/payments 200 5ms	{"code":"22_1001_000","message":"?ž˜ëª»ëœ?š”ì²?"}
+2026-07-10 09:30:55.474.main> INFO  T[] U[] M[] - Starting DemoApplication on I-Y-KWON-D1 with PID 24312 (C:\Source\study\msa-toy\payment-service\build\classes\java\main started by y.kwon in C:\Source\study\msa-toy\payment-service)
+2026-07-10 09:30:55.476.main> INFO  T[] U[] M[] - The following profiles are active: base
+2026-07-10 09:30:56.439.main> INFO  T[] U[] M[] - Multiple Spring Data modules found, entering strict repository configuration mode!
+2026-07-10 09:30:56.441.main> INFO  T[] U[] M[] - Bootstrapping Spring Data repositories in DEFAULT mode.
+2026-07-10 09:30:56.579.main> INFO  T[] U[] M[] - Finished Spring Data repository scanning in 132ms. Found 3 repository interfaces.
+2026-07-10 09:30:56.586.main> INFO  T[] U[] M[] - Multiple Spring Data modules found, entering strict repository configuration mode!
+2026-07-10 09:30:56.586.main> INFO  T[] U[] M[] - Bootstrapping Spring Data repositories in DEFAULT mode.
+2026-07-10 09:30:56.601.main> INFO  T[] U[] M[] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.example.payment.core.repository.CardRepository.
+2026-07-10 09:30:56.601.main> INFO  T[] U[] M[] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.example.payment.core.repository.PaymentRepository.
+2026-07-10 09:30:56.602.main> INFO  T[] U[] M[] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.example.payment.entity.GradleModuleRepository.
+2026-07-10 09:30:56.602.main> INFO  T[] U[] M[] - Finished Spring Data repository scanning in 10ms. Found 0 repository interfaces.
+2026-07-10 09:30:56.959.main> INFO  T[] U[] M[] - Bean 'org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration' of type [org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration$$EnhancerBySpringCGLIB$$45c4f652] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-07-10 09:30:57.762.main> WARN  T[] U[] M[] - UT026010: Buffer pool was not set on WebSocketDeploymentInfo, the default pool will be used
+2026-07-10 09:30:57.778.main> INFO  T[] U[] M[] - Initializing Spring embedded WebApplicationContext
+2026-07-10 09:30:57.778.main> INFO  T[] U[] M[] - Root WebApplicationContext: initialization completed in 2276 ms
+2026-07-10 09:30:58.318.main> INFO  T[] U[] M[] - HikariPool-1 - Starting...
+2026-07-10 09:30:58.975.main> INFO  T[] U[] M[] - HikariPool-1 - Start completed.
+2026-07-10 09:30:59.031.main> INFO  T[] U[] M[] - HHH000204: Processing PersistenceUnitInfo [
+	name: default
+	...]
+2026-07-10 09:30:59.084.main> INFO  T[] U[] M[] - HHH000412: Hibernate Core {5.3.11.Final}
+2026-07-10 09:30:59.085.main> INFO  T[] U[] M[] - HHH000206: hibernate.properties not found
+2026-07-10 09:30:59.232.main> INFO  T[] U[] M[] - HCANN000001: Hibernate Commons Annotations {5.0.4.Final}
+2026-07-10 09:30:59.407.main> INFO  T[] U[] M[] - HHH000400: Using dialect: org.hibernate.dialect.Oracle12cDialect
+2026-07-10 09:30:59.542.main> INFO  T[] U[] M[] - HHH000270: Type registration [byte[]] overrides previous : org.hibernate.type.BinaryType@663cf5d7
+2026-07-10 09:30:59.542.main> INFO  T[] U[] M[] - HHH000270: Type registration [[B] overrides previous : org.hibernate.type.BinaryType@663cf5d7
+2026-07-10 09:30:59.543.main> INFO  T[] U[] M[] - HHH000270: Type registration [Byte[]] overrides previous : org.hibernate.type.WrapperBinaryType@9cb927e
+2026-07-10 09:30:59.543.main> INFO  T[] U[] M[] - HHH000270: Type registration [[Ljava.lang.Byte;] overrides previous : org.hibernate.type.WrapperBinaryType@9cb927e
+2026-07-10 09:31:00.098.main> INFO  T[] U[] M[] - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-10 09:31:00.554.main> INFO  T[] U[] M[] - HHH000397: Using ASTQueryTranslatorFactory
+2026-07-10 09:31:00.926.main> WARN  T[] U[] M[] - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-07-10 09:31:01.024.main> INFO  T[] U[] M[] - Exposing 2 endpoint(s) beneath base path ''
+2026-07-10 09:31:01.114.main> INFO  T[] U[] M[] - Initializing ExecutorService 'apiGatewayRequestExecutor'
+2026-07-10 09:31:01.305.main> INFO  T[] U[] M[] - Loaded masking rules >> 
+body {}, 
+header {}, 
+query param {}, 
+url path {},
+list{}
+2026-07-10 09:31:01.319.main> INFO  T[] U[] M[] - Mapped URL path [/v2/api-docs] onto method [public org.springframework.http.ResponseEntity<springfox.documentation.spring.web.json.Json> springfox.documentation.swagger2.web.Swagger2Controller.getDocumentation(java.lang.String,javax.servlet.http.HttpServletRequest)]
+2026-07-10 09:31:01.935.main> INFO  T[] U[] M[] - Context refreshed
+2026-07-10 09:31:01.959.main> INFO  T[] U[] M[] - Found 1 custom documentation plugin(s)
+2026-07-10 09:31:01.988.main> INFO  T[] U[] M[] - Scanning for api listing references
+2026-07-10 09:31:02.161.main> INFO  T[] U[] M[] - Generating unique operation named: handleUsingGET_1
+2026-07-10 09:31:02.163.main> INFO  T[] U[] M[] - Generating unique operation named: handleUsingGET_2
+2026-07-10 09:31:02.215.main> INFO  T[] U[] M[] - XNIO version 3.3.8.Final
+2026-07-10 09:31:02.233.main> INFO  T[] U[] M[] - XNIO NIO Implementation Version 3.3.8.Final
+2026-07-10 09:31:02.577.main> INFO  T[] U[] M[] - Undertow started on port(s) 8082 (http) with context path ''
+2026-07-10 09:31:02.578.main> INFO  T[] U[] M[] - Started DemoApplication in 7.405 seconds (JVM running for 8.497)
+2026-07-10 09:31:07.027.XNIO-1 task-1> INFO  T[] U[] M[] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-07-10 09:31:07.027.XNIO-1 task-1> INFO  T[] U[] M[] - Initializing Servlet 'dispatcherServlet'
+2026-07-10 09:31:07.032.XNIO-1 task-1> INFO  T[] U[] M[] - Completed initialization in 5 ms
+2026-07-10 09:31:07.054.XNIO-1 task-1> INFO  T[260710093107-8b9ead1] U[] M[] - [CLIENT-REQ] POST /api/payments	{"tranId":2,"cardId":41,"amount":1000,"correlationId":"1234"}
+2026-07-10 09:31:07.114.XNIO-1 task-1> INFO  T[260710093107-8b9ead1] U[] M[] - card Á¶È¸
+2026-07-10 09:31:07.114.XNIO-1 task-2> INFO  T[260710093107-3fe5e22] U[] M[] - [CLIENT-REQ] POST /api/payments	{"tranId":2,"cardId":41,"amount":1000,"correlationId":"1234"}
+2026-07-10 09:31:07.118.XNIO-1 task-2> INFO  T[260710093107-3fe5e22] U[] M[] - card Á¶È¸
+2026-07-10 09:31:07.242.XNIO-1 task-3> INFO  T[260710093107-535bead] U[] M[] - [CLIENT-REQ] POST /api/payments	{"tranId":2,"cardId":41,"amount":1000,"correlationId":"1234"}
+2026-07-10 09:31:07.244.XNIO-1 task-3> INFO  T[260710093107-535bead] U[] M[] - card Á¶È¸
+2026-07-10 09:31:07.248.XNIO-1 task-1> INFO  T[260710093107-8b9ead1] U[] M[] - [CLIENT-RES] POST /api/payments 200 204ms	{"code":"22_0000_000","message":"SUCCESS","data":{"paymentId":102,"tranId":2,"cardId":41,"amount":1000,"status":"APPROVED","responseCode":"00","correlationId":"1234","createdAt":"2026-07-10T09:31:07"}}
+2026-07-10 09:31:07.248.XNIO-1 task-2> INFO  T[260710093107-3fe5e22] U[] M[] - [CLIENT-RES] POST /api/payments 200 130ms	{"code":"22_0000_000","message":"SUCCESS","data":{"paymentId":103,"tranId":2,"cardId":41,"amount":1000,"status":"APPROVED","responseCode":"00","correlationId":"1234","createdAt":"2026-07-10T09:31:07"}}
+2026-07-10 09:31:07.259.XNIO-1 task-3> INFO  T[260710093107-535bead] U[] M[] - [CLIENT-RES] POST /api/payments 200 17ms	{"code":"22_0000_000","message":"SUCCESS","data":{"paymentId":104,"tranId":2,"cardId":41,"amount":1000,"status":"APPROVED","responseCode":"00","correlationId":"1234","createdAt":"2026-07-10T09:31:07"}}
+2026-07-10 09:31:07.363.XNIO-1 task-4> INFO  T[260710093107-1f5fdbe] U[] M[] - [CLIENT-REQ] POST /api/payments	{"tranId":2,"cardId":41,"amount":1000,"correlationId":"1234"}
+2026-07-10 09:31:07.365.XNIO-1 task-4> INFO  T[260710093107-1f5fdbe] U[] M[] - card Á¶È¸
+2026-07-10 09:31:07.375.XNIO-1 task-4> INFO  T[260710093107-1f5fdbe] U[] M[] - [CLIENT-RES] POST /api/payments 200 12ms	{"code":"22_0000_000","message":"SUCCESS","data":{"paymentId":105,"tranId":2,"cardId":41,"amount":1000,"status":"APPROVED","responseCode":"00","correlationId":"1234","createdAt":"2026-07-10T09:31:07"}}
+2026-07-10 09:31:07.490.XNIO-1 task-5> INFO  T[260710093107-e852403] U[] M[] - [CLIENT-REQ] POST /api/payments	{"tranId":2,"cardId":41,"amount":1000,"correlationId":"1234"}
+2026-07-10 09:31:07.491.XNIO-1 task-5> INFO  T[260710093107-e852403] U[] M[] - card Á¶È¸
+2026-07-10 09:31:07.503.XNIO-1 task-5> INFO  T[260710093107-e852403] U[] M[] - [CLIENT-RES] POST /api/payments 200 12ms	{"code":"22_0000_000","message":"SUCCESS","data":{"paymentId":106,"tranId":2,"cardId":41,"amount":1000,"status":"APPROVED","responseCode":"00","correlationId":"1234","createdAt":"2026-07-10T09:31:07"}}
+2026-07-10 09:31:07.614.XNIO-1 task-6> INFO  T[260710093107-de5410a] U[] M[] - [CLIENT-REQ] POST /api/payments	{"tranId":2,"cardId":41,"amount":1000,"correlationId":"1234"}
+2026-07-10 09:31:07.616.XNIO-1 task-6> INFO  T[260710093107-de5410a] U[] M[] - card Á¶È¸
+2026-07-10 09:31:07.628.XNIO-1 task-6> INFO  T[260710093107-de5410a] U[] M[] - [CLIENT-RES] POST /api/payments 200 14ms	{"code":"22_0000_000","message":"SUCCESS","data":{"paymentId":107,"tranId":2,"cardId":41,"amount":1000,"status":"APPROVED","responseCode":"00","correlationId":"1234","createdAt":"2026-07-10T09:31:07"}}
+2026-07-10 09:31:07.739.XNIO-1 task-7> INFO  T[260710093107-64c038c] U[] M[] - [CLIENT-REQ] POST /api/payments	{"tranId":2,"cardId":41,"amount":1000,"correlationId":"1234"}
+2026-07-10 09:31:07.740.XNIO-1 task-7> INFO  T[260710093107-64c038c] U[] M[] - card Á¶È¸
+2026-07-10 09:31:07.751.XNIO-1 task-7> INFO  T[260710093107-64c038c] U[] M[] - [CLIENT-RES] POST /api/payments 200 12ms	{"code":"22_0000_000","message":"SUCCESS","data":{"paymentId":108,"tranId":2,"cardId":41,"amount":1000,"status":"APPROVED","responseCode":"00","correlationId":"1234","createdAt":"2026-07-10T09:31:07"}}
+2026-07-10 09:31:07.863.XNIO-1 task-8> INFO  T[260710093107-d9f3c5d] U[] M[] - [CLIENT-REQ] POST /api/payments	{"tranId":2,"cardId":41,"amount":1000,"correlationId":"1234"}
+2026-07-10 09:31:07.864.XNIO-1 task-8> INFO  T[260710093107-d9f3c5d] U[] M[] - card Á¶È¸
+2026-07-10 09:31:07.876.XNIO-1 task-8> INFO  T[260710093107-d9f3c5d] U[] M[] - [CLIENT-RES] POST /api/payments 200 13ms	{"code":"22_0000_000","message":"SUCCESS","data":{"paymentId":109,"tranId":2,"cardId":41,"amount":1000,"status":"APPROVED","responseCode":"00","correlationId":"1234","createdAt":"2026-07-10T09:31:07"}}
+2026-07-10 10:23:08.436.main> INFO  T[] U[] M[] - Starting DemoApplication on I-Y-KWON-D1 with PID 18260 (C:\Source\study\msa-toy\payment-service\build\classes\java\main started by y.kwon in C:\Source\study\msa-toy\payment-service)
+2026-07-10 10:23:08.438.main> INFO  T[] U[] M[] - The following profiles are active: base
+2026-07-10 10:23:09.420.main> INFO  T[] U[] M[] - Multiple Spring Data modules found, entering strict repository configuration mode!
+2026-07-10 10:23:09.422.main> INFO  T[] U[] M[] - Bootstrapping Spring Data repositories in DEFAULT mode.
+2026-07-10 10:23:09.549.main> INFO  T[] U[] M[] - Finished Spring Data repository scanning in 122ms. Found 3 repository interfaces.
+2026-07-10 10:23:09.556.main> INFO  T[] U[] M[] - Multiple Spring Data modules found, entering strict repository configuration mode!
+2026-07-10 10:23:09.557.main> INFO  T[] U[] M[] - Bootstrapping Spring Data repositories in DEFAULT mode.
+2026-07-10 10:23:09.570.main> INFO  T[] U[] M[] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.example.payment.core.repository.CardRepository.
+2026-07-10 10:23:09.570.main> INFO  T[] U[] M[] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.example.payment.core.repository.PaymentRepository.
+2026-07-10 10:23:09.571.main> INFO  T[] U[] M[] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.example.payment.entity.GradleModuleRepository.
+2026-07-10 10:23:09.571.main> INFO  T[] U[] M[] - Finished Spring Data repository scanning in 9ms. Found 0 repository interfaces.
+2026-07-10 10:23:09.927.main> INFO  T[] U[] M[] - Bean 'org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration' of type [org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration$$EnhancerBySpringCGLIB$$fa26528f] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-07-10 10:23:10.693.main> WARN  T[] U[] M[] - UT026010: Buffer pool was not set on WebSocketDeploymentInfo, the default pool will be used
+2026-07-10 10:23:10.710.main> INFO  T[] U[] M[] - Initializing Spring embedded WebApplicationContext
+2026-07-10 10:23:10.711.main> INFO  T[] U[] M[] - Root WebApplicationContext: initialization completed in 2245 ms
+2026-07-10 10:23:11.289.main> INFO  T[] U[] M[] - HikariPool-1 - Starting...
+2026-07-10 10:23:11.962.main> INFO  T[] U[] M[] - HikariPool-1 - Start completed.
+2026-07-10 10:23:12.025.main> INFO  T[] U[] M[] - HHH000204: Processing PersistenceUnitInfo [
+	name: default
+	...]
+2026-07-10 10:23:12.080.main> INFO  T[] U[] M[] - HHH000412: Hibernate Core {5.3.11.Final}
+2026-07-10 10:23:12.082.main> INFO  T[] U[] M[] - HHH000206: hibernate.properties not found
+2026-07-10 10:23:12.228.main> INFO  T[] U[] M[] - HCANN000001: Hibernate Commons Annotations {5.0.4.Final}
+2026-07-10 10:23:12.435.main> INFO  T[] U[] M[] - HHH000400: Using dialect: org.hibernate.dialect.Oracle12cDialect
+2026-07-10 10:23:12.594.main> INFO  T[] U[] M[] - HHH000270: Type registration [byte[]] overrides previous : org.hibernate.type.BinaryType@5a537a16
+2026-07-10 10:23:12.594.main> INFO  T[] U[] M[] - HHH000270: Type registration [[B] overrides previous : org.hibernate.type.BinaryType@5a537a16
+2026-07-10 10:23:12.594.main> INFO  T[] U[] M[] - HHH000270: Type registration [Byte[]] overrides previous : org.hibernate.type.WrapperBinaryType@6f22c1f1
+2026-07-10 10:23:12.594.main> INFO  T[] U[] M[] - HHH000270: Type registration [[Ljava.lang.Byte;] overrides previous : org.hibernate.type.WrapperBinaryType@6f22c1f1
+2026-07-10 10:23:13.197.main> INFO  T[] U[] M[] - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-10 10:23:13.655.main> INFO  T[] U[] M[] - HHH000397: Using ASTQueryTranslatorFactory
+2026-07-10 10:23:14.059.main> WARN  T[] U[] M[] - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-07-10 10:23:14.166.main> INFO  T[] U[] M[] - Exposing 2 endpoint(s) beneath base path ''
+2026-07-10 10:23:14.272.main> INFO  T[] U[] M[] - Initializing ExecutorService 'apiGatewayRequestExecutor'
+2026-07-10 10:23:14.483.main> INFO  T[] U[] M[] - Loaded masking rules >> 
+body {}, 
+header {}, 
+query param {}, 
+url path {},
+list{}
+2026-07-10 10:23:14.500.main> INFO  T[] U[] M[] - Mapped URL path [/v2/api-docs] onto method [public org.springframework.http.ResponseEntity<springfox.documentation.spring.web.json.Json> springfox.documentation.swagger2.web.Swagger2Controller.getDocumentation(java.lang.String,javax.servlet.http.HttpServletRequest)]
+2026-07-10 10:23:15.215.main> INFO  T[] U[] M[] - Context refreshed
+2026-07-10 10:23:15.239.main> INFO  T[] U[] M[] - Found 1 custom documentation plugin(s)
+2026-07-10 10:23:15.281.main> INFO  T[] U[] M[] - Scanning for api listing references
+2026-07-10 10:23:15.457.main> INFO  T[] U[] M[] - Generating unique operation named: handleUsingGET_1
+2026-07-10 10:23:15.459.main> INFO  T[] U[] M[] - Generating unique operation named: handleUsingGET_2
+2026-07-10 10:23:15.505.main> INFO  T[] U[] M[] - XNIO version 3.3.8.Final
+2026-07-10 10:23:15.521.main> INFO  T[] U[] M[] - XNIO NIO Implementation Version 3.3.8.Final
+2026-07-10 10:23:15.835.main> INFO  T[] U[] M[] - Undertow started on port(s) 8082 (http) with context path ''
+2026-07-10 10:23:15.836.main> INFO  T[] U[] M[] - Started DemoApplication in 7.707 seconds (JVM running for 8.799)
+2026-07-10 10:23:18.623.XNIO-1 task-7> INFO  T[] U[] M[] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-07-10 10:23:18.623.XNIO-1 task-7> INFO  T[] U[] M[] - Initializing Servlet 'dispatcherServlet'
+2026-07-10 10:23:18.630.XNIO-1 task-7> INFO  T[] U[] M[] - Completed initialization in 7 ms
+2026-07-10 10:23:18.665.XNIO-1 task-1> INFO  T[260710102318-3f2ffc1] U[] M[] - [CLIENT-REQ] POST /api/payments	{"tranId":2,"cardId":42,"amount":1000,"correlationId":"1234"}
+2026-07-10 10:23:18.665.XNIO-1 task-6> INFO  T[260710102318-1fd9762] U[] M[] - [CLIENT-REQ] POST /api/payments	{"tranId":2,"cardId":42,"amount":1000,"correlationId":"1234"}
+2026-07-10 10:23:18.665.XNIO-1 task-5> INFO  T[260710102318-561b87f] U[] M[] - [CLIENT-REQ] POST /api/payments	{"tranId":2,"cardId":42,"amount":1000,"correlationId":"1234"}
+2026-07-10 10:23:18.665.XNIO-1 task-3> INFO  T[260710102318-2f61d3a] U[] M[] - [CLIENT-REQ] POST /api/payments	{"tranId":2,"cardId":42,"amount":1000,"correlationId":"1234"}
+2026-07-10 10:23:18.665.XNIO-1 task-2> INFO  T[260710102318-5fc24b6] U[] M[] - [CLIENT-REQ] POST /api/payments	{"tranId":2,"cardId":42,"amount":1000,"correlationId":"1234"}
+2026-07-10 10:23:18.665.XNIO-1 task-4> INFO  T[260710102318-7d18e73] U[] M[] - [CLIENT-REQ] POST /api/payments	{"tranId":2,"cardId":42,"amount":1000,"correlationId":"1234"}
+2026-07-10 10:23:18.665.XNIO-1 task-7> INFO  T[260710102318-85e735c] U[] M[] - [CLIENT-REQ] POST /api/payments	{"tranId":2,"cardId":42,"amount":1000,"correlationId":"1234"}
+2026-07-10 10:23:18.665.XNIO-1 task-8> INFO  T[260710102318-3992d8a] U[] M[] - [CLIENT-REQ] POST /api/payments	{"tranId":2,"cardId":42,"amount":1000,"correlationId":"1234"}
+2026-07-10 10:23:18.744.XNIO-1 task-7> INFO  T[260710102318-85e735c] U[] M[] - card Á¶È¸
+2026-07-10 10:23:18.744.XNIO-1 task-2> INFO  T[260710102318-5fc24b6] U[] M[] - card Á¶È¸
+2026-07-10 10:23:18.744.XNIO-1 task-5> INFO  T[260710102318-561b87f] U[] M[] - card Á¶È¸
+2026-07-10 10:23:18.744.XNIO-1 task-4> INFO  T[260710102318-7d18e73] U[] M[] - card Á¶È¸
+2026-07-10 10:23:18.744.XNIO-1 task-1> INFO  T[260710102318-3f2ffc1] U[] M[] - card Á¶È¸
+2026-07-10 10:23:18.744.XNIO-1 task-8> INFO  T[260710102318-3992d8a] U[] M[] - card Á¶È¸
+2026-07-10 10:23:18.744.XNIO-1 task-3> INFO  T[260710102318-2f61d3a] U[] M[] - card Á¶È¸
+2026-07-10 10:23:18.744.XNIO-1 task-6> INFO  T[260710102318-1fd9762] U[] M[] - card Á¶È¸
+2026-07-10 10:23:18.815.XNIO-1 task-3> WARN  T[260710102318-2f61d3a] U[] M[] - biz error: 22_1001_000
+2026-07-10 10:23:18.815.XNIO-1 task-4> WARN  T[260710102318-7d18e73] U[] M[] - biz error: 22_1001_000
+2026-07-10 10:23:18.815.XNIO-1 task-7> WARN  T[260710102318-85e735c] U[] M[] - biz error: 22_1001_000
+2026-07-10 10:23:18.815.XNIO-1 task-5> WARN  T[260710102318-561b87f] U[] M[] - biz error: 22_1001_000
+2026-07-10 10:23:18.815.XNIO-1 task-2> WARN  T[260710102318-5fc24b6] U[] M[] - biz error: 22_1001_000
+2026-07-10 10:23:18.815.XNIO-1 task-6> WARN  T[260710102318-1fd9762] U[] M[] - biz error: 22_1001_000
+2026-07-10 10:23:18.815.XNIO-1 task-1> WARN  T[260710102318-3f2ffc1] U[] M[] - biz error: 22_1001_000
+2026-07-10 10:23:18.815.XNIO-1 task-8> WARN  T[260710102318-3992d8a] U[] M[] - biz error: 22_1001_000
+2026-07-10 10:23:18.843.XNIO-1 task-5> INFO  T[260710102318-561b87f] U[] M[] - [CLIENT-RES] POST /api/payments 200 198ms	{"code":"22_1001_000","message":"?ž˜ëª»ëœ?š”ì²?"}
+2026-07-10 10:23:18.843.XNIO-1 task-8> INFO  T[260710102318-3992d8a] U[] M[] - [CLIENT-RES] POST /api/payments 200 198ms	{"code":"22_1001_000","message":"?ž˜ëª»ëœ?š”ì²?"}
+2026-07-10 10:23:18.843.XNIO-1 task-2> INFO  T[260710102318-5fc24b6] U[] M[] - [CLIENT-RES] POST /api/payments 200 198ms	{"code":"22_1001_000","message":"?ž˜ëª»ëœ?š”ì²?"}
+2026-07-10 10:23:18.843.XNIO-1 task-4> INFO  T[260710102318-7d18e73] U[] M[] - [CLIENT-RES] POST /api/payments 200 198ms	{"code":"22_1001_000","message":"?ž˜ëª»ëœ?š”ì²?"}
+2026-07-10 10:23:18.843.XNIO-1 task-6> INFO  T[260710102318-1fd9762] U[] M[] - [CLIENT-RES] POST /api/payments 200 198ms	{"code":"22_1001_000","message":"?ž˜ëª»ëœ?š”ì²?"}
+2026-07-10 10:23:18.843.XNIO-1 task-3> INFO  T[260710102318-2f61d3a] U[] M[] - [CLIENT-RES] POST /api/payments 200 198ms	{"code":"22_1001_000","message":"?ž˜ëª»ëœ?š”ì²?"}
+2026-07-10 10:23:18.843.XNIO-1 task-7> INFO  T[260710102318-85e735c] U[] M[] - [CLIENT-RES] POST /api/payments 200 198ms	{"code":"22_1001_000","message":"?ž˜ëª»ëœ?š”ì²?"}
+2026-07-10 10:23:18.843.XNIO-1 task-1> INFO  T[260710102318-3f2ffc1] U[] M[] - [CLIENT-RES] POST /api/payments 200 198ms	{"code":"22_1001_000","message":"?ž˜ëª»ëœ?š”ì²?"}
+2026-07-10 10:24:12.461.XNIO-1 task-10> INFO  T[260710102412-21615a2] U[] M[] - [CLIENT-REQ] POST /api/payments	{"tranId":1,"cardId":42,"amount":1000,"correlationId":"1234"}
+2026-07-10 10:24:12.461.XNIO-1 task-15> INFO  T[260710102412-5bc24b4] U[] M[] - [CLIENT-REQ] POST /api/payments	{"tranId":1,"cardId":42,"amount":1000,"correlationId":"1234"}
+2026-07-10 10:24:12.461.XNIO-1 task-13> INFO  T[260710102412-993fa9a] U[] M[] - [CLIENT-REQ] POST /api/payments	{"tranId":1,"cardId":42,"amount":1000,"correlationId":"1234"}
+2026-07-10 10:24:12.462.XNIO-1 task-11> INFO  T[260710102412-d13ea54] U[] M[] - [CLIENT-REQ] POST /api/payments	{"tranId":1,"cardId":42,"amount":1000,"correlationId":"1234"}
+2026-07-10 10:24:12.462.XNIO-1 task-14> INFO  T[260710102412-6dca3bd] U[] M[] - [CLIENT-REQ] POST /api/payments	{"tranId":1,"cardId":42,"amount":1000,"correlationId":"1234"}
+2026-07-10 10:24:12.462.XNIO-1 task-9> INFO  T[260710102412-95c15f2] U[] M[] - [CLIENT-REQ] POST /api/payments	{"tranId":1,"cardId":42,"amount":1000,"correlationId":"1234"}
+2026-07-10 10:24:12.461.XNIO-1 task-12> INFO  T[260710102412-6432d27] U[] M[] - [CLIENT-REQ] POST /api/payments	{"tranId":1,"cardId":42,"amount":1000,"correlationId":"1234"}
+2026-07-10 10:24:12.469.XNIO-1 task-9> INFO  T[260710102412-95c15f2] U[] M[] - card Á¶È¸
+2026-07-10 10:24:12.468.XNIO-1 task-16> INFO  T[260710102412-9d02af1] U[] M[] - [CLIENT-REQ] POST /api/payments	{"tranId":1,"cardId":42,"amount":1000,"correlationId":"1234"}
+2026-07-10 10:24:12.469.XNIO-1 task-13> INFO  T[260710102412-993fa9a] U[] M[] - card Á¶È¸
+2026-07-10 10:24:12.470.XNIO-1 task-14> INFO  T[260710102412-6dca3bd] U[] M[] - card Á¶È¸
+2026-07-10 10:24:12.470.XNIO-1 task-15> INFO  T[260710102412-5bc24b4] U[] M[] - card Á¶È¸
+2026-07-10 10:24:12.470.XNIO-1 task-11> INFO  T[260710102412-d13ea54] U[] M[] - card Á¶È¸
+2026-07-10 10:24:12.470.XNIO-1 task-12> INFO  T[260710102412-6432d27] U[] M[] - card Á¶È¸
+2026-07-10 10:24:12.470.XNIO-1 task-10> INFO  T[260710102412-21615a2] U[] M[] - card Á¶È¸
+2026-07-10 10:24:12.476.XNIO-1 task-16> INFO  T[260710102412-9d02af1] U[] M[] - card Á¶È¸
+2026-07-10 10:24:12.477.XNIO-1 task-15> WARN  T[260710102412-5bc24b4] U[] M[] - biz error: 22_1001_000
+2026-07-10 10:24:12.477.XNIO-1 task-9> WARN  T[260710102412-95c15f2] U[] M[] - biz error: 22_1001_000
+2026-07-10 10:24:12.477.XNIO-1 task-15> INFO  T[260710102412-5bc24b4] U[] M[] - [CLIENT-RES] POST /api/payments 200 15ms	{"code":"22_1001_000","message":"?ž˜ëª»ëœ?š”ì²?"}
+2026-07-10 10:24:12.478.XNIO-1 task-9> INFO  T[260710102412-95c15f2] U[] M[] - [CLIENT-RES] POST /api/payments 200 15ms	{"code":"22_1001_000","message":"?ž˜ëª»ëœ?š”ì²?"}
+2026-07-10 10:24:12.478.XNIO-1 task-11> WARN  T[260710102412-d13ea54] U[] M[] - biz error: 22_1001_000
+2026-07-10 10:24:12.478.XNIO-1 task-13> WARN  T[260710102412-993fa9a] U[] M[] - biz error: 22_1001_000
+2026-07-10 10:24:12.479.XNIO-1 task-13> INFO  T[260710102412-993fa9a] U[] M[] - [CLIENT-RES] POST /api/payments 200 17ms	{"code":"22_1001_000","message":"?ž˜ëª»ëœ?š”ì²?"}
+2026-07-10 10:24:12.479.XNIO-1 task-11> INFO  T[260710102412-d13ea54] U[] M[] - [CLIENT-RES] POST /api/payments 200 16ms	{"code":"22_1001_000","message":"?ž˜ëª»ëœ?š”ì²?"}
+2026-07-10 10:24:12.479.XNIO-1 task-14> WARN  T[260710102412-6dca3bd] U[] M[] - biz error: 22_1001_000
+2026-07-10 10:24:12.479.XNIO-1 task-10> WARN  T[260710102412-21615a2] U[] M[] - biz error: 22_1001_000
+2026-07-10 10:24:12.480.XNIO-1 task-12> WARN  T[260710102412-6432d27] U[] M[] - biz error: 22_1001_000
+2026-07-10 10:24:12.480.XNIO-1 task-10> INFO  T[260710102412-21615a2] U[] M[] - [CLIENT-RES] POST /api/payments 200 18ms	{"code":"22_1001_000","message":"?ž˜ëª»ëœ?š”ì²?"}
+2026-07-10 10:24:12.480.XNIO-1 task-12> INFO  T[260710102412-6432d27] U[] M[] - [CLIENT-RES] POST /api/payments 200 18ms	{"code":"22_1001_000","message":"?ž˜ëª»ëœ?š”ì²?"}
+2026-07-10 10:24:12.480.XNIO-1 task-14> INFO  T[260710102412-6dca3bd] U[] M[] - [CLIENT-RES] POST /api/payments 200 17ms	{"code":"22_1001_000","message":"?ž˜ëª»ëœ?š”ì²?"}
+2026-07-10 10:24:12.483.XNIO-1 task-16> WARN  T[260710102412-9d02af1] U[] M[] - biz error: 22_1001_000
+2026-07-10 10:24:12.485.XNIO-1 task-16> INFO  T[260710102412-9d02af1] U[] M[] - [CLIENT-RES] POST /api/payments 200 19ms	{"code":"22_1001_000","message":"?ž˜ëª»ëœ?š”ì²?"}
+2026-07-10 10:28:23.200.main> INFO  T[] U[] M[] - Starting DemoApplication on I-Y-KWON-D1 with PID 1328 (C:\Source\study\msa-toy\payment-service\build\classes\java\main started by y.kwon in C:\Source\study\msa-toy\payment-service)
+2026-07-10 10:28:23.202.main> INFO  T[] U[] M[] - The following profiles are active: base
+2026-07-10 10:28:24.125.main> INFO  T[] U[] M[] - Multiple Spring Data modules found, entering strict repository configuration mode!
+2026-07-10 10:28:24.126.main> INFO  T[] U[] M[] - Bootstrapping Spring Data repositories in DEFAULT mode.
+2026-07-10 10:28:24.251.main> INFO  T[] U[] M[] - Finished Spring Data repository scanning in 119ms. Found 3 repository interfaces.
+2026-07-10 10:28:24.258.main> INFO  T[] U[] M[] - Multiple Spring Data modules found, entering strict repository configuration mode!
+2026-07-10 10:28:24.259.main> INFO  T[] U[] M[] - Bootstrapping Spring Data repositories in DEFAULT mode.
+2026-07-10 10:28:24.273.main> INFO  T[] U[] M[] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.example.payment.core.repository.CardRepository.
+2026-07-10 10:28:24.273.main> INFO  T[] U[] M[] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.example.payment.core.repository.PaymentRepository.
+2026-07-10 10:28:24.274.main> INFO  T[] U[] M[] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.example.payment.entity.GradleModuleRepository.
+2026-07-10 10:28:24.274.main> INFO  T[] U[] M[] - Finished Spring Data repository scanning in 10ms. Found 0 repository interfaces.
+2026-07-10 10:28:24.607.main> INFO  T[] U[] M[] - Bean 'org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration' of type [org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration$$EnhancerBySpringCGLIB$$2698c87a] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-07-10 10:28:25.420.main> WARN  T[] U[] M[] - UT026010: Buffer pool was not set on WebSocketDeploymentInfo, the default pool will be used
+2026-07-10 10:28:25.435.main> INFO  T[] U[] M[] - Initializing Spring embedded WebApplicationContext
+2026-07-10 10:28:25.435.main> INFO  T[] U[] M[] - Root WebApplicationContext: initialization completed in 2207 ms
+2026-07-10 10:28:25.983.main> INFO  T[] U[] M[] - HikariPool-1 - Starting...
+2026-07-10 10:28:26.629.main> INFO  T[] U[] M[] - HikariPool-1 - Start completed.
+2026-07-10 10:28:26.684.main> INFO  T[] U[] M[] - HHH000204: Processing PersistenceUnitInfo [
+	name: default
+	...]
+2026-07-10 10:28:26.730.main> INFO  T[] U[] M[] - HHH000412: Hibernate Core {5.3.11.Final}
+2026-07-10 10:28:26.731.main> INFO  T[] U[] M[] - HHH000206: hibernate.properties not found
+2026-07-10 10:28:26.870.main> INFO  T[] U[] M[] - HCANN000001: Hibernate Commons Annotations {5.0.4.Final}
+2026-07-10 10:28:27.044.main> INFO  T[] U[] M[] - HHH000400: Using dialect: org.hibernate.dialect.Oracle12cDialect
+2026-07-10 10:28:27.178.main> INFO  T[] U[] M[] - HHH000270: Type registration [byte[]] overrides previous : org.hibernate.type.BinaryType@490d9c41
+2026-07-10 10:28:27.178.main> INFO  T[] U[] M[] - HHH000270: Type registration [[B] overrides previous : org.hibernate.type.BinaryType@490d9c41
+2026-07-10 10:28:27.179.main> INFO  T[] U[] M[] - HHH000270: Type registration [Byte[]] overrides previous : org.hibernate.type.WrapperBinaryType@20afd96f
+2026-07-10 10:28:27.179.main> INFO  T[] U[] M[] - HHH000270: Type registration [[Ljava.lang.Byte;] overrides previous : org.hibernate.type.WrapperBinaryType@20afd96f
+2026-07-10 10:28:27.738.main> INFO  T[] U[] M[] - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-10 10:28:28.169.main> INFO  T[] U[] M[] - HHH000397: Using ASTQueryTranslatorFactory
+2026-07-10 10:28:28.548.main> WARN  T[] U[] M[] - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-07-10 10:28:28.637.main> INFO  T[] U[] M[] - Exposing 2 endpoint(s) beneath base path ''
+2026-07-10 10:28:28.732.main> INFO  T[] U[] M[] - Initializing ExecutorService 'apiGatewayRequestExecutor'
+2026-07-10 10:28:28.917.main> INFO  T[] U[] M[] - Loaded masking rules >> 
+body {}, 
+header {}, 
+query param {}, 
+url path {},
+list{}
+2026-07-10 10:28:28.933.main> INFO  T[] U[] M[] - Mapped URL path [/v2/api-docs] onto method [public org.springframework.http.ResponseEntity<springfox.documentation.spring.web.json.Json> springfox.documentation.swagger2.web.Swagger2Controller.getDocumentation(java.lang.String,javax.servlet.http.HttpServletRequest)]
+2026-07-10 10:28:29.510.main> INFO  T[] U[] M[] - Context refreshed
+2026-07-10 10:28:29.528.main> INFO  T[] U[] M[] - Found 1 custom documentation plugin(s)
+2026-07-10 10:28:29.568.main> INFO  T[] U[] M[] - Scanning for api listing references
+2026-07-10 10:28:29.713.main> INFO  T[] U[] M[] - Generating unique operation named: handleUsingGET_1
+2026-07-10 10:28:29.715.main> INFO  T[] U[] M[] - Generating unique operation named: handleUsingGET_2
+2026-07-10 10:28:29.755.main> INFO  T[] U[] M[] - XNIO version 3.3.8.Final
+2026-07-10 10:28:29.771.main> INFO  T[] U[] M[] - XNIO NIO Implementation Version 3.3.8.Final
+2026-07-10 10:28:30.088.main> INFO  T[] U[] M[] - Undertow started on port(s) 8082 (http) with context path ''
+2026-07-10 10:28:30.089.main> INFO  T[] U[] M[] - Started DemoApplication in 7.183 seconds (JVM running for 8.229)
+2026-07-10 10:28:35.407.XNIO-1 task-6> INFO  T[] U[] M[] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-07-10 10:28:35.407.XNIO-1 task-6> INFO  T[] U[] M[] - Initializing Servlet 'dispatcherServlet'
+2026-07-10 10:28:35.414.XNIO-1 task-6> INFO  T[] U[] M[] - Completed initialization in 6 ms
+2026-07-10 10:28:35.448.XNIO-1 task-6> INFO  T[260710102835-3eafc24] U[] M[] - [CLIENT-REQ] POST /api/payments	{"tranId":1,"cardId":42,"amount":1000,"correlationId":"1234"}
+2026-07-10 10:28:35.448.XNIO-1 task-5> INFO  T[260710102835-5c70ff0] U[] M[] - [CLIENT-REQ] POST /api/payments	{"tranId":1,"cardId":42,"amount":1000,"correlationId":"1234"}
+2026-07-10 10:28:35.448.XNIO-1 task-3> INFO  T[260710102835-8fd7705] U[] M[] - [CLIENT-REQ] POST /api/payments	{"tranId":1,"cardId":42,"amount":1000,"correlationId":"1234"}
+2026-07-10 10:28:35.448.XNIO-1 task-2> INFO  T[260710102835-8eb33ac] U[] M[] - [CLIENT-REQ] POST /api/payments	{"tranId":1,"cardId":42,"amount":1000,"correlationId":"1234"}
+2026-07-10 10:28:35.448.XNIO-1 task-7> INFO  T[260710102835-d00245d] U[] M[] - [CLIENT-REQ] POST /api/payments	{"tranId":1,"cardId":42,"amount":1000,"correlationId":"1234"}
+2026-07-10 10:28:35.448.XNIO-1 task-1> INFO  T[260710102835-eab7257] U[] M[] - [CLIENT-REQ] POST /api/payments	{"tranId":1,"cardId":42,"amount":1000,"correlationId":"1234"}
+2026-07-10 10:28:35.448.XNIO-1 task-8> INFO  T[260710102835-620cf2c] U[] M[] - [CLIENT-REQ] POST /api/payments	{"tranId":1,"cardId":42,"amount":1000,"correlationId":"1234"}
+2026-07-10 10:28:35.448.XNIO-1 task-4> INFO  T[260710102835-8262ee0] U[] M[] - [CLIENT-REQ] POST /api/payments	{"tranId":1,"cardId":42,"amount":1000,"correlationId":"1234"}
+2026-07-10 10:28:35.528.XNIO-1 task-6> INFO  T[260710102835-3eafc24] U[] M[] - card Á¶È¸
+2026-07-10 10:28:35.528.XNIO-1 task-4> INFO  T[260710102835-8262ee0] U[] M[] - card Á¶È¸
+2026-07-10 10:28:35.528.XNIO-1 task-1> INFO  T[260710102835-eab7257] U[] M[] - card Á¶È¸
+2026-07-10 10:28:35.528.XNIO-1 task-7> INFO  T[260710102835-d00245d] U[] M[] - card Á¶È¸
+2026-07-10 10:28:35.528.XNIO-1 task-8> INFO  T[260710102835-620cf2c] U[] M[] - card Á¶È¸
+2026-07-10 10:28:35.528.XNIO-1 task-3> INFO  T[260710102835-8fd7705] U[] M[] - card Á¶È¸
+2026-07-10 10:28:35.528.XNIO-1 task-5> INFO  T[260710102835-5c70ff0] U[] M[] - card Á¶È¸
+2026-07-10 10:28:35.528.XNIO-1 task-2> INFO  T[260710102835-8eb33ac] U[] M[] - card Á¶È¸
+2026-07-10 10:28:35.601.XNIO-1 task-5> WARN  T[260710102835-5c70ff0] U[] M[] - biz error: 22_1001_000
+2026-07-10 10:28:35.601.XNIO-1 task-6> WARN  T[260710102835-3eafc24] U[] M[] - biz error: 22_1001_000
+2026-07-10 10:28:35.601.XNIO-1 task-1> WARN  T[260710102835-eab7257] U[] M[] - biz error: 22_1001_000
+2026-07-10 10:28:35.601.XNIO-1 task-8> WARN  T[260710102835-620cf2c] U[] M[] - biz error: 22_1001_000
+2026-07-10 10:28:35.601.XNIO-1 task-7> WARN  T[260710102835-d00245d] U[] M[] - biz error: 22_1001_000
+2026-07-10 10:28:35.601.XNIO-1 task-2> WARN  T[260710102835-8eb33ac] U[] M[] - biz error: 22_1001_000
+2026-07-10 10:28:35.601.XNIO-1 task-4> WARN  T[260710102835-8262ee0] U[] M[] - biz error: 22_1001_000
+2026-07-10 10:28:35.601.XNIO-1 task-3> WARN  T[260710102835-8fd7705] U[] M[] - biz error: 22_1001_000
+2026-07-10 10:28:35.629.XNIO-1 task-2> INFO  T[260710102835-8eb33ac] U[] M[] - [CLIENT-RES] POST /api/payments 200 201ms	{"code":"22_1001_000","message":"?ž˜ëª»ëœ?š”ì²?"}
+2026-07-10 10:28:35.629.XNIO-1 task-1> INFO  T[260710102835-eab7257] U[] M[] - [CLIENT-RES] POST /api/payments 200 201ms	{"code":"22_1001_000","message":"?ž˜ëª»ëœ?š”ì²?"}
+2026-07-10 10:28:35.629.XNIO-1 task-8> INFO  T[260710102835-620cf2c] U[] M[] - [CLIENT-RES] POST /api/payments 200 201ms	{"code":"22_1001_000","message":"?ž˜ëª»ëœ?š”ì²?"}
+2026-07-10 10:28:35.629.XNIO-1 task-6> INFO  T[260710102835-3eafc24] U[] M[] - [CLIENT-RES] POST /api/payments 200 201ms	{"code":"22_1001_000","message":"?ž˜ëª»ëœ?š”ì²?"}
+2026-07-10 10:28:35.629.XNIO-1 task-5> INFO  T[260710102835-5c70ff0] U[] M[] - [CLIENT-RES] POST /api/payments 200 201ms	{"code":"22_1001_000","message":"?ž˜ëª»ëœ?š”ì²?"}
+2026-07-10 10:28:35.629.XNIO-1 task-3> INFO  T[260710102835-8fd7705] U[] M[] - [CLIENT-RES] POST /api/payments 200 201ms	{"code":"22_1001_000","message":"?ž˜ëª»ëœ?š”ì²?"}
+2026-07-10 10:28:35.629.XNIO-1 task-7> INFO  T[260710102835-d00245d] U[] M[] - [CLIENT-RES] POST /api/payments 200 201ms	{"code":"22_1001_000","message":"?ž˜ëª»ëœ?š”ì²?"}
+2026-07-10 10:28:35.629.XNIO-1 task-4> INFO  T[260710102835-8262ee0] U[] M[] - [CLIENT-RES] POST /api/payments 200 201ms	{"code":"22_1001_000","message":"?ž˜ëª»ëœ?š”ì²?"}
+2026-07-10 10:29:57.884.XNIO-1 task-13> INFO  T[260710102957-ee961a0] U[] M[] - [CLIENT-REQ] POST /api/payments	{"tranId":1,"cardId":42,"amount":1000,"correlationId":"1234"}
+2026-07-10 10:29:57.885.XNIO-1 task-16> INFO  T[260710102957-a622038] U[] M[] - [CLIENT-REQ] POST /api/payments	{"tranId":1,"cardId":42,"amount":1000,"correlationId":"1234"}
+2026-07-10 10:29:57.884.XNIO-1 task-12> INFO  T[260710102957-774bb89] U[] M[] - [CLIENT-REQ] POST /api/payments	{"tranId":1,"cardId":42,"amount":1000,"correlationId":"1234"}
+2026-07-10 10:29:57.885.XNIO-1 task-9> INFO  T[260710102957-5eb9460] U[] M[] - [CLIENT-REQ] POST /api/payments	{"tranId":1,"cardId":42,"amount":1000,"correlationId":"1234"}
+2026-07-10 10:29:57.885.XNIO-1 task-11> INFO  T[260710102957-55eb587] U[] M[] - [CLIENT-REQ] POST /api/payments	{"tranId":1,"cardId":42,"amount":1000,"correlationId":"1234"}
+2026-07-10 10:29:57.885.XNIO-1 task-10> INFO  T[260710102957-6bf4d91] U[] M[] - [CLIENT-REQ] POST /api/payments	{"tranId":1,"cardId":42,"amount":1000,"correlationId":"1234"}
+2026-07-10 10:29:57.885.XNIO-1 task-14> INFO  T[260710102957-fd11dd3] U[] M[] - [CLIENT-REQ] POST /api/payments	{"tranId":1,"cardId":42,"amount":1000,"correlationId":"1234"}
+2026-07-10 10:29:57.885.XNIO-1 task-15> INFO  T[260710102957-a1fbf3f] U[] M[] - [CLIENT-REQ] POST /api/payments	{"tranId":1,"cardId":42,"amount":1000,"correlationId":"1234"}
+2026-07-10 10:29:57.892.XNIO-1 task-14> INFO  T[260710102957-fd11dd3] U[] M[] - card Á¶È¸
+2026-07-10 10:29:57.892.XNIO-1 task-13> INFO  T[260710102957-ee961a0] U[] M[] - card Á¶È¸
+2026-07-10 10:29:57.892.XNIO-1 task-16> INFO  T[260710102957-a622038] U[] M[] - card Á¶È¸
+2026-07-10 10:29:57.892.XNIO-1 task-12> INFO  T[260710102957-774bb89] U[] M[] - card Á¶È¸
+2026-07-10 10:29:57.892.XNIO-1 task-15> INFO  T[260710102957-a1fbf3f] U[] M[] - card Á¶È¸
+2026-07-10 10:29:57.893.XNIO-1 task-11> INFO  T[260710102957-55eb587] U[] M[] - card Á¶È¸
+2026-07-10 10:29:57.893.XNIO-1 task-9> INFO  T[260710102957-5eb9460] U[] M[] - card Á¶È¸
+2026-07-10 10:29:57.894.XNIO-1 task-10> INFO  T[260710102957-6bf4d91] U[] M[] - card Á¶È¸
+2026-07-10 10:29:57.919.XNIO-1 task-13> INFO  T[260710102957-ee961a0] U[] M[] - °ËÁõ½ÃÀÛ
+2026-07-10 10:29:57.954.XNIO-1 task-16> INFO  T[260710102957-a622038] U[] M[] - °ËÁõ½ÃÀÛ
+2026-07-10 10:29:57.962.XNIO-1 task-11> INFO  T[260710102957-55eb587] U[] M[] - °ËÁõ½ÃÀÛ
+2026-07-10 10:29:57.967.XNIO-1 task-13> INFO  T[260710102957-ee961a0] U[] M[] - [CLIENT-RES] POST /api/payments 200 81ms	{"code":"22_0000_000","message":"SUCCESS","data":{"paymentId":110,"tranId":1,"cardId":42,"amount":1000,"status":"APPROVED","responseCode":"00","correlationId":"1234","createdAt":"2026-07-10T10:29:57"}}
+2026-07-10 10:29:57.967.XNIO-1 task-16> INFO  T[260710102957-a622038] U[] M[] - [CLIENT-RES] POST /api/payments 200 81ms	{"code":"22_0000_000","message":"SUCCESS","data":{"paymentId":111,"tranId":1,"cardId":42,"amount":1000,"status":"APPROVED","responseCode":"00","correlationId":"1234","createdAt":"2026-07-10T10:29:57"}}
+2026-07-10 10:29:57.971.XNIO-1 task-15> INFO  T[260710102957-a1fbf3f] U[] M[] - °ËÁõ½ÃÀÛ
+2026-07-10 10:29:57.972.XNIO-1 task-11> INFO  T[260710102957-55eb587] U[] M[] - [CLIENT-RES] POST /api/payments 200 87ms	{"code":"22_0000_000","message":"SUCCESS","data":{"paymentId":112,"tranId":1,"cardId":42,"amount":1000,"status":"APPROVED","responseCode":"00","correlationId":"1234","createdAt":"2026-07-10T10:29:57"}}
+2026-07-10 10:29:57.980.XNIO-1 task-14> INFO  T[260710102957-fd11dd3] U[] M[] - °ËÁõ½ÃÀÛ
+2026-07-10 10:29:57.982.XNIO-1 task-15> INFO  T[260710102957-a1fbf3f] U[] M[] - [CLIENT-RES] POST /api/payments 200 96ms	{"code":"22_0000_000","message":"SUCCESS","data":{"paymentId":113,"tranId":1,"cardId":42,"amount":1000,"status":"APPROVED","responseCode":"00","correlationId":"1234","createdAt":"2026-07-10T10:29:57"}}
+2026-07-10 10:29:57.990.XNIO-1 task-12> INFO  T[260710102957-774bb89] U[] M[] - °ËÁõ½ÃÀÛ
+2026-07-10 10:29:57.991.XNIO-1 task-14> INFO  T[260710102957-fd11dd3] U[] M[] - [CLIENT-RES] POST /api/payments 200 106ms	{"code":"22_0000_000","message":"SUCCESS","data":{"paymentId":114,"tranId":1,"cardId":42,"amount":1000,"status":"APPROVED","responseCode":"00","correlationId":"1234","createdAt":"2026-07-10T10:29:57"}}
+2026-07-10 10:29:58.000.XNIO-1 task-9> INFO  T[260710102957-5eb9460] U[] M[] - °ËÁõ½ÃÀÛ
+2026-07-10 10:29:58.001.XNIO-1 task-12> INFO  T[260710102957-774bb89] U[] M[] - [CLIENT-RES] POST /api/payments 200 116ms	{"code":"22_0000_000","message":"SUCCESS","data":{"paymentId":115,"tranId":1,"cardId":42,"amount":1000,"status":"APPROVED","responseCode":"00","correlationId":"1234","createdAt":"2026-07-10T10:29:57"}}
+2026-07-10 10:29:58.009.XNIO-1 task-10> INFO  T[260710102957-6bf4d91] U[] M[] - °ËÁõ½ÃÀÛ
+2026-07-10 10:29:58.010.XNIO-1 task-9> INFO  T[260710102957-5eb9460] U[] M[] - [CLIENT-RES] POST /api/payments 200 125ms	{"code":"22_0000_000","message":"SUCCESS","data":{"paymentId":116,"tranId":1,"cardId":42,"amount":1000,"status":"APPROVED","responseCode":"00","correlationId":"1234","createdAt":"2026-07-10T10:29:58"}}
+2026-07-10 10:29:58.018.XNIO-1 task-10> INFO  T[260710102957-6bf4d91] U[] M[] - [CLIENT-RES] POST /api/payments 200 133ms	{"code":"22_0000_000","message":"SUCCESS","data":{"paymentId":117,"tranId":1,"cardId":42,"amount":1000,"status":"APPROVED","responseCode":"00","correlationId":"1234","createdAt":"2026-07-10T10:29:58"}}
+2026-07-10 16:43:20.114.main> INFO  T[] U[] M[] - Starting DemoApplication on I-Y-KWON-D1 with PID 27296 (C:\Source\study\msa-toy\payment-service\build\classes\java\main started by y.kwon in C:\Source\study\msa-toy\payment-service)
+2026-07-10 16:43:20.116.main> INFO  T[] U[] M[] - The following profiles are active: base
+2026-07-10 16:43:21.064.main> INFO  T[] U[] M[] - Multiple Spring Data modules found, entering strict repository configuration mode!
+2026-07-10 16:43:21.066.main> INFO  T[] U[] M[] - Bootstrapping Spring Data repositories in DEFAULT mode.
+2026-07-10 16:43:21.193.main> INFO  T[] U[] M[] - Finished Spring Data repository scanning in 120ms. Found 3 repository interfaces.
+2026-07-10 16:43:21.200.main> INFO  T[] U[] M[] - Multiple Spring Data modules found, entering strict repository configuration mode!
+2026-07-10 16:43:21.201.main> INFO  T[] U[] M[] - Bootstrapping Spring Data repositories in DEFAULT mode.
+2026-07-10 16:43:21.215.main> INFO  T[] U[] M[] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.example.payment.core.repository.CardRepository.
+2026-07-10 16:43:21.215.main> INFO  T[] U[] M[] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.example.payment.core.repository.PaymentRepository.
+2026-07-10 16:43:21.215.main> INFO  T[] U[] M[] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.example.payment.entity.GradleModuleRepository.
+2026-07-10 16:43:21.216.main> INFO  T[] U[] M[] - Finished Spring Data repository scanning in 10ms. Found 0 repository interfaces.
+2026-07-10 16:43:21.571.main> INFO  T[] U[] M[] - Bean 'org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration' of type [org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration$$EnhancerBySpringCGLIB$$e857f346] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-07-10 16:43:22.533.main> WARN  T[] U[] M[] - UT026010: Buffer pool was not set on WebSocketDeploymentInfo, the default pool will be used
+2026-07-10 16:43:22.553.main> INFO  T[] U[] M[] - Initializing Spring embedded WebApplicationContext
+2026-07-10 16:43:22.554.main> INFO  T[] U[] M[] - Root WebApplicationContext: initialization completed in 2411 ms
+2026-07-10 16:43:23.160.main> INFO  T[] U[] M[] - HikariPool-1 - Starting...
+2026-07-10 16:43:23.831.main> INFO  T[] U[] M[] - HikariPool-1 - Start completed.
+2026-07-10 16:43:23.885.main> INFO  T[] U[] M[] - HHH000204: Processing PersistenceUnitInfo [
+	name: default
+	...]
+2026-07-10 16:43:23.944.main> INFO  T[] U[] M[] - HHH000412: Hibernate Core {5.3.11.Final}
+2026-07-10 16:43:23.945.main> INFO  T[] U[] M[] - HHH000206: hibernate.properties not found
+2026-07-10 16:43:24.113.main> INFO  T[] U[] M[] - HCANN000001: Hibernate Commons Annotations {5.0.4.Final}
+2026-07-10 16:43:24.325.main> INFO  T[] U[] M[] - HHH000400: Using dialect: org.hibernate.dialect.Oracle12cDialect
+2026-07-10 16:43:24.497.main> INFO  T[] U[] M[] - HHH000270: Type registration [byte[]] overrides previous : org.hibernate.type.BinaryType@4ea43d4d
+2026-07-10 16:43:24.497.main> INFO  T[] U[] M[] - HHH000270: Type registration [[B] overrides previous : org.hibernate.type.BinaryType@4ea43d4d
+2026-07-10 16:43:24.498.main> INFO  T[] U[] M[] - HHH000270: Type registration [Byte[]] overrides previous : org.hibernate.type.WrapperBinaryType@185a0811
+2026-07-10 16:43:24.498.main> INFO  T[] U[] M[] - HHH000270: Type registration [[Ljava.lang.Byte;] overrides previous : org.hibernate.type.WrapperBinaryType@185a0811
+2026-07-10 16:43:25.096.main> INFO  T[] U[] M[] - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-10 16:43:25.579.main> INFO  T[] U[] M[] - HHH000397: Using ASTQueryTranslatorFactory
+2026-07-10 16:43:25.996.main> WARN  T[] U[] M[] - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-07-10 16:43:26.111.main> INFO  T[] U[] M[] - Exposing 2 endpoint(s) beneath base path ''
+2026-07-10 16:43:26.216.main> INFO  T[] U[] M[] - Initializing ExecutorService 'apiGatewayRequestExecutor'
+2026-07-10 16:43:26.422.main> INFO  T[] U[] M[] - Loaded masking rules >> 
+body {}, 
+header {}, 
+query param {}, 
+url path {},
+list{}
+2026-07-10 16:43:26.442.main> INFO  T[] U[] M[] - Mapped URL path [/v2/api-docs] onto method [public org.springframework.http.ResponseEntity<springfox.documentation.spring.web.json.Json> springfox.documentation.swagger2.web.Swagger2Controller.getDocumentation(java.lang.String,javax.servlet.http.HttpServletRequest)]
+2026-07-10 16:43:27.065.main> INFO  T[] U[] M[] - Context refreshed
+2026-07-10 16:43:27.090.main> INFO  T[] U[] M[] - Found 1 custom documentation plugin(s)
+2026-07-10 16:43:27.125.main> INFO  T[] U[] M[] - Scanning for api listing references
+2026-07-10 16:43:27.311.main> INFO  T[] U[] M[] - Generating unique operation named: handleUsingGET_1
+2026-07-10 16:43:27.313.main> INFO  T[] U[] M[] - Generating unique operation named: handleUsingGET_2
+2026-07-10 16:43:27.361.main> INFO  T[] U[] M[] - XNIO version 3.3.8.Final
+2026-07-10 16:43:27.382.main> INFO  T[] U[] M[] - XNIO NIO Implementation Version 3.3.8.Final
+2026-07-10 16:43:27.728.main> INFO  T[] U[] M[] - Undertow started on port(s) 8082 (http) with context path ''
+2026-07-10 16:43:27.730.main> INFO  T[] U[] M[] - Started DemoApplication in 7.93 seconds (JVM running for 9.038)
+2026-07-10 16:45:22.325.XNIO-1 task-1> INFO  T[] U[] M[] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-07-10 16:45:22.325.XNIO-1 task-1> INFO  T[] U[] M[] - Initializing Servlet 'dispatcherServlet'
+2026-07-10 16:45:22.341.XNIO-1 task-1> INFO  T[] U[] M[] - Completed initialization in 16 ms
+2026-07-10 16:45:22.374.XNIO-1 task-1> INFO  T[260710164522-fae7d54] U[] M[] - [VAN-REQ] POST /api/payments	{"tranId":100081,"cardId":42,"amount":1000}
+2026-07-10 16:45:22.542.XNIO-1 task-1> INFO  T[260710164522-fae7d54] U[] M[] - Starting without optional epoll library
+2026-07-10 16:45:22.542.XNIO-1 task-1> INFO  T[260710164522-fae7d54] U[] M[] - Starting without optional kqueue library
+2026-07-10 16:45:23.386.XNIO-1 task-1> INFO  T[260710164522-fae7d54] U[] M[] - card Á¶È¸
+2026-07-10 16:45:23.455.XNIO-1 task-1> INFO  T[260710164522-fae7d54] U[] M[] - °ËÁõ½ÃÀÛ
+2026-07-10 16:45:23.525.XNIO-1 task-1> INFO  T[260710164522-fae7d54] U[] M[] - [VAN-RES] POST /api/payments 200 1174ms	{"code":"22_0000_000","message":"SUCCESS","data":{"paymentId":118,"tranId":100081,"cardId":42,"amount":1000,"status":"APPROVED","responseCode":"00","correlationId":"260710164522-fae7d54","createdAt":"2026-07-10T16:45:23"}}
+2026-07-10 16:56:25.351.XNIO-1 task-2> INFO  T[260710165625-8d58918] U[] M[] - [VAN-REQ] POST /api/payments	{"tranId":100082,"cardId":42,"amount":1000}
+2026-07-10 16:56:25.357.XNIO-1 task-2> INFO  T[260710165625-8d58918] U[] M[] - card Á¶È¸
+2026-07-10 16:56:25.361.XNIO-1 task-2> INFO  T[260710165625-8d58918] U[] M[] - °ËÁõ½ÃÀÛ
+2026-07-10 16:56:25.372.XNIO-1 task-2> INFO  T[260710165625-8d58918] U[] M[] - [VAN-RES] POST /api/payments 200 21ms	{"code":"22_0000_000","message":"SUCCESS","data":{"paymentId":119,"tranId":100082,"cardId":42,"amount":1000,"status":"APPROVED","responseCode":"00","correlationId":"260710165625-8d58918","createdAt":"2026-07-10T16:56:25"}}
+2026-07-10 16:56:27.785.XNIO-1 task-3> INFO  T[260710165627-f6bc4ce] U[] M[] - [VAN-REQ] POST /api/payments	{"tranId":100083,"cardId":42,"amount":1000}
+2026-07-10 16:56:27.790.XNIO-1 task-3> INFO  T[260710165627-f6bc4ce] U[] M[] - card Á¶È¸
+2026-07-10 16:56:27.793.XNIO-1 task-3> INFO  T[260710165627-f6bc4ce] U[] M[] - °ËÁõ½ÃÀÛ
+2026-07-10 16:56:27.798.XNIO-1 task-3> INFO  T[260710165627-f6bc4ce] U[] M[] - [VAN-RES] POST /api/payments 200 12ms	{"code":"22_0000_000","message":"SUCCESS","data":{"paymentId":120,"tranId":100083,"cardId":42,"amount":1000,"status":"DECLINED","responseCode":"51","correlationId":"260710165627-f6bc4ce","createdAt":"2026-07-10T16:56:27"}}
+2026-07-10 16:56:28.599.XNIO-1 task-4> INFO  T[260710165628-42ab530] U[] M[] - [VAN-REQ] POST /api/payments	{"tranId":100084,"cardId":42,"amount":1000}
+2026-07-10 16:56:28.605.XNIO-1 task-4> INFO  T[260710165628-42ab530] U[] M[] - card Á¶È¸
+2026-07-10 16:56:28.608.XNIO-1 task-4> INFO  T[260710165628-42ab530] U[] M[] - °ËÁõ½ÃÀÛ
+2026-07-10 16:56:28.617.XNIO-1 task-4> INFO  T[260710165628-42ab530] U[] M[] - [VAN-RES] POST /api/payments 200 18ms	{"code":"22_0000_000","message":"SUCCESS","data":{"paymentId":121,"tranId":100084,"cardId":42,"amount":1000,"status":"DECLINED","responseCode":"51","correlationId":"260710165628-42ab530","createdAt":"2026-07-10T16:56:28"}}
+2026-07-10 16:56:29.191.XNIO-1 task-5> INFO  T[260710165629-ee984b7] U[] M[] - [VAN-REQ] POST /api/payments	{"tranId":100085,"cardId":42,"amount":1000}
+2026-07-10 16:56:29.196.XNIO-1 task-5> INFO  T[260710165629-ee984b7] U[] M[] - card Á¶È¸
+2026-07-10 16:56:29.198.XNIO-1 task-5> INFO  T[260710165629-ee984b7] U[] M[] - °ËÁõ½ÃÀÛ
+2026-07-10 16:56:29.205.XNIO-1 task-5> INFO  T[260710165629-ee984b7] U[] M[] - [VAN-RES] POST /api/payments 200 13ms	{"code":"22_0000_000","message":"SUCCESS","data":{"paymentId":122,"tranId":100085,"cardId":42,"amount":1000,"status":"DECLINED","responseCode":"51","correlationId":"260710165629-ee984b7","createdAt":"2026-07-10T16:56:29"}}
+2026-07-10 16:56:29.723.XNIO-1 task-6> INFO  T[260710165629-d64c5ba] U[] M[] - [VAN-REQ] POST /api/payments	{"tranId":100086,"cardId":42,"amount":1000}
+2026-07-10 16:56:29.731.XNIO-1 task-6> INFO  T[260710165629-d64c5ba] U[] M[] - card Á¶È¸
+2026-07-10 16:56:29.733.XNIO-1 task-6> INFO  T[260710165629-d64c5ba] U[] M[] - °ËÁõ½ÃÀÛ
+2026-07-10 16:56:29.743.XNIO-1 task-6> INFO  T[260710165629-d64c5ba] U[] M[] - [VAN-RES] POST /api/payments 200 20ms	{"code":"22_0000_000","message":"SUCCESS","data":{"paymentId":123,"tranId":100086,"cardId":42,"amount":1000,"status":"DECLINED","responseCode":"51","correlationId":"260710165629-d64c5ba","createdAt":"2026-07-10T16:56:29"}}
+2026-07-10 16:56:30.228.XNIO-1 task-7> INFO  T[260710165630-8a6a2fc] U[] M[] - [VAN-REQ] POST /api/payments	{"tranId":100087,"cardId":42,"amount":1000}
+2026-07-10 16:56:30.232.XNIO-1 task-7> INFO  T[260710165630-8a6a2fc] U[] M[] - card Á¶È¸
+2026-07-10 16:56:30.235.XNIO-1 task-7> INFO  T[260710165630-8a6a2fc] U[] M[] - °ËÁõ½ÃÀÛ
+2026-07-10 16:56:30.243.XNIO-1 task-7> INFO  T[260710165630-8a6a2fc] U[] M[] - [VAN-RES] POST /api/payments 200 14ms	{"code":"22_0000_000","message":"SUCCESS","data":{"paymentId":124,"tranId":100087,"cardId":42,"amount":1000,"status":"DECLINED","responseCode":"51","correlationId":"260710165630-8a6a2fc","createdAt":"2026-07-10T16:56:30"}}
+2026-07-10 16:56:30.692.XNIO-1 task-8> INFO  T[260710165630-3a1028f] U[] M[] - [VAN-REQ] POST /api/payments	{"tranId":100088,"cardId":42,"amount":1000}
+2026-07-10 16:56:30.696.XNIO-1 task-8> INFO  T[260710165630-3a1028f] U[] M[] - card Á¶È¸
+2026-07-10 16:56:30.699.XNIO-1 task-8> INFO  T[260710165630-3a1028f] U[] M[] - °ËÁõ½ÃÀÛ
+2026-07-10 16:56:30.706.XNIO-1 task-8> INFO  T[260710165630-3a1028f] U[] M[] - [VAN-RES] POST /api/payments 200 13ms	{"code":"22_0000_000","message":"SUCCESS","data":{"paymentId":125,"tranId":100088,"cardId":42,"amount":1000,"status":"DECLINED","responseCode":"51","correlationId":"260710165630-3a1028f","createdAt":"2026-07-10T16:56:30"}}
+2026-07-10 16:56:31.099.XNIO-1 task-9> INFO  T[260710165631-d9c6bdc] U[] M[] - [VAN-REQ] POST /api/payments	{"tranId":100089,"cardId":42,"amount":1000}
+2026-07-10 16:56:31.104.XNIO-1 task-9> INFO  T[260710165631-d9c6bdc] U[] M[] - card Á¶È¸
+2026-07-10 16:56:31.107.XNIO-1 task-9> INFO  T[260710165631-d9c6bdc] U[] M[] - °ËÁõ½ÃÀÛ
+2026-07-10 16:56:31.114.XNIO-1 task-9> INFO  T[260710165631-d9c6bdc] U[] M[] - [VAN-RES] POST /api/payments 200 14ms	{"code":"22_0000_000","message":"SUCCESS","data":{"paymentId":126,"tranId":100089,"cardId":42,"amount":1000,"status":"DECLINED","responseCode":"51","correlationId":"260710165631-d9c6bdc","createdAt":"2026-07-10T16:56:31"}}
+2026-07-10 16:56:31.769.XNIO-1 task-10> INFO  T[260710165631-6528832] U[] M[] - [VAN-REQ] POST /api/payments	{"tranId":100090,"cardId":42,"amount":1000}
+2026-07-10 16:56:31.774.XNIO-1 task-10> INFO  T[260710165631-6528832] U[] M[] - card Á¶È¸
+2026-07-10 16:56:31.776.XNIO-1 task-10> INFO  T[260710165631-6528832] U[] M[] - °ËÁõ½ÃÀÛ
+2026-07-10 16:56:31.783.XNIO-1 task-10> INFO  T[260710165631-6528832] U[] M[] - [VAN-RES] POST /api/payments 200 13ms	{"code":"22_0000_000","message":"SUCCESS","data":{"paymentId":127,"tranId":100090,"cardId":42,"amount":1000,"status":"DECLINED","responseCode":"51","correlationId":"260710165631-6528832","createdAt":"2026-07-10T16:56:31"}}
+2026-07-10 16:56:32.310.XNIO-1 task-11> INFO  T[260710165632-f49ec64] U[] M[] - [VAN-REQ] POST /api/payments	{"tranId":100091,"cardId":42,"amount":1000}
+2026-07-10 16:56:32.317.XNIO-1 task-11> INFO  T[260710165632-f49ec64] U[] M[] - card Á¶È¸
+2026-07-10 16:56:32.321.XNIO-1 task-11> INFO  T[260710165632-f49ec64] U[] M[] - °ËÁõ½ÃÀÛ
+2026-07-10 16:56:32.332.XNIO-1 task-11> INFO  T[260710165632-f49ec64] U[] M[] - [VAN-RES] POST /api/payments 200 22ms	{"code":"22_0000_000","message":"SUCCESS","data":{"paymentId":128,"tranId":100091,"cardId":42,"amount":1000,"status":"DECLINED","responseCode":"51","correlationId":"260710165632-f49ec64","createdAt":"2026-07-10T16:56:32"}}
+2026-07-10 16:56:32.945.XNIO-1 task-12> INFO  T[260710165632-9625e5a] U[] M[] - [VAN-REQ] POST /api/payments	{"tranId":100092,"cardId":42,"amount":1000}
+2026-07-10 16:56:32.950.XNIO-1 task-12> INFO  T[260710165632-9625e5a] U[] M[] - card Á¶È¸
+2026-07-10 16:56:32.953.XNIO-1 task-12> INFO  T[260710165632-9625e5a] U[] M[] - °ËÁõ½ÃÀÛ
+2026-07-10 16:56:32.960.XNIO-1 task-12> INFO  T[260710165632-9625e5a] U[] M[] - [VAN-RES] POST /api/payments 200 15ms	{"code":"22_0000_000","message":"SUCCESS","data":{"paymentId":129,"tranId":100092,"cardId":42,"amount":1000,"status":"DECLINED","responseCode":"51","correlationId":"260710165632-9625e5a","createdAt":"2026-07-10T16:56:32"}}
+2026-07-10 16:56:33.720.XNIO-1 task-13> INFO  T[260710165633-efcc097] U[] M[] - [VAN-REQ] POST /api/payments	{"tranId":100093,"cardId":42,"amount":1000}
+2026-07-10 16:56:33.725.XNIO-1 task-13> INFO  T[260710165633-efcc097] U[] M[] - card Á¶È¸
+2026-07-10 16:56:33.728.XNIO-1 task-13> INFO  T[260710165633-efcc097] U[] M[] - °ËÁõ½ÃÀÛ
+2026-07-10 16:56:33.733.XNIO-1 task-13> INFO  T[260710165633-efcc097] U[] M[] - [VAN-RES] POST /api/payments 200 12ms	{"code":"22_0000_000","message":"SUCCESS","data":{"paymentId":130,"tranId":100093,"cardId":42,"amount":1000,"status":"DECLINED","responseCode":"51","correlationId":"260710165633-efcc097","createdAt":"2026-07-10T16:56:33"}}
+2026-07-10 16:56:34.223.XNIO-1 task-14> INFO  T[260710165634-b166f2c] U[] M[] - [VAN-REQ] POST /api/payments	{"tranId":100094,"cardId":42,"amount":1000}
+2026-07-10 16:56:34.227.XNIO-1 task-14> INFO  T[260710165634-b166f2c] U[] M[] - card Á¶È¸
+2026-07-10 16:56:34.230.XNIO-1 task-14> INFO  T[260710165634-b166f2c] U[] M[] - °ËÁõ½ÃÀÛ
+2026-07-10 16:56:34.237.XNIO-1 task-14> INFO  T[260710165634-b166f2c] U[] M[] - [VAN-RES] POST /api/payments 200 14ms	{"code":"22_0000_000","message":"SUCCESS","data":{"paymentId":131,"tranId":100094,"cardId":42,"amount":1000,"status":"DECLINED","responseCode":"51","correlationId":"260710165634-b166f2c","createdAt":"2026-07-10T16:56:34"}}
+2026-07-10 18:34:10.304.XNIO-1 task-15> INFO  T[260710183410-35fd78d] U[] M[] - [VAN-REQ] POST /api/payments	{"tranId":100095,"cardId":42,"amount":1000}
+2026-07-10 18:34:10.315.XNIO-1 task-15> INFO  T[260710183410-35fd78d] U[] M[] - card Á¶È¸
+2026-07-10 18:34:10.320.XNIO-1 task-15> INFO  T[260710183410-35fd78d] U[] M[] - °ËÁõ½ÃÀÛ
+2026-07-10 18:34:10.331.XNIO-1 task-15> INFO  T[260710183410-35fd78d] U[] M[] - [VAN-RES] POST /api/payments 200 26ms	{"code":"22_0000_000","message":"SUCCESS","data":{"paymentId":132,"tranId":100095,"cardId":42,"amount":1000,"status":"DECLINED","responseCode":"51","correlationId":"260710183410-35fd78d","createdAt":"2026-07-10T18:34:10"}}
+2026-07-10 18:37:58.141.XNIO-1 task-16> INFO  T[260710183757-587a398] U[] M[] - [VAN-REQ] POST /api/payments	{"tranId":100096,"cardId":42,"amount":1000}
+2026-07-10 18:37:58.148.XNIO-1 task-16> INFO  T[260710183757-587a398] U[] M[] - card Á¶È¸
+2026-07-10 18:37:58.151.XNIO-1 task-16> INFO  T[260710183757-587a398] U[] M[] - °ËÁõ½ÃÀÛ
+2026-07-10 18:37:58.161.XNIO-1 task-16> INFO  T[260710183757-587a398] U[] M[] - [VAN-RES] POST /api/payments 200 20ms	{"code":"22_0000_000","message":"SUCCESS","data":{"paymentId":133,"tranId":100096,"cardId":42,"amount":1000,"status":"DECLINED","responseCode":"51","correlationId":"260710183757-587a398","createdAt":"2026-07-10T18:37:58"}}
+2026-07-10 18:44:28.680.main> INFO  T[] U[] M[] - Starting DemoApplication on I-Y-KWON-D1 with PID 1972 (C:\Source\study\msa-toy\payment-service\build\classes\java\main started by y.kwon in C:\Source\study\msa-toy\payment-service)
+2026-07-10 18:44:28.682.main> INFO  T[] U[] M[] - The following profiles are active: base
+2026-07-10 18:44:29.630.main> INFO  T[] U[] M[] - Multiple Spring Data modules found, entering strict repository configuration mode!
+2026-07-10 18:44:29.631.main> INFO  T[] U[] M[] - Bootstrapping Spring Data repositories in DEFAULT mode.
+2026-07-10 18:44:29.755.main> INFO  T[] U[] M[] - Finished Spring Data repository scanning in 118ms. Found 3 repository interfaces.
+2026-07-10 18:44:29.762.main> INFO  T[] U[] M[] - Multiple Spring Data modules found, entering strict repository configuration mode!
+2026-07-10 18:44:29.763.main> INFO  T[] U[] M[] - Bootstrapping Spring Data repositories in DEFAULT mode.
+2026-07-10 18:44:29.776.main> INFO  T[] U[] M[] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.example.payment.core.repository.CardRepository.
+2026-07-10 18:44:29.777.main> INFO  T[] U[] M[] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.example.payment.core.repository.PaymentRepository.
+2026-07-10 18:44:29.777.main> INFO  T[] U[] M[] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.example.payment.entity.GradleModuleRepository.
+2026-07-10 18:44:29.777.main> INFO  T[] U[] M[] - Finished Spring Data repository scanning in 9ms. Found 0 repository interfaces.
+2026-07-10 18:44:30.125.main> INFO  T[] U[] M[] - Bean 'org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration' of type [org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration$$EnhancerBySpringCGLIB$$79282719] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-07-10 18:44:30.909.main> WARN  T[] U[] M[] - UT026010: Buffer pool was not set on WebSocketDeploymentInfo, the default pool will be used
+2026-07-10 18:44:30.933.main> INFO  T[] U[] M[] - Initializing Spring embedded WebApplicationContext
+2026-07-10 18:44:30.933.main> INFO  T[] U[] M[] - Root WebApplicationContext: initialization completed in 2225 ms
+2026-07-10 18:44:31.456.main> INFO  T[] U[] M[] - HikariPool-1 - Starting...
+2026-07-10 18:44:32.088.main> INFO  T[] U[] M[] - HikariPool-1 - Start completed.
+2026-07-10 18:44:32.141.main> INFO  T[] U[] M[] - HHH000204: Processing PersistenceUnitInfo [
+	name: default
+	...]
+2026-07-10 18:44:32.189.main> INFO  T[] U[] M[] - HHH000412: Hibernate Core {5.3.11.Final}
+2026-07-10 18:44:32.189.main> INFO  T[] U[] M[] - HHH000206: hibernate.properties not found
+2026-07-10 18:44:32.337.main> INFO  T[] U[] M[] - HCANN000001: Hibernate Commons Annotations {5.0.4.Final}
+2026-07-10 18:44:32.536.main> INFO  T[] U[] M[] - HHH000400: Using dialect: org.hibernate.dialect.Oracle12cDialect
+2026-07-10 18:44:32.674.main> INFO  T[] U[] M[] - HHH000270: Type registration [byte[]] overrides previous : org.hibernate.type.BinaryType@6abb44cb
+2026-07-10 18:44:32.674.main> INFO  T[] U[] M[] - HHH000270: Type registration [[B] overrides previous : org.hibernate.type.BinaryType@6abb44cb
+2026-07-10 18:44:32.675.main> INFO  T[] U[] M[] - HHH000270: Type registration [Byte[]] overrides previous : org.hibernate.type.WrapperBinaryType@18f8e2e0
+2026-07-10 18:44:32.675.main> INFO  T[] U[] M[] - HHH000270: Type registration [[Ljava.lang.Byte;] overrides previous : org.hibernate.type.WrapperBinaryType@18f8e2e0
+2026-07-10 18:44:33.212.main> INFO  T[] U[] M[] - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-10 18:44:33.644.main> INFO  T[] U[] M[] - HHH000397: Using ASTQueryTranslatorFactory
+2026-07-10 18:44:34.045.main> WARN  T[] U[] M[] - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-07-10 18:44:34.134.main> INFO  T[] U[] M[] - Exposing 2 endpoint(s) beneath base path ''
+2026-07-10 18:44:34.227.main> INFO  T[] U[] M[] - Initializing ExecutorService 'apiGatewayRequestExecutor'
+2026-07-10 18:44:34.430.main> INFO  T[] U[] M[] - Loaded masking rules >> 
+body {}, 
+header {}, 
+query param {}, 
+url path {},
+list{}
+2026-07-10 18:44:34.448.main> INFO  T[] U[] M[] - Mapped URL path [/v2/api-docs] onto method [public org.springframework.http.ResponseEntity<springfox.documentation.spring.web.json.Json> springfox.documentation.swagger2.web.Swagger2Controller.getDocumentation(java.lang.String,javax.servlet.http.HttpServletRequest)]
+2026-07-10 18:44:35.047.main> INFO  T[] U[] M[] - Context refreshed
+2026-07-10 18:44:35.061.main> INFO  T[] U[] M[] - Found 1 custom documentation plugin(s)
+2026-07-10 18:44:35.105.main> INFO  T[] U[] M[] - Scanning for api listing references
+2026-07-10 18:44:35.289.main> INFO  T[] U[] M[] - Generating unique operation named: handleUsingGET_1
+2026-07-10 18:44:35.291.main> INFO  T[] U[] M[] - Generating unique operation named: handleUsingGET_2
+2026-07-10 18:44:35.337.main> INFO  T[] U[] M[] - XNIO version 3.3.8.Final
+2026-07-10 18:44:35.345.main> INFO  T[] U[] M[] - XNIO NIO Implementation Version 3.3.8.Final
+2026-07-10 18:44:35.663.main> INFO  T[] U[] M[] - Undertow started on port(s) 8082 (http) with context path ''
+2026-07-10 18:44:35.663.main> INFO  T[] U[] M[] - Started DemoApplication in 7.295 seconds (JVM running for 8.52)
+2026-07-10 18:45:17.940.XNIO-1 task-1> INFO  T[] U[] M[] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-07-10 18:45:17.940.XNIO-1 task-1> INFO  T[] U[] M[] - Initializing Servlet 'dispatcherServlet'
+2026-07-10 18:45:17.948.XNIO-1 task-1> INFO  T[] U[] M[] - Completed initialization in 8 ms
+2026-07-10 18:45:17.985.XNIO-1 task-1> INFO  T[260710184517-73cab96] U[] M[] - [VAN-REQ] POST /api/payments	{"tranId":100097,"cardId":43,"amount":1000}
+2026-07-10 18:45:18.140.XNIO-1 task-1> INFO  T[260710184517-73cab96] U[] M[] - Starting without optional epoll library
+2026-07-10 18:45:18.140.XNIO-1 task-1> INFO  T[260710184517-73cab96] U[] M[] - Starting without optional kqueue library
+2026-07-10 18:45:18.929.XNIO-1 task-1> INFO  T[260710184517-73cab96] U[] M[] - card Á¶È¸
+2026-07-10 18:45:18.990.XNIO-1 task-1> INFO  T[260710184517-73cab96] U[] M[] - °ËÁõ½ÃÀÛ
+2026-07-10 18:45:19.049.XNIO-1 task-1> INFO  T[260710184517-73cab96] U[] M[] - [VAN-RES] POST /api/payments 200 1084ms	{"code":"22_0000_000","message":"SUCCESS","data":{"paymentId":134,"tranId":100097,"cardId":43,"amount":1000,"status":"DECLINED","responseCode":"62","correlationId":"260710184517-73cab96","createdAt":"2026-07-10T18:45:18"}}
