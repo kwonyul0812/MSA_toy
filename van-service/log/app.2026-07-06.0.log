@@ -1,0 +1,642 @@
+2026-07-06 15:46:26.840.main> INFO  T[] U[] M[] - Starting VanApplication on I-Y-KWON-D1 with PID 14584 (C:\Source\study\msa-toy\van-service\build\classes\java\main started by y.kwon in C:\Source\study\msa-toy\van-service)
+2026-07-06 15:46:26.843.main> INFO  T[] U[] M[] - The following profiles are active: base
+2026-07-06 15:46:28.075.main> INFO  T[] U[] M[] - Multiple Spring Data modules found, entering strict repository configuration mode!
+2026-07-06 15:46:28.075.main> INFO  T[] U[] M[] - Bootstrapping Spring Data repositories in DEFAULT mode.
+2026-07-06 15:46:28.242.main> INFO  T[] U[] M[] - Finished Spring Data repository scanning in 167ms. Found 2 repository interfaces.
+2026-07-06 15:46:28.249.main> INFO  T[] U[] M[] - Multiple Spring Data modules found, entering strict repository configuration mode!
+2026-07-06 15:46:28.249.main> INFO  T[] U[] M[] - Bootstrapping Spring Data repositories in DEFAULT mode.
+2026-07-06 15:46:28.283.main> INFO  T[] U[] M[] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.example.van.core.repository.VanTransactionRepository.
+2026-07-06 15:46:28.283.main> INFO  T[] U[] M[] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.example.van.entity.GradleModuleRepository.
+2026-07-06 15:46:28.283.main> INFO  T[] U[] M[] - Finished Spring Data repository scanning in 12ms. Found 0 repository interfaces.
+2026-07-06 15:46:28.678.main> INFO  T[] U[] M[] - Bean 'org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration' of type [org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration$$EnhancerBySpringCGLIB$$14e31277] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-07-06 15:46:29.419.main> WARN  T[] U[] M[] - UT026010: Buffer pool was not set on WebSocketDeploymentInfo, the default pool will be used
+2026-07-06 15:46:29.435.main> INFO  T[] U[] M[] - Initializing Spring embedded WebApplicationContext
+2026-07-06 15:46:29.435.main> INFO  T[] U[] M[] - Root WebApplicationContext: initialization completed in 2563 ms
+2026-07-06 15:46:30.085.main> INFO  T[] U[] M[] - HikariPool-1 - Starting...
+2026-07-06 15:46:30.731.main> INFO  T[] U[] M[] - HikariPool-1 - Start completed.
+2026-07-06 15:46:30.773.main> INFO  T[] U[] M[] - HHH000204: Processing PersistenceUnitInfo [
+	name: default
+	...]
+2026-07-06 15:46:30.853.main> INFO  T[] U[] M[] - HHH000412: Hibernate Core {5.3.11.Final}
+2026-07-06 15:46:30.855.main> INFO  T[] U[] M[] - HHH000206: hibernate.properties not found
+2026-07-06 15:46:31.063.main> INFO  T[] U[] M[] - HCANN000001: Hibernate Commons Annotations {5.0.4.Final}
+2026-07-06 15:46:31.276.main> INFO  T[] U[] M[] - HHH000400: Using dialect: org.hibernate.dialect.Oracle12cDialect
+2026-07-06 15:46:31.421.main> INFO  T[] U[] M[] - HHH000270: Type registration [byte[]] overrides previous : org.hibernate.type.BinaryType@13ebccd
+2026-07-06 15:46:31.421.main> INFO  T[] U[] M[] - HHH000270: Type registration [[B] overrides previous : org.hibernate.type.BinaryType@13ebccd
+2026-07-06 15:46:31.421.main> INFO  T[] U[] M[] - HHH000270: Type registration [Byte[]] overrides previous : org.hibernate.type.WrapperBinaryType@2f60e66a
+2026-07-06 15:46:31.421.main> INFO  T[] U[] M[] - HHH000270: Type registration [[Ljava.lang.Byte;] overrides previous : org.hibernate.type.WrapperBinaryType@2f60e66a
+2026-07-06 15:46:32.054.main> INFO  T[] U[] M[] - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-06 15:46:32.512.main> WARN  T[] U[] M[] - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-07-06 15:46:32.693.main> INFO  T[] U[] M[] - Exposing 2 endpoint(s) beneath base path ''
+2026-07-06 15:46:32.788.main> INFO  T[] U[] M[] - Initializing ExecutorService 'apiGatewayRequestExecutor'
+2026-07-06 15:46:33.013.main> INFO  T[] U[] M[] - Loaded masking rules >> 
+body {}, 
+header {}, 
+query param {}, 
+url path {},
+list{}
+2026-07-06 15:46:33.032.main> INFO  T[] U[] M[] - Mapped URL path [/v2/api-docs] onto method [public org.springframework.http.ResponseEntity<springfox.documentation.spring.web.json.Json> springfox.documentation.swagger2.web.Swagger2Controller.getDocumentation(java.lang.String,javax.servlet.http.HttpServletRequest)]
+2026-07-06 15:46:33.912.main> INFO  T[] U[] M[] - Context refreshed
+2026-07-06 15:46:33.941.main> INFO  T[] U[] M[] - Found 1 custom documentation plugin(s)
+2026-07-06 15:46:33.976.main> INFO  T[] U[] M[] - Scanning for api listing references
+2026-07-06 15:46:34.141.main> INFO  T[] U[] M[] - Generating unique operation named: handleUsingGET_1
+2026-07-06 15:46:34.143.main> INFO  T[] U[] M[] - Generating unique operation named: handleUsingGET_2
+2026-07-06 15:46:34.182.main> INFO  T[] U[] M[] - XNIO version 3.3.8.Final
+2026-07-06 15:46:34.200.main> INFO  T[] U[] M[] - XNIO NIO Implementation Version 3.3.8.Final
+2026-07-06 15:46:34.527.main> INFO  T[] U[] M[] - Undertow started on port(s) 8081 (http) with context path ''
+2026-07-06 15:46:34.527.main> INFO  T[] U[] M[] - Started VanApplication in 8.067 seconds (JVM running for 9.174)
+2026-07-06 17:44:53.438.main> INFO  T[] U[] M[] - Starting VanApplication on I-Y-KWON-D1 with PID 10060 (C:\Source\study\msa-toy\van-service\build\classes\java\main started by y.kwon in C:\Source\study\msa-toy\van-service)
+2026-07-06 17:44:53.449.main> INFO  T[] U[] M[] - The following profiles are active: base
+2026-07-06 17:44:54.370.main> INFO  T[] U[] M[] - Multiple Spring Data modules found, entering strict repository configuration mode!
+2026-07-06 17:44:54.370.main> INFO  T[] U[] M[] - Bootstrapping Spring Data repositories in DEFAULT mode.
+2026-07-06 17:44:54.499.main> INFO  T[] U[] M[] - Finished Spring Data repository scanning in 113ms. Found 2 repository interfaces.
+2026-07-06 17:44:54.513.main> INFO  T[] U[] M[] - Multiple Spring Data modules found, entering strict repository configuration mode!
+2026-07-06 17:44:54.513.main> INFO  T[] U[] M[] - Bootstrapping Spring Data repositories in DEFAULT mode.
+2026-07-06 17:44:54.527.main> INFO  T[] U[] M[] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.example.van.core.repository.VanTransactionRepository.
+2026-07-06 17:44:54.527.main> INFO  T[] U[] M[] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.example.van.entity.GradleModuleRepository.
+2026-07-06 17:44:54.527.main> INFO  T[] U[] M[] - Finished Spring Data repository scanning in 14ms. Found 0 repository interfaces.
+2026-07-06 17:44:54.893.main> INFO  T[] U[] M[] - Bean 'org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration' of type [org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration$$EnhancerBySpringCGLIB$$ad6aaf34] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-07-06 17:44:55.681.main> WARN  T[] U[] M[] - UT026010: Buffer pool was not set on WebSocketDeploymentInfo, the default pool will be used
+2026-07-06 17:44:55.696.main> INFO  T[] U[] M[] - Initializing Spring embedded WebApplicationContext
+2026-07-06 17:44:55.696.main> INFO  T[] U[] M[] - Root WebApplicationContext: initialization completed in 2219 ms
+2026-07-06 17:44:56.266.main> INFO  T[] U[] M[] - HikariPool-1 - Starting...
+2026-07-06 17:44:56.903.main> INFO  T[] U[] M[] - HikariPool-1 - Start completed.
+2026-07-06 17:44:56.952.main> INFO  T[] U[] M[] - HHH000204: Processing PersistenceUnitInfo [
+	name: default
+	...]
+2026-07-06 17:44:56.989.main> INFO  T[] U[] M[] - HHH000412: Hibernate Core {5.3.11.Final}
+2026-07-06 17:44:56.989.main> INFO  T[] U[] M[] - HHH000206: hibernate.properties not found
+2026-07-06 17:44:57.155.main> INFO  T[] U[] M[] - HCANN000001: Hibernate Commons Annotations {5.0.4.Final}
+2026-07-06 17:44:57.338.main> INFO  T[] U[] M[] - HHH000400: Using dialect: org.hibernate.dialect.Oracle12cDialect
+2026-07-06 17:44:57.481.main> INFO  T[] U[] M[] - HHH000270: Type registration [byte[]] overrides previous : org.hibernate.type.BinaryType@726ef6aa
+2026-07-06 17:44:57.482.main> INFO  T[] U[] M[] - HHH000270: Type registration [[B] overrides previous : org.hibernate.type.BinaryType@726ef6aa
+2026-07-06 17:44:57.482.main> INFO  T[] U[] M[] - HHH000270: Type registration [Byte[]] overrides previous : org.hibernate.type.WrapperBinaryType@4cb82b09
+2026-07-06 17:44:57.482.main> INFO  T[] U[] M[] - HHH000270: Type registration [[Ljava.lang.Byte;] overrides previous : org.hibernate.type.WrapperBinaryType@4cb82b09
+2026-07-06 17:44:58.025.main> INFO  T[] U[] M[] - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-06 17:44:58.555.main> WARN  T[] U[] M[] - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-07-06 17:44:58.664.main> INFO  T[] U[] M[] - Exposing 2 endpoint(s) beneath base path ''
+2026-07-06 17:44:58.750.main> INFO  T[] U[] M[] - Initializing ExecutorService 'apiGatewayRequestExecutor'
+2026-07-06 17:44:58.933.main> INFO  T[] U[] M[] - Loaded masking rules >> 
+body {}, 
+header {}, 
+query param {}, 
+url path {},
+list{}
+2026-07-06 17:44:58.948.main> INFO  T[] U[] M[] - Mapped URL path [/v2/api-docs] onto method [public org.springframework.http.ResponseEntity<springfox.documentation.spring.web.json.Json> springfox.documentation.swagger2.web.Swagger2Controller.getDocumentation(java.lang.String,javax.servlet.http.HttpServletRequest)]
+2026-07-06 17:44:59.780.main> INFO  T[] U[] M[] - Context refreshed
+2026-07-06 17:44:59.801.main> INFO  T[] U[] M[] - Found 1 custom documentation plugin(s)
+2026-07-06 17:44:59.833.main> INFO  T[] U[] M[] - Scanning for api listing references
+2026-07-06 17:45:00.020.main> INFO  T[] U[] M[] - Generating unique operation named: handleUsingGET_1
+2026-07-06 17:45:00.022.main> INFO  T[] U[] M[] - Generating unique operation named: handleUsingGET_2
+2026-07-06 17:45:00.068.main> INFO  T[] U[] M[] - XNIO version 3.3.8.Final
+2026-07-06 17:45:00.079.main> INFO  T[] U[] M[] - XNIO NIO Implementation Version 3.3.8.Final
+2026-07-06 17:45:00.395.main> INFO  T[] U[] M[] - Undertow started on port(s) 8081 (http) with context path ''
+2026-07-06 17:45:00.395.main> INFO  T[] U[] M[] - Started VanApplication in 7.268 seconds (JVM running for 8.454)
+2026-07-06 17:55:53.921.XNIO-1 task-1> INFO  T[] U[] M[] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-07-06 17:55:53.921.XNIO-1 task-1> INFO  T[] U[] M[] - Initializing Servlet 'dispatcherServlet'
+2026-07-06 17:55:53.921.XNIO-1 task-1> INFO  T[] U[] M[] - Completed initialization in 0 ms
+2026-07-06 17:55:53.952.XNIO-1 task-1> INFO  T[260706175553-a2bd633] U[] M[] - [CLIENT-REQ] POST /van/order	{"userId":"kwonyul","productName":"ì´ˆì½œë¦?","amount":"5000"}
+2026-07-06 17:55:54.971.XNIO-1 task-1> INFO  T[260706175553-a2bd633] U[] M[] - [CLIENT-RES] POST /van/order 200 1040ms	{"code":"22_0000_000","message":"SUCCESS","data":{"tranId":1,"userId":"kwonyul","productName":"ì´ˆì½œë¦?","amount":5000}}
+2026-07-06 18:07:50.802.main> INFO  T[] U[] M[] - Starting VanApplication on I-Y-KWON-D1 with PID 20300 (C:\Source\study\msa-toy\van-service\build\classes\java\main started by y.kwon in C:\Source\study\msa-toy\van-service)
+2026-07-06 18:07:50.804.main> INFO  T[] U[] M[] - The following profiles are active: base
+2026-07-06 18:07:51.727.main> INFO  T[] U[] M[] - Multiple Spring Data modules found, entering strict repository configuration mode!
+2026-07-06 18:07:51.729.main> INFO  T[] U[] M[] - Bootstrapping Spring Data repositories in DEFAULT mode.
+2026-07-06 18:07:51.852.main> INFO  T[] U[] M[] - Finished Spring Data repository scanning in 117ms. Found 2 repository interfaces.
+2026-07-06 18:07:51.859.main> INFO  T[] U[] M[] - Multiple Spring Data modules found, entering strict repository configuration mode!
+2026-07-06 18:07:51.860.main> INFO  T[] U[] M[] - Bootstrapping Spring Data repositories in DEFAULT mode.
+2026-07-06 18:07:51.873.main> INFO  T[] U[] M[] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.example.van.core.repository.VanTransactionRepository.
+2026-07-06 18:07:51.874.main> INFO  T[] U[] M[] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.example.van.entity.GradleModuleRepository.
+2026-07-06 18:07:51.874.main> INFO  T[] U[] M[] - Finished Spring Data repository scanning in 9ms. Found 0 repository interfaces.
+2026-07-06 18:07:52.228.main> INFO  T[] U[] M[] - Bean 'org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration' of type [org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration$$EnhancerBySpringCGLIB$$48702b16] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-07-06 18:07:53.020.main> WARN  T[] U[] M[] - UT026010: Buffer pool was not set on WebSocketDeploymentInfo, the default pool will be used
+2026-07-06 18:07:53.036.main> INFO  T[] U[] M[] - Initializing Spring embedded WebApplicationContext
+2026-07-06 18:07:53.036.main> INFO  T[] U[] M[] - Root WebApplicationContext: initialization completed in 2208 ms
+2026-07-06 18:07:53.609.main> INFO  T[] U[] M[] - HikariPool-1 - Starting...
+2026-07-06 18:07:54.274.main> INFO  T[] U[] M[] - HikariPool-1 - Start completed.
+2026-07-06 18:07:54.329.main> INFO  T[] U[] M[] - HHH000204: Processing PersistenceUnitInfo [
+	name: default
+	...]
+2026-07-06 18:07:54.375.main> INFO  T[] U[] M[] - HHH000412: Hibernate Core {5.3.11.Final}
+2026-07-06 18:07:54.376.main> INFO  T[] U[] M[] - HHH000206: hibernate.properties not found
+2026-07-06 18:07:54.539.main> INFO  T[] U[] M[] - HCANN000001: Hibernate Commons Annotations {5.0.4.Final}
+2026-07-06 18:07:54.746.main> INFO  T[] U[] M[] - HHH000400: Using dialect: org.hibernate.dialect.Oracle12cDialect
+2026-07-06 18:07:54.906.main> INFO  T[] U[] M[] - HHH000270: Type registration [byte[]] overrides previous : org.hibernate.type.BinaryType@1325f967
+2026-07-06 18:07:54.906.main> INFO  T[] U[] M[] - HHH000270: Type registration [[B] overrides previous : org.hibernate.type.BinaryType@1325f967
+2026-07-06 18:07:54.906.main> INFO  T[] U[] M[] - HHH000270: Type registration [Byte[]] overrides previous : org.hibernate.type.WrapperBinaryType@504c415c
+2026-07-06 18:07:54.907.main> INFO  T[] U[] M[] - HHH000270: Type registration [[Ljava.lang.Byte;] overrides previous : org.hibernate.type.WrapperBinaryType@504c415c
+2026-07-06 18:07:55.449.main> INFO  T[] U[] M[] - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-06 18:07:56.029.main> WARN  T[] U[] M[] - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-07-06 18:07:56.193.main> INFO  T[] U[] M[] - Exposing 2 endpoint(s) beneath base path ''
+2026-07-06 18:07:56.305.main> INFO  T[] U[] M[] - Initializing ExecutorService 'apiGatewayRequestExecutor'
+2026-07-06 18:07:56.495.main> INFO  T[] U[] M[] - Loaded masking rules >> 
+body {}, 
+header {}, 
+query param {}, 
+url path {},
+list{}
+2026-07-06 18:07:56.512.main> INFO  T[] U[] M[] - Mapped URL path [/v2/api-docs] onto method [public org.springframework.http.ResponseEntity<springfox.documentation.spring.web.json.Json> springfox.documentation.swagger2.web.Swagger2Controller.getDocumentation(java.lang.String,javax.servlet.http.HttpServletRequest)]
+2026-07-06 18:07:57.369.main> INFO  T[] U[] M[] - Context refreshed
+2026-07-06 18:07:57.394.main> INFO  T[] U[] M[] - Found 1 custom documentation plugin(s)
+2026-07-06 18:07:57.429.main> INFO  T[] U[] M[] - Scanning for api listing references
+2026-07-06 18:07:57.609.main> INFO  T[] U[] M[] - Generating unique operation named: handleUsingGET_1
+2026-07-06 18:07:57.611.main> INFO  T[] U[] M[] - Generating unique operation named: handleUsingGET_2
+2026-07-06 18:07:57.658.main> INFO  T[] U[] M[] - XNIO version 3.3.8.Final
+2026-07-06 18:07:57.672.main> INFO  T[] U[] M[] - XNIO NIO Implementation Version 3.3.8.Final
+2026-07-06 18:07:58.016.main> INFO  T[] U[] M[] - Undertow started on port(s) 8081 (http) with context path ''
+2026-07-06 18:07:58.018.main> INFO  T[] U[] M[] - Started VanApplication in 7.524 seconds (JVM running for 8.586)
+2026-07-06 18:08:21.860.XNIO-1 task-1> INFO  T[] U[] M[] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-07-06 18:08:21.860.XNIO-1 task-1> INFO  T[] U[] M[] - Initializing Servlet 'dispatcherServlet'
+2026-07-06 18:08:21.870.XNIO-1 task-1> INFO  T[] U[] M[] - Completed initialization in 9 ms
+2026-07-06 18:08:21.903.XNIO-1 task-1> INFO  T[260706180821-cf192e0] U[] M[] - [CLIENT-REQ] POST /van/order	{"userId":"kimmmm","productName":"ì´ˆì½œë¦?","amount":"5000"}
+2026-07-06 18:08:22.121.XNIO-1 task-1> INFO  T[260706180821-cf192e0] U[] M[] - [CLIENT-RES] POST /van/order 200 236ms	{"code":"22_0000_000","message":"SUCCESS","data":{"tranId":2,"userId":"kimmmm","productName":"ì´ˆì½œë¦?","amount":5000,"createdAt":{"dayOfMonth":6,"dayOfWeek":"MONDAY","dayOfYear":187,"monthValue":7,"month":"JULY","year":2026,"hour":18,"minute":8,"nano":16000000,"second":22,"chronology":{"id":"ISO","calendarType":"iso8601"}}}}
+2026-07-06 18:10:16.924.main> INFO  T[] U[] M[] - Starting VanApplication on I-Y-KWON-D1 with PID 25112 (C:\Source\study\msa-toy\van-service\build\classes\java\main started by y.kwon in C:\Source\study\msa-toy\van-service)
+2026-07-06 18:10:16.925.main> INFO  T[] U[] M[] - The following profiles are active: base
+2026-07-06 18:10:17.897.main> INFO  T[] U[] M[] - Multiple Spring Data modules found, entering strict repository configuration mode!
+2026-07-06 18:10:17.898.main> INFO  T[] U[] M[] - Bootstrapping Spring Data repositories in DEFAULT mode.
+2026-07-06 18:10:18.035.main> INFO  T[] U[] M[] - Finished Spring Data repository scanning in 131ms. Found 2 repository interfaces.
+2026-07-06 18:10:18.042.main> INFO  T[] U[] M[] - Multiple Spring Data modules found, entering strict repository configuration mode!
+2026-07-06 18:10:18.043.main> INFO  T[] U[] M[] - Bootstrapping Spring Data repositories in DEFAULT mode.
+2026-07-06 18:10:18.058.main> INFO  T[] U[] M[] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.example.van.core.repository.VanTransactionRepository.
+2026-07-06 18:10:18.058.main> INFO  T[] U[] M[] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.example.van.entity.GradleModuleRepository.
+2026-07-06 18:10:18.058.main> INFO  T[] U[] M[] - Finished Spring Data repository scanning in 10ms. Found 0 repository interfaces.
+2026-07-06 18:10:18.421.main> INFO  T[] U[] M[] - Bean 'org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration' of type [org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration$$EnhancerBySpringCGLIB$$a8c438] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-07-06 18:10:19.183.main> WARN  T[] U[] M[] - UT026010: Buffer pool was not set on WebSocketDeploymentInfo, the default pool will be used
+2026-07-06 18:10:19.199.main> INFO  T[] U[] M[] - Initializing Spring embedded WebApplicationContext
+2026-07-06 18:10:19.199.main> INFO  T[] U[] M[] - Root WebApplicationContext: initialization completed in 2248 ms
+2026-07-06 18:10:19.848.main> INFO  T[] U[] M[] - HikariPool-1 - Starting...
+2026-07-06 18:10:20.524.main> INFO  T[] U[] M[] - HikariPool-1 - Start completed.
+2026-07-06 18:10:20.578.main> INFO  T[] U[] M[] - HHH000204: Processing PersistenceUnitInfo [
+	name: default
+	...]
+2026-07-06 18:10:20.628.main> INFO  T[] U[] M[] - HHH000412: Hibernate Core {5.3.11.Final}
+2026-07-06 18:10:20.629.main> INFO  T[] U[] M[] - HHH000206: hibernate.properties not found
+2026-07-06 18:10:20.797.main> INFO  T[] U[] M[] - HCANN000001: Hibernate Commons Annotations {5.0.4.Final}
+2026-07-06 18:10:21.009.main> INFO  T[] U[] M[] - HHH000400: Using dialect: org.hibernate.dialect.Oracle12cDialect
+2026-07-06 18:10:21.188.main> INFO  T[] U[] M[] - HHH000270: Type registration [byte[]] overrides previous : org.hibernate.type.BinaryType@49665f92
+2026-07-06 18:10:21.189.main> INFO  T[] U[] M[] - HHH000270: Type registration [[B] overrides previous : org.hibernate.type.BinaryType@49665f92
+2026-07-06 18:10:21.189.main> INFO  T[] U[] M[] - HHH000270: Type registration [Byte[]] overrides previous : org.hibernate.type.WrapperBinaryType@7adff6cb
+2026-07-06 18:10:21.190.main> INFO  T[] U[] M[] - HHH000270: Type registration [[Ljava.lang.Byte;] overrides previous : org.hibernate.type.WrapperBinaryType@7adff6cb
+2026-07-06 18:10:21.761.main> INFO  T[] U[] M[] - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-06 18:10:22.364.main> WARN  T[] U[] M[] - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-07-06 18:10:22.482.main> INFO  T[] U[] M[] - Exposing 2 endpoint(s) beneath base path ''
+2026-07-06 18:10:22.594.main> INFO  T[] U[] M[] - Initializing ExecutorService 'apiGatewayRequestExecutor'
+2026-07-06 18:10:22.795.main> INFO  T[] U[] M[] - Loaded masking rules >> 
+body {}, 
+header {}, 
+query param {}, 
+url path {},
+list{}
+2026-07-06 18:10:22.812.main> INFO  T[] U[] M[] - Mapped URL path [/v2/api-docs] onto method [public org.springframework.http.ResponseEntity<springfox.documentation.spring.web.json.Json> springfox.documentation.swagger2.web.Swagger2Controller.getDocumentation(java.lang.String,javax.servlet.http.HttpServletRequest)]
+2026-07-06 18:10:23.709.main> INFO  T[] U[] M[] - Context refreshed
+2026-07-06 18:10:23.738.main> INFO  T[] U[] M[] - Found 1 custom documentation plugin(s)
+2026-07-06 18:10:23.779.main> INFO  T[] U[] M[] - Scanning for api listing references
+2026-07-06 18:10:23.974.main> INFO  T[] U[] M[] - Generating unique operation named: handleUsingGET_1
+2026-07-06 18:10:23.975.main> INFO  T[] U[] M[] - Generating unique operation named: handleUsingGET_2
+2026-07-06 18:10:24.021.main> INFO  T[] U[] M[] - XNIO version 3.3.8.Final
+2026-07-06 18:10:24.040.main> INFO  T[] U[] M[] - XNIO NIO Implementation Version 3.3.8.Final
+2026-07-06 18:10:24.430.main> INFO  T[] U[] M[] - Undertow started on port(s) 8081 (http) with context path ''
+2026-07-06 18:10:24.431.main> INFO  T[] U[] M[] - Started VanApplication in 7.825 seconds (JVM running for 9.0)
+2026-07-06 18:10:26.342.XNIO-1 task-1> INFO  T[] U[] M[] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-07-06 18:10:26.343.XNIO-1 task-1> INFO  T[] U[] M[] - Initializing Servlet 'dispatcherServlet'
+2026-07-06 18:10:26.350.XNIO-1 task-1> INFO  T[] U[] M[] - Completed initialization in 7 ms
+2026-07-06 18:10:26.382.XNIO-1 task-1> INFO  T[260706181026-8449873] U[] M[] - [CLIENT-REQ] POST /van/order	{"userId":"kimm123","productName":"ì´ˆì½œë¦?","amount":"5000"}
+2026-07-06 18:10:26.603.XNIO-1 task-1> INFO  T[260706181026-8449873] U[] M[] - [CLIENT-RES] POST /van/order 200 240ms	{"code":"22_0000_000","message":"SUCCESS","data":{"tranId":3,"userId":"kimm123","productName":"ì´ˆì½œë¦?","amount":5000,"createdAt":"2026-07-06T18:10:26.503"}}
+2026-07-06 18:29:55.831.main> INFO  T[] U[] M[] - Starting VanApplication on I-Y-KWON-D1 with PID 21032 (C:\Source\study\msa-toy\van-service\build\classes\java\main started by y.kwon in C:\Source\study\msa-toy\van-service)
+2026-07-06 18:29:55.833.main> INFO  T[] U[] M[] - The following profiles are active: base
+2026-07-06 18:29:56.818.main> INFO  T[] U[] M[] - Multiple Spring Data modules found, entering strict repository configuration mode!
+2026-07-06 18:29:56.833.main> INFO  T[] U[] M[] - Bootstrapping Spring Data repositories in DEFAULT mode.
+2026-07-06 18:29:56.976.main> INFO  T[] U[] M[] - Finished Spring Data repository scanning in 141ms. Found 2 repository interfaces.
+2026-07-06 18:29:56.984.main> INFO  T[] U[] M[] - Multiple Spring Data modules found, entering strict repository configuration mode!
+2026-07-06 18:29:56.984.main> INFO  T[] U[] M[] - Bootstrapping Spring Data repositories in DEFAULT mode.
+2026-07-06 18:29:56.992.main> INFO  T[] U[] M[] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.example.van.core.repository.VanTransactionRepository.
+2026-07-06 18:29:56.992.main> INFO  T[] U[] M[] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.example.van.entity.GradleModuleRepository.
+2026-07-06 18:29:56.992.main> INFO  T[] U[] M[] - Finished Spring Data repository scanning in 0ms. Found 0 repository interfaces.
+2026-07-06 18:29:57.432.main> INFO  T[] U[] M[] - Bean 'org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration' of type [org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration$$EnhancerBySpringCGLIB$$e6e422da] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-07-06 18:29:58.163.main> WARN  T[] U[] M[] - UT026010: Buffer pool was not set on WebSocketDeploymentInfo, the default pool will be used
+2026-07-06 18:29:58.190.main> INFO  T[] U[] M[] - Initializing Spring embedded WebApplicationContext
+2026-07-06 18:29:58.190.main> INFO  T[] U[] M[] - Root WebApplicationContext: initialization completed in 2336 ms
+2026-07-06 18:29:58.733.main> INFO  T[] U[] M[] - HikariPool-1 - Starting...
+2026-07-06 18:29:59.390.main> INFO  T[] U[] M[] - HikariPool-1 - Start completed.
+2026-07-06 18:29:59.443.main> INFO  T[] U[] M[] - HHH000204: Processing PersistenceUnitInfo [
+	name: default
+	...]
+2026-07-06 18:29:59.475.main> INFO  T[] U[] M[] - HHH000412: Hibernate Core {5.3.11.Final}
+2026-07-06 18:29:59.491.main> INFO  T[] U[] M[] - HHH000206: hibernate.properties not found
+2026-07-06 18:29:59.642.main> INFO  T[] U[] M[] - HCANN000001: Hibernate Commons Annotations {5.0.4.Final}
+2026-07-06 18:29:59.824.main> INFO  T[] U[] M[] - HHH000400: Using dialect: org.hibernate.dialect.Oracle12cDialect
+2026-07-06 18:29:59.965.main> INFO  T[] U[] M[] - HHH000270: Type registration [byte[]] overrides previous : org.hibernate.type.BinaryType@7d70ba18
+2026-07-06 18:29:59.965.main> INFO  T[] U[] M[] - HHH000270: Type registration [[B] overrides previous : org.hibernate.type.BinaryType@7d70ba18
+2026-07-06 18:29:59.965.main> INFO  T[] U[] M[] - HHH000270: Type registration [Byte[]] overrides previous : org.hibernate.type.WrapperBinaryType@6104691c
+2026-07-06 18:29:59.965.main> INFO  T[] U[] M[] - HHH000270: Type registration [[Ljava.lang.Byte;] overrides previous : org.hibernate.type.WrapperBinaryType@6104691c
+2026-07-06 18:30:00.497.main> INFO  T[] U[] M[] - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-06 18:30:01.031.main> WARN  T[] U[] M[] - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-07-06 18:30:01.151.main> INFO  T[] U[] M[] - Exposing 2 endpoint(s) beneath base path ''
+2026-07-06 18:30:01.241.main> INFO  T[] U[] M[] - Initializing ExecutorService 'apiGatewayRequestExecutor'
+2026-07-06 18:30:01.412.main> INFO  T[] U[] M[] - Loaded masking rules >> 
+body {}, 
+header {}, 
+query param {}, 
+url path {},
+list{}
+2026-07-06 18:30:01.428.main> INFO  T[] U[] M[] - Mapped URL path [/v2/api-docs] onto method [public org.springframework.http.ResponseEntity<springfox.documentation.spring.web.json.Json> springfox.documentation.swagger2.web.Swagger2Controller.getDocumentation(java.lang.String,javax.servlet.http.HttpServletRequest)]
+2026-07-06 18:30:02.262.main> INFO  T[] U[] M[] - Context refreshed
+2026-07-06 18:30:02.286.main> INFO  T[] U[] M[] - Found 1 custom documentation plugin(s)
+2026-07-06 18:30:02.321.main> INFO  T[] U[] M[] - Scanning for api listing references
+2026-07-06 18:30:02.481.main> INFO  T[] U[] M[] - Generating unique operation named: handleUsingGET_1
+2026-07-06 18:30:02.483.main> INFO  T[] U[] M[] - Generating unique operation named: handleUsingGET_2
+2026-07-06 18:30:02.533.main> INFO  T[] U[] M[] - XNIO version 3.3.8.Final
+2026-07-06 18:30:02.550.main> INFO  T[] U[] M[] - XNIO NIO Implementation Version 3.3.8.Final
+2026-07-06 18:30:02.879.main> INFO  T[] U[] M[] - Undertow started on port(s) 8081 (http) with context path ''
+2026-07-06 18:30:02.879.main> INFO  T[] U[] M[] - Started VanApplication in 7.37 seconds (JVM running for 8.503)
+2026-07-06 18:30:09.496.XNIO-1 task-1> INFO  T[] U[] M[] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-07-06 18:30:09.496.XNIO-1 task-1> INFO  T[] U[] M[] - Initializing Servlet 'dispatcherServlet'
+2026-07-06 18:30:09.512.XNIO-1 task-1> INFO  T[] U[] M[] - Completed initialization in 16 ms
+2026-07-06 18:30:09.529.XNIO-1 task-1> INFO  T[260706183009-7783bd9] U[] M[] - [CLIENT-REQ] POST /van/order	{"userId":"kimm123555","productName":"ì´ˆì½œë¦?","amount":"5000"}
+2026-07-06 18:30:09.730.XNIO-1 task-1> INFO  T[260706183009-7783bd9] U[] M[] - [CLIENT-RES] POST /van/order 200 215ms	{"code":"22_0000_000","message":"SUCCESS","data":{"tranId":4,"userId":"kimm123555","productName":"ì´ˆì½œë¦?","amount":5000,"createdAt":{"month":"JULY","year":2026,"dayOfMonth":6,"dayOfWeek":"MONDAY","dayOfYear":187,"monthValue":7,"hour":18,"minute":30,"nano":635000000,"second":9,"chronology":{"id":"ISO","calendarType":"iso8601"}}}}
+2026-07-06 18:36:39.489.main> INFO  T[] U[] M[] - Starting VanApplication on I-Y-KWON-D1 with PID 5436 (C:\Source\study\msa-toy\van-service\build\classes\java\main started by y.kwon in C:\Source\study\msa-toy\van-service)
+2026-07-06 18:36:39.489.main> INFO  T[] U[] M[] - The following profiles are active: base
+2026-07-06 18:36:40.431.main> INFO  T[] U[] M[] - Multiple Spring Data modules found, entering strict repository configuration mode!
+2026-07-06 18:36:40.431.main> INFO  T[] U[] M[] - Bootstrapping Spring Data repositories in DEFAULT mode.
+2026-07-06 18:36:40.559.main> INFO  T[] U[] M[] - Finished Spring Data repository scanning in 128ms. Found 2 repository interfaces.
+2026-07-06 18:36:40.570.main> INFO  T[] U[] M[] - Multiple Spring Data modules found, entering strict repository configuration mode!
+2026-07-06 18:36:40.575.main> INFO  T[] U[] M[] - Bootstrapping Spring Data repositories in DEFAULT mode.
+2026-07-06 18:36:40.575.main> INFO  T[] U[] M[] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.example.van.core.repository.VanTransactionRepository.
+2026-07-06 18:36:40.590.main> INFO  T[] U[] M[] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.example.van.entity.GradleModuleRepository.
+2026-07-06 18:36:40.590.main> INFO  T[] U[] M[] - Finished Spring Data repository scanning in 15ms. Found 0 repository interfaces.
+2026-07-06 18:36:40.942.main> INFO  T[] U[] M[] - Bean 'org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration' of type [org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration$$EnhancerBySpringCGLIB$$131f2e2f] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-07-06 18:36:41.730.main> WARN  T[] U[] M[] - UT026010: Buffer pool was not set on WebSocketDeploymentInfo, the default pool will be used
+2026-07-06 18:36:41.746.main> INFO  T[] U[] M[] - Initializing Spring embedded WebApplicationContext
+2026-07-06 18:36:41.746.main> INFO  T[] U[] M[] - Root WebApplicationContext: initialization completed in 2222 ms
+2026-07-06 18:36:42.346.main> INFO  T[] U[] M[] - HikariPool-1 - Starting...
+2026-07-06 18:36:43.008.main> INFO  T[] U[] M[] - HikariPool-1 - Start completed.
+2026-07-06 18:36:43.071.main> INFO  T[] U[] M[] - HHH000204: Processing PersistenceUnitInfo [
+	name: default
+	...]
+2026-07-06 18:36:43.118.main> INFO  T[] U[] M[] - HHH000412: Hibernate Core {5.3.11.Final}
+2026-07-06 18:36:43.118.main> INFO  T[] U[] M[] - HHH000206: hibernate.properties not found
+2026-07-06 18:36:43.290.main> INFO  T[] U[] M[] - HCANN000001: Hibernate Commons Annotations {5.0.4.Final}
+2026-07-06 18:36:43.494.main> INFO  T[] U[] M[] - HHH000400: Using dialect: org.hibernate.dialect.Oracle12cDialect
+2026-07-06 18:36:43.650.main> INFO  T[] U[] M[] - HHH000270: Type registration [byte[]] overrides previous : org.hibernate.type.BinaryType@1eda309d
+2026-07-06 18:36:43.650.main> INFO  T[] U[] M[] - HHH000270: Type registration [[B] overrides previous : org.hibernate.type.BinaryType@1eda309d
+2026-07-06 18:36:43.650.main> INFO  T[] U[] M[] - HHH000270: Type registration [Byte[]] overrides previous : org.hibernate.type.WrapperBinaryType@55a055cc
+2026-07-06 18:36:43.650.main> INFO  T[] U[] M[] - HHH000270: Type registration [[Ljava.lang.Byte;] overrides previous : org.hibernate.type.WrapperBinaryType@55a055cc
+2026-07-06 18:36:44.250.main> INFO  T[] U[] M[] - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-06 18:36:44.838.main> WARN  T[] U[] M[] - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-07-06 18:36:44.957.main> INFO  T[] U[] M[] - Exposing 2 endpoint(s) beneath base path ''
+2026-07-06 18:36:45.056.main> INFO  T[] U[] M[] - Initializing ExecutorService 'apiGatewayRequestExecutor'
+2026-07-06 18:36:45.263.main> INFO  T[] U[] M[] - Loaded masking rules >> 
+body {}, 
+header {}, 
+query param {}, 
+url path {},
+list{}
+2026-07-06 18:36:45.278.main> INFO  T[] U[] M[] - Mapped URL path [/v2/api-docs] onto method [public org.springframework.http.ResponseEntity<springfox.documentation.spring.web.json.Json> springfox.documentation.swagger2.web.Swagger2Controller.getDocumentation(java.lang.String,javax.servlet.http.HttpServletRequest)]
+2026-07-06 18:36:46.167.main> INFO  T[] U[] M[] - Context refreshed
+2026-07-06 18:36:46.195.main> INFO  T[] U[] M[] - Found 1 custom documentation plugin(s)
+2026-07-06 18:36:46.234.main> INFO  T[] U[] M[] - Scanning for api listing references
+2026-07-06 18:36:46.423.main> INFO  T[] U[] M[] - Generating unique operation named: handleUsingGET_1
+2026-07-06 18:36:46.423.main> INFO  T[] U[] M[] - Generating unique operation named: handleUsingGET_2
+2026-07-06 18:36:46.488.main> INFO  T[] U[] M[] - XNIO version 3.3.8.Final
+2026-07-06 18:36:46.508.main> INFO  T[] U[] M[] - XNIO NIO Implementation Version 3.3.8.Final
+2026-07-06 18:36:46.822.main> INFO  T[] U[] M[] - Undertow started on port(s) 8081 (http) with context path ''
+2026-07-06 18:36:46.822.main> INFO  T[] U[] M[] - Started VanApplication in 7.651 seconds (JVM running for 8.751)
+2026-07-06 18:36:50.356.XNIO-1 task-1> INFO  T[] U[] M[] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-07-06 18:36:50.356.XNIO-1 task-1> INFO  T[] U[] M[] - Initializing Servlet 'dispatcherServlet'
+2026-07-06 18:36:50.365.XNIO-1 task-1> INFO  T[] U[] M[] - Completed initialization in 7 ms
+2026-07-06 18:36:50.394.XNIO-1 task-1> INFO  T[260706183650-8b08cb1] U[] M[] - [CLIENT-REQ] POST /van/order	{"userId":"kimm123555","productName":"ì´ˆì½œë¦?","amount":"5000"}
+2026-07-06 18:36:50.591.XNIO-1 task-1> INFO  T[260706183650-8b08cb1] U[] M[] - [CLIENT-RES] POST /van/order 200 213ms	{"code":"22_0000_000","message":"SUCCESS","data":{"tranId":5,"userId":"kimm123555","productName":"ì´ˆì½œë¦?","amount":5000,"createdAt":"2026-07-06T18:36:50"}}
+2026-07-06 18:38:11.590.main> INFO  T[] U[] M[] - Starting VanApplication on I-Y-KWON-D1 with PID 13428 (C:\Source\study\msa-toy\van-service\build\classes\java\main started by y.kwon in C:\Source\study\msa-toy\van-service)
+2026-07-06 18:38:11.593.main> INFO  T[] U[] M[] - The following profiles are active: base
+2026-07-06 18:38:12.538.main> INFO  T[] U[] M[] - Multiple Spring Data modules found, entering strict repository configuration mode!
+2026-07-06 18:38:12.539.main> INFO  T[] U[] M[] - Bootstrapping Spring Data repositories in DEFAULT mode.
+2026-07-06 18:38:12.662.main> INFO  T[] U[] M[] - Finished Spring Data repository scanning in 117ms. Found 2 repository interfaces.
+2026-07-06 18:38:12.670.main> INFO  T[] U[] M[] - Multiple Spring Data modules found, entering strict repository configuration mode!
+2026-07-06 18:38:12.670.main> INFO  T[] U[] M[] - Bootstrapping Spring Data repositories in DEFAULT mode.
+2026-07-06 18:38:12.685.main> INFO  T[] U[] M[] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.example.van.core.repository.VanTransactionRepository.
+2026-07-06 18:38:12.685.main> INFO  T[] U[] M[] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.example.van.entity.GradleModuleRepository.
+2026-07-06 18:38:12.685.main> INFO  T[] U[] M[] - Finished Spring Data repository scanning in 9ms. Found 0 repository interfaces.
+2026-07-06 18:38:13.024.main> INFO  T[] U[] M[] - Bean 'org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration' of type [org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration$$EnhancerBySpringCGLIB$$d7479133] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-07-06 18:38:13.782.main> WARN  T[] U[] M[] - UT026010: Buffer pool was not set on WebSocketDeploymentInfo, the default pool will be used
+2026-07-06 18:38:13.798.main> INFO  T[] U[] M[] - Initializing Spring embedded WebApplicationContext
+2026-07-06 18:38:13.798.main> INFO  T[] U[] M[] - Root WebApplicationContext: initialization completed in 2178 ms
+2026-07-06 18:38:14.336.main> INFO  T[] U[] M[] - HikariPool-1 - Starting...
+2026-07-06 18:38:14.969.main> INFO  T[] U[] M[] - HikariPool-1 - Start completed.
+2026-07-06 18:38:15.025.main> INFO  T[] U[] M[] - HHH000204: Processing PersistenceUnitInfo [
+	name: default
+	...]
+2026-07-06 18:38:15.073.main> INFO  T[] U[] M[] - HHH000412: Hibernate Core {5.3.11.Final}
+2026-07-06 18:38:15.075.main> INFO  T[] U[] M[] - HHH000206: hibernate.properties not found
+2026-07-06 18:38:15.230.main> INFO  T[] U[] M[] - HCANN000001: Hibernate Commons Annotations {5.0.4.Final}
+2026-07-06 18:38:15.403.main> INFO  T[] U[] M[] - HHH000400: Using dialect: org.hibernate.dialect.Oracle12cDialect
+2026-07-06 18:38:15.549.main> INFO  T[] U[] M[] - HHH000270: Type registration [byte[]] overrides previous : org.hibernate.type.BinaryType@3abadb65
+2026-07-06 18:38:15.549.main> INFO  T[] U[] M[] - HHH000270: Type registration [[B] overrides previous : org.hibernate.type.BinaryType@3abadb65
+2026-07-06 18:38:15.550.main> INFO  T[] U[] M[] - HHH000270: Type registration [Byte[]] overrides previous : org.hibernate.type.WrapperBinaryType@667dd150
+2026-07-06 18:38:15.550.main> INFO  T[] U[] M[] - HHH000270: Type registration [[Ljava.lang.Byte;] overrides previous : org.hibernate.type.WrapperBinaryType@667dd150
+2026-07-06 18:38:16.086.main> INFO  T[] U[] M[] - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-06 18:38:16.639.main> WARN  T[] U[] M[] - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-07-06 18:38:16.751.main> INFO  T[] U[] M[] - Exposing 2 endpoint(s) beneath base path ''
+2026-07-06 18:38:16.851.main> INFO  T[] U[] M[] - Initializing ExecutorService 'apiGatewayRequestExecutor'
+2026-07-06 18:38:17.046.main> INFO  T[] U[] M[] - Loaded masking rules >> 
+body {}, 
+header {}, 
+query param {}, 
+url path {},
+list{}
+2026-07-06 18:38:17.060.main> INFO  T[] U[] M[] - Mapped URL path [/v2/api-docs] onto method [public org.springframework.http.ResponseEntity<springfox.documentation.spring.web.json.Json> springfox.documentation.swagger2.web.Swagger2Controller.getDocumentation(java.lang.String,javax.servlet.http.HttpServletRequest)]
+2026-07-06 18:38:17.976.main> INFO  T[] U[] M[] - Context refreshed
+2026-07-06 18:38:18.002.main> INFO  T[] U[] M[] - Found 1 custom documentation plugin(s)
+2026-07-06 18:38:18.037.main> INFO  T[] U[] M[] - Scanning for api listing references
+2026-07-06 18:38:18.228.main> INFO  T[] U[] M[] - Generating unique operation named: handleUsingGET_1
+2026-07-06 18:38:18.229.main> INFO  T[] U[] M[] - Generating unique operation named: handleUsingGET_2
+2026-07-06 18:38:18.280.main> INFO  T[] U[] M[] - XNIO version 3.3.8.Final
+2026-07-06 18:38:18.298.main> INFO  T[] U[] M[] - XNIO NIO Implementation Version 3.3.8.Final
+2026-07-06 18:38:18.683.main> INFO  T[] U[] M[] - Undertow started on port(s) 8081 (http) with context path ''
+2026-07-06 18:38:18.684.main> INFO  T[] U[] M[] - Started VanApplication in 7.403 seconds (JVM running for 8.485)
+2026-07-06 18:38:23.738.XNIO-1 task-1> INFO  T[] U[] M[] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-07-06 18:38:23.739.XNIO-1 task-1> INFO  T[] U[] M[] - Initializing Servlet 'dispatcherServlet'
+2026-07-06 18:38:23.747.XNIO-1 task-1> INFO  T[] U[] M[] - Completed initialization in 8 ms
+2026-07-06 18:38:23.774.XNIO-1 task-1> INFO  T[260706183823-86d4308] U[] M[] - [CLIENT-REQ] POST /van/order	{"userId":"kimm123555","productName":"ì´ˆì½œë¦?","amount":"5000"}
+2026-07-06 18:38:23.988.XNIO-1 task-1> INFO  T[260706183823-86d4308] U[] M[] - [CLIENT-RES] POST /van/order 200 230ms	{"code":"22_0000_000","message":"SUCCESS","data":{"tranId":6,"userId":"kimm123555","productName":"ì´ˆì½œë¦?","amount":5000,"careatedAt":"2026-07-06T18:38:23.891"}}
+2026-07-06 18:39:08.712.main> INFO  T[] U[] M[] - Starting VanApplication on I-Y-KWON-D1 with PID 23952 (C:\Source\study\msa-toy\van-service\build\classes\java\main started by y.kwon in C:\Source\study\msa-toy\van-service)
+2026-07-06 18:39:08.714.main> INFO  T[] U[] M[] - The following profiles are active: base
+2026-07-06 18:39:09.654.main> INFO  T[] U[] M[] - Multiple Spring Data modules found, entering strict repository configuration mode!
+2026-07-06 18:39:09.656.main> INFO  T[] U[] M[] - Bootstrapping Spring Data repositories in DEFAULT mode.
+2026-07-06 18:39:09.791.main> INFO  T[] U[] M[] - Finished Spring Data repository scanning in 128ms. Found 2 repository interfaces.
+2026-07-06 18:39:09.797.main> INFO  T[] U[] M[] - Multiple Spring Data modules found, entering strict repository configuration mode!
+2026-07-06 18:39:09.798.main> INFO  T[] U[] M[] - Bootstrapping Spring Data repositories in DEFAULT mode.
+2026-07-06 18:39:09.813.main> INFO  T[] U[] M[] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.example.van.core.repository.VanTransactionRepository.
+2026-07-06 18:39:09.813.main> INFO  T[] U[] M[] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.example.van.entity.GradleModuleRepository.
+2026-07-06 18:39:09.814.main> INFO  T[] U[] M[] - Finished Spring Data repository scanning in 10ms. Found 0 repository interfaces.
+2026-07-06 18:39:10.161.main> INFO  T[] U[] M[] - Bean 'org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration' of type [org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration$$EnhancerBySpringCGLIB$$283ec6aa] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-07-06 18:39:10.931.main> WARN  T[] U[] M[] - UT026010: Buffer pool was not set on WebSocketDeploymentInfo, the default pool will be used
+2026-07-06 18:39:10.950.main> INFO  T[] U[] M[] - Initializing Spring embedded WebApplicationContext
+2026-07-06 18:39:10.950.main> INFO  T[] U[] M[] - Root WebApplicationContext: initialization completed in 2210 ms
+2026-07-06 18:39:11.487.main> INFO  T[] U[] M[] - HikariPool-1 - Starting...
+2026-07-06 18:39:12.130.main> INFO  T[] U[] M[] - HikariPool-1 - Start completed.
+2026-07-06 18:39:12.187.main> INFO  T[] U[] M[] - HHH000204: Processing PersistenceUnitInfo [
+	name: default
+	...]
+2026-07-06 18:39:12.251.main> INFO  T[] U[] M[] - HHH000412: Hibernate Core {5.3.11.Final}
+2026-07-06 18:39:12.253.main> INFO  T[] U[] M[] - HHH000206: hibernate.properties not found
+2026-07-06 18:39:12.403.main> INFO  T[] U[] M[] - HCANN000001: Hibernate Commons Annotations {5.0.4.Final}
+2026-07-06 18:39:12.584.main> INFO  T[] U[] M[] - HHH000400: Using dialect: org.hibernate.dialect.Oracle12cDialect
+2026-07-06 18:39:12.723.main> INFO  T[] U[] M[] - HHH000270: Type registration [byte[]] overrides previous : org.hibernate.type.BinaryType@6f430ea8
+2026-07-06 18:39:12.723.main> INFO  T[] U[] M[] - HHH000270: Type registration [[B] overrides previous : org.hibernate.type.BinaryType@6f430ea8
+2026-07-06 18:39:12.723.main> INFO  T[] U[] M[] - HHH000270: Type registration [Byte[]] overrides previous : org.hibernate.type.WrapperBinaryType@69944a90
+2026-07-06 18:39:12.723.main> INFO  T[] U[] M[] - HHH000270: Type registration [[Ljava.lang.Byte;] overrides previous : org.hibernate.type.WrapperBinaryType@69944a90
+2026-07-06 18:39:13.278.main> INFO  T[] U[] M[] - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-06 18:39:13.822.main> WARN  T[] U[] M[] - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-07-06 18:39:13.934.main> INFO  T[] U[] M[] - Exposing 2 endpoint(s) beneath base path ''
+2026-07-06 18:39:14.039.main> INFO  T[] U[] M[] - Initializing ExecutorService 'apiGatewayRequestExecutor'
+2026-07-06 18:39:14.227.main> INFO  T[] U[] M[] - Loaded masking rules >> 
+body {}, 
+header {}, 
+query param {}, 
+url path {},
+list{}
+2026-07-06 18:39:14.243.main> INFO  T[] U[] M[] - Mapped URL path [/v2/api-docs] onto method [public org.springframework.http.ResponseEntity<springfox.documentation.spring.web.json.Json> springfox.documentation.swagger2.web.Swagger2Controller.getDocumentation(java.lang.String,javax.servlet.http.HttpServletRequest)]
+2026-07-06 18:39:15.096.main> INFO  T[] U[] M[] - Context refreshed
+2026-07-06 18:39:15.123.main> INFO  T[] U[] M[] - Found 1 custom documentation plugin(s)
+2026-07-06 18:39:15.160.main> INFO  T[] U[] M[] - Scanning for api listing references
+2026-07-06 18:39:15.323.main> INFO  T[] U[] M[] - Generating unique operation named: handleUsingGET_1
+2026-07-06 18:39:15.324.main> INFO  T[] U[] M[] - Generating unique operation named: handleUsingGET_2
+2026-07-06 18:39:15.382.main> INFO  T[] U[] M[] - XNIO version 3.3.8.Final
+2026-07-06 18:39:15.397.main> INFO  T[] U[] M[] - XNIO NIO Implementation Version 3.3.8.Final
+2026-07-06 18:39:15.728.main> INFO  T[] U[] M[] - Undertow started on port(s) 8081 (http) with context path ''
+2026-07-06 18:39:15.729.main> INFO  T[] U[] M[] - Started VanApplication in 7.349 seconds (JVM running for 8.585)
+2026-07-06 18:39:17.809.XNIO-1 task-1> INFO  T[] U[] M[] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-07-06 18:39:17.809.XNIO-1 task-1> INFO  T[] U[] M[] - Initializing Servlet 'dispatcherServlet'
+2026-07-06 18:39:17.815.XNIO-1 task-1> INFO  T[] U[] M[] - Completed initialization in 6 ms
+2026-07-06 18:39:17.840.XNIO-1 task-1> INFO  T[260706183917-3db29a6] U[] M[] - [CLIENT-REQ] POST /van/order	{"userId":"kimm123555","productName":"ì´ˆì½œë¦?","amount":"5000"}
+2026-07-06 18:39:18.060.XNIO-1 task-1> INFO  T[260706183917-3db29a6] U[] M[] - [CLIENT-RES] POST /van/order 200 232ms	{"code":"22_0000_000","message":"SUCCESS","data":{"tranId":7,"userId":"kimm123555","productName":"ì´ˆì½œë¦?","amount":5000,"createdAt":"2026-07-06T18:39:17"}}
+2026-07-06 18:39:56.680.main> INFO  T[] U[] M[] - Starting VanApplication on I-Y-KWON-D1 with PID 16848 (C:\Source\study\msa-toy\van-service\build\classes\java\main started by y.kwon in C:\Source\study\msa-toy\van-service)
+2026-07-06 18:39:56.682.main> INFO  T[] U[] M[] - The following profiles are active: base
+2026-07-06 18:39:57.768.main> INFO  T[] U[] M[] - Multiple Spring Data modules found, entering strict repository configuration mode!
+2026-07-06 18:39:57.770.main> INFO  T[] U[] M[] - Bootstrapping Spring Data repositories in DEFAULT mode.
+2026-07-06 18:39:57.900.main> INFO  T[] U[] M[] - Finished Spring Data repository scanning in 124ms. Found 2 repository interfaces.
+2026-07-06 18:39:57.907.main> INFO  T[] U[] M[] - Multiple Spring Data modules found, entering strict repository configuration mode!
+2026-07-06 18:39:57.908.main> INFO  T[] U[] M[] - Bootstrapping Spring Data repositories in DEFAULT mode.
+2026-07-06 18:39:57.922.main> INFO  T[] U[] M[] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.example.van.core.repository.VanTransactionRepository.
+2026-07-06 18:39:57.923.main> INFO  T[] U[] M[] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.example.van.entity.GradleModuleRepository.
+2026-07-06 18:39:57.923.main> INFO  T[] U[] M[] - Finished Spring Data repository scanning in 10ms. Found 0 repository interfaces.
+2026-07-06 18:39:58.313.main> INFO  T[] U[] M[] - Bean 'org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration' of type [org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration$$EnhancerBySpringCGLIB$$332d0bcd] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-07-06 18:39:59.080.main> WARN  T[] U[] M[] - UT026010: Buffer pool was not set on WebSocketDeploymentInfo, the default pool will be used
+2026-07-06 18:39:59.097.main> INFO  T[] U[] M[] - Initializing Spring embedded WebApplicationContext
+2026-07-06 18:39:59.097.main> INFO  T[] U[] M[] - Root WebApplicationContext: initialization completed in 2384 ms
+2026-07-06 18:39:59.659.main> INFO  T[] U[] M[] - HikariPool-1 - Starting...
+2026-07-06 18:40:00.327.main> INFO  T[] U[] M[] - HikariPool-1 - Start completed.
+2026-07-06 18:40:00.383.main> INFO  T[] U[] M[] - HHH000204: Processing PersistenceUnitInfo [
+	name: default
+	...]
+2026-07-06 18:40:00.434.main> INFO  T[] U[] M[] - HHH000412: Hibernate Core {5.3.11.Final}
+2026-07-06 18:40:00.435.main> INFO  T[] U[] M[] - HHH000206: hibernate.properties not found
+2026-07-06 18:40:00.599.main> INFO  T[] U[] M[] - HCANN000001: Hibernate Commons Annotations {5.0.4.Final}
+2026-07-06 18:40:00.794.main> INFO  T[] U[] M[] - HHH000400: Using dialect: org.hibernate.dialect.Oracle12cDialect
+2026-07-06 18:40:00.943.main> INFO  T[] U[] M[] - HHH000270: Type registration [byte[]] overrides previous : org.hibernate.type.BinaryType@6e66b498
+2026-07-06 18:40:00.944.main> INFO  T[] U[] M[] - HHH000270: Type registration [[B] overrides previous : org.hibernate.type.BinaryType@6e66b498
+2026-07-06 18:40:00.944.main> INFO  T[] U[] M[] - HHH000270: Type registration [Byte[]] overrides previous : org.hibernate.type.WrapperBinaryType@45abbd24
+2026-07-06 18:40:00.944.main> INFO  T[] U[] M[] - HHH000270: Type registration [[Ljava.lang.Byte;] overrides previous : org.hibernate.type.WrapperBinaryType@45abbd24
+2026-07-06 18:40:01.477.main> INFO  T[] U[] M[] - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-06 18:40:02.015.main> WARN  T[] U[] M[] - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-07-06 18:40:02.131.main> INFO  T[] U[] M[] - Exposing 2 endpoint(s) beneath base path ''
+2026-07-06 18:40:02.235.main> INFO  T[] U[] M[] - Initializing ExecutorService 'apiGatewayRequestExecutor'
+2026-07-06 18:40:02.421.main> INFO  T[] U[] M[] - Loaded masking rules >> 
+body {}, 
+header {}, 
+query param {}, 
+url path {},
+list{}
+2026-07-06 18:40:02.437.main> INFO  T[] U[] M[] - Mapped URL path [/v2/api-docs] onto method [public org.springframework.http.ResponseEntity<springfox.documentation.spring.web.json.Json> springfox.documentation.swagger2.web.Swagger2Controller.getDocumentation(java.lang.String,javax.servlet.http.HttpServletRequest)]
+2026-07-06 18:40:03.337.main> INFO  T[] U[] M[] - Context refreshed
+2026-07-06 18:40:03.364.main> INFO  T[] U[] M[] - Found 1 custom documentation plugin(s)
+2026-07-06 18:40:03.398.main> INFO  T[] U[] M[] - Scanning for api listing references
+2026-07-06 18:40:03.574.main> INFO  T[] U[] M[] - Generating unique operation named: handleUsingGET_1
+2026-07-06 18:40:03.576.main> INFO  T[] U[] M[] - Generating unique operation named: handleUsingGET_2
+2026-07-06 18:40:03.624.main> INFO  T[] U[] M[] - XNIO version 3.3.8.Final
+2026-07-06 18:40:03.637.main> INFO  T[] U[] M[] - XNIO NIO Implementation Version 3.3.8.Final
+2026-07-06 18:40:03.999.main> INFO  T[] U[] M[] - Undertow started on port(s) 8081 (http) with context path ''
+2026-07-06 18:40:04.000.main> INFO  T[] U[] M[] - Started VanApplication in 7.64 seconds (JVM running for 8.762)
+2026-07-06 18:40:35.660.XNIO-1 task-1> INFO  T[] U[] M[] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-07-06 18:40:35.660.XNIO-1 task-1> INFO  T[] U[] M[] - Initializing Servlet 'dispatcherServlet'
+2026-07-06 18:40:35.667.XNIO-1 task-1> INFO  T[] U[] M[] - Completed initialization in 6 ms
+2026-07-06 18:40:35.702.XNIO-1 task-1> INFO  T[260706184035-77fa330] U[] M[] - [CLIENT-REQ] POST /van/order	{"userId":"kimm123555","productName":"ì´ˆì½œë¦?","amount":"5000"}
+2026-07-06 18:40:35.906.XNIO-1 task-1> INFO  T[260706184035-77fa330] U[] M[] - [CLIENT-RES] POST /van/order 200 227ms	{"code":"22_0000_000","message":"SUCCESS","data":{"tranId":8,"userId":"kimm123555","productName":"ì´ˆì½œë¦?","amount":5000,"careatedAt":"2026-07-06T18:40:35.806"}}
+2026-07-06 18:52:47.257.main> INFO  T[] U[] M[] - Starting VanApplication on I-Y-KWON-D1 with PID 2412 (C:\Source\study\msa-toy\van-service\build\classes\java\main started by y.kwon in C:\Source\study\msa-toy\van-service)
+2026-07-06 18:52:47.259.main> INFO  T[] U[] M[] - The following profiles are active: base
+2026-07-06 18:52:48.290.main> INFO  T[] U[] M[] - Multiple Spring Data modules found, entering strict repository configuration mode!
+2026-07-06 18:52:48.290.main> INFO  T[] U[] M[] - Bootstrapping Spring Data repositories in DEFAULT mode.
+2026-07-06 18:52:48.417.main> INFO  T[] U[] M[] - Finished Spring Data repository scanning in 118ms. Found 2 repository interfaces.
+2026-07-06 18:52:48.425.main> INFO  T[] U[] M[] - Multiple Spring Data modules found, entering strict repository configuration mode!
+2026-07-06 18:52:48.425.main> INFO  T[] U[] M[] - Bootstrapping Spring Data repositories in DEFAULT mode.
+2026-07-06 18:52:48.437.main> INFO  T[] U[] M[] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.example.van.core.repository.VanTransactionRepository.
+2026-07-06 18:52:48.441.main> INFO  T[] U[] M[] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.example.van.entity.GradleModuleRepository.
+2026-07-06 18:52:48.441.main> INFO  T[] U[] M[] - Finished Spring Data repository scanning in 11ms. Found 0 repository interfaces.
+2026-07-06 18:52:48.822.main> INFO  T[] U[] M[] - Bean 'org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration' of type [org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration$$EnhancerBySpringCGLIB$$4651fea] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-07-06 18:52:49.586.main> WARN  T[] U[] M[] - UT026010: Buffer pool was not set on WebSocketDeploymentInfo, the default pool will be used
+2026-07-06 18:52:49.610.main> INFO  T[] U[] M[] - Initializing Spring embedded WebApplicationContext
+2026-07-06 18:52:49.610.main> INFO  T[] U[] M[] - Root WebApplicationContext: initialization completed in 2328 ms
+2026-07-06 18:52:50.188.main> INFO  T[] U[] M[] - HikariPool-1 - Starting...
+2026-07-06 18:52:50.877.main> INFO  T[] U[] M[] - HikariPool-1 - Start completed.
+2026-07-06 18:52:50.939.main> INFO  T[] U[] M[] - HHH000204: Processing PersistenceUnitInfo [
+	name: default
+	...]
+2026-07-06 18:52:51.010.main> INFO  T[] U[] M[] - HHH000412: Hibernate Core {5.3.11.Final}
+2026-07-06 18:52:51.011.main> INFO  T[] U[] M[] - HHH000206: hibernate.properties not found
+2026-07-06 18:52:51.178.main> INFO  T[] U[] M[] - HCANN000001: Hibernate Commons Annotations {5.0.4.Final}
+2026-07-06 18:52:51.377.main> INFO  T[] U[] M[] - HHH000400: Using dialect: org.hibernate.dialect.Oracle12cDialect
+2026-07-06 18:52:51.540.main> INFO  T[] U[] M[] - HHH000270: Type registration [byte[]] overrides previous : org.hibernate.type.BinaryType@5151accb
+2026-07-06 18:52:51.540.main> INFO  T[] U[] M[] - HHH000270: Type registration [[B] overrides previous : org.hibernate.type.BinaryType@5151accb
+2026-07-06 18:52:51.540.main> INFO  T[] U[] M[] - HHH000270: Type registration [Byte[]] overrides previous : org.hibernate.type.WrapperBinaryType@1de6dc80
+2026-07-06 18:52:51.540.main> INFO  T[] U[] M[] - HHH000270: Type registration [[Ljava.lang.Byte;] overrides previous : org.hibernate.type.WrapperBinaryType@1de6dc80
+2026-07-06 18:52:52.117.main> INFO  T[] U[] M[] - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-06 18:52:52.668.main> WARN  T[] U[] M[] - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-07-06 18:52:52.780.main> INFO  T[] U[] M[] - Exposing 2 endpoint(s) beneath base path ''
+2026-07-06 18:52:52.900.main> INFO  T[] U[] M[] - Initializing ExecutorService 'apiGatewayRequestExecutor'
+2026-07-06 18:52:53.102.main> INFO  T[] U[] M[] - Loaded masking rules >> 
+body {}, 
+header {}, 
+query param {}, 
+url path {},
+list{}
+2026-07-06 18:52:53.121.main> INFO  T[] U[] M[] - Mapped URL path [/v2/api-docs] onto method [public org.springframework.http.ResponseEntity<springfox.documentation.spring.web.json.Json> springfox.documentation.swagger2.web.Swagger2Controller.getDocumentation(java.lang.String,javax.servlet.http.HttpServletRequest)]
+2026-07-06 18:52:54.066.main> INFO  T[] U[] M[] - Context refreshed
+2026-07-06 18:52:54.096.main> INFO  T[] U[] M[] - Found 1 custom documentation plugin(s)
+2026-07-06 18:52:54.140.main> INFO  T[] U[] M[] - Scanning for api listing references
+2026-07-06 18:52:54.318.main> INFO  T[] U[] M[] - Generating unique operation named: handleUsingGET_1
+2026-07-06 18:52:54.318.main> INFO  T[] U[] M[] - Generating unique operation named: handleUsingGET_2
+2026-07-06 18:52:54.362.main> INFO  T[] U[] M[] - XNIO version 3.3.8.Final
+2026-07-06 18:52:54.393.main> INFO  T[] U[] M[] - XNIO NIO Implementation Version 3.3.8.Final
+2026-07-06 18:52:54.792.main> INFO  T[] U[] M[] - Undertow started on port(s) 8081 (http) with context path ''
+2026-07-06 18:52:54.793.main> INFO  T[] U[] M[] - Started VanApplication in 7.861 seconds (JVM running for 9.042)
+2026-07-06 18:53:10.523.XNIO-1 task-1> INFO  T[] U[] M[] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-07-06 18:53:10.523.XNIO-1 task-1> INFO  T[] U[] M[] - Initializing Servlet 'dispatcherServlet'
+2026-07-06 18:53:10.540.XNIO-1 task-1> INFO  T[] U[] M[] - Completed initialization in 17 ms
+2026-07-06 18:53:10.558.XNIO-1 task-1> INFO  T[260706185310-769253a] U[] M[] - [CLIENT-REQ] GET /order/8	{"configuredLevel":"DEBUG"}
+2026-07-06 18:53:10.589.XNIO-1 task-1> INFO  T[260706185310-769253a] U[] M[] - [CLIENT-RES] GET /order/8 404 39ms	
+2026-07-06 18:54:36.550.XNIO-1 task-2> INFO  T[260706185436-4b48b0d] U[] M[] - [CLIENT-REQ] GET /order/1	{"configuredLevel":"DEBUG"}
+2026-07-06 18:54:36.553.XNIO-1 task-2> INFO  T[260706185436-4b48b0d] U[] M[] - [CLIENT-RES] GET /order/1 404 3ms	
+2026-07-06 18:55:07.281.XNIO-1 task-3> INFO  T[260706185507-c4c00c2] U[] M[] - [CLIENT-REQ] GET /van/order/1	{"configuredLevel":"DEBUG"}
+2026-07-06 18:55:07.383.XNIO-1 task-3> INFO  T[260706185507-c4c00c2] U[] M[] - [CLIENT-RES] GET /van/order/1 200 101ms	{"code":"22_0000_000","message":"SUCCESS","data":{"tranId":1,"userId":"kwonyul","productName":"ì´ˆì½œë¦?","amount":5000}}
+2026-07-06 18:55:14.419.XNIO-1 task-4> INFO  T[260706185514-3e6d921] U[] M[] - [CLIENT-REQ] GET /van/order/8	{"configuredLevel":"DEBUG"}
+2026-07-06 18:55:14.428.XNIO-1 task-4> INFO  T[260706185514-3e6d921] U[] M[] - [CLIENT-RES] GET /van/order/8 200 8ms	{"code":"22_0000_000","message":"SUCCESS","data":{"tranId":8,"userId":"kimm123555","productName":"ì´ˆì½œë¦?","amount":5000,"createdAt":"2026-07-06T18:40:35"}}
+2026-07-06 18:56:27.195.XNIO-1 task-5> INFO  T[260706185627-e1c79e0] U[] M[] - [CLIENT-REQ] GET /van/order/9	{"configuredLevel":"DEBUG"}
+2026-07-06 18:56:27.224.XNIO-1 task-5> WARN  T[260706185627-e1c79e0] U[] M[] - biz error: 22_1002_000
+2026-07-06 18:56:27.226.XNIO-1 task-5> INFO  T[260706185627-e1c79e0] U[] M[] - [CLIENT-RES] GET /van/order/9 200 23ms	{"code":"22_1002_000","message":"ê±°ëž˜ë¥?ì°¾ì„?ˆ˜?—†?Šµ?‹ˆ?‹¤."}
+2026-07-06 19:02:01.015.XNIO-1 task-6> INFO  T[260706190201-ff4cad1] U[] M[] - [CLIENT-REQ] GET /van/order/10	{"configuredLevel":"DEBUG"}
+2026-07-06 19:02:01.024.XNIO-1 task-6> WARN  T[260706190201-ff4cad1] U[] M[] - biz error: 22_1002_000
+2026-07-06 19:02:01.025.XNIO-1 task-6> INFO  T[260706190201-ff4cad1] U[] M[] - [CLIENT-RES] GET /van/order/10 200 9ms	{"code":"22_1002_000","message":"ê±°ëž˜ë¥?ì°¾ì„?ˆ˜?—†?Šµ?‹ˆ?‹¤."}
+2026-07-06 19:02:17.749.XNIO-1 task-7> INFO  T[260706190217-4e1de5c] U[] M[] - [CLIENT-REQ] GET /van/order/10	{"configuredLevel":"DEBUG"}
+2026-07-06 19:02:17.757.XNIO-1 task-7> WARN  T[260706190217-4e1de5c] U[] M[] - biz error: 22_1002_000
+2026-07-06 19:02:17.758.XNIO-1 task-7> INFO  T[260706190217-4e1de5c] U[] M[] - [CLIENT-RES] GET /van/order/10 200 7ms	{"code":"22_1002_000","message":"ê±°ëž˜ë¥?ì°¾ì„?ˆ˜?—†?Šµ?‹ˆ?‹¤."}
+2026-07-06 19:15:34.476.XNIO-1 task-8> INFO  T[260706191534-2487daa] U[] M[] - [CLIENT-REQ] POST /van/order	{"userId":"kimm123555zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz","productName":"ì´ˆì½œë¦?","amount":"5000"}
+2026-07-06 19:15:34.557.XNIO-1 task-8> INFO  T[260706191534-2487daa] U[] M[] - [CLIENT-RES] POST /van/order 200 77ms	{"code":"22_1001_000","message":"useId?Š”20?ž?´?‚´?ž…?‹ˆ?‹¤."}
+2026-07-06 19:16:14.143.XNIO-1 task-9> INFO  T[260706191614-b559bcc] U[] M[] - [CLIENT-REQ] POST /van/order	{"userId":"","productName":"ì´ˆì½œë¦?","amount":"5000"}
+2026-07-06 19:16:14.143.XNIO-1 task-9> INFO  T[260706191614-b559bcc] U[] M[] - [CLIENT-RES] POST /van/order 200 2ms	{"code":"22_1001_000","message":"ë¹?ë¬¸ìž?—´??ë¶ˆê??Š¥?•©?‹ˆ?‹¤."}
+2026-07-06 19:16:21.745.XNIO-1 task-10> INFO  T[260706191621-26da1f3] U[] M[] - [CLIENT-REQ] POST /van/order	{"userId":"zxczxc","productName":"","amount":"5000"}
+2026-07-06 19:16:21.748.XNIO-1 task-10> INFO  T[260706191621-26da1f3] U[] M[] - [CLIENT-RES] POST /van/order 200 2ms	{"code":"22_1001_000","message":"?ƒ?’ˆëª…ì??•„?ˆ˜?ž…?‹ˆ?‹¤."}
+2026-07-06 19:16:49.216.XNIO-1 task-11> INFO  T[260706191649-90e243e] U[] M[] - [CLIENT-REQ] POST /van/order	{"userId":"zxczxc","productName":"asdasd","amount":""}
+2026-07-06 19:16:49.219.XNIO-1 task-11> INFO  T[260706191649-90e243e] U[] M[] - [CLIENT-RES] POST /van/order 200 3ms	{"code":"22_1001_000","message":"ê°?ê²©ì„?ž…? ¥?•´ì£¼ì„¸?š”"}
+2026-07-06 19:16:59.211.XNIO-1 task-12> INFO  T[260706191659-9149faf] U[] M[] - [CLIENT-REQ] POST /van/order	{"userId":"zxczxc","productName":"asdasd","amount":"aaz"}
+2026-07-06 19:16:59.218.XNIO-1 task-12> ERROR T[260706191659-9149faf] U[] M[] - unhandled
+org.springframework.http.converter.HttpMessageNotReadableException: JSON parse error: Cannot deserialize value of type `java.lang.Long` from String "aaz": not a valid Long value; nested exception is com.fasterxml.jackson.databind.exc.InvalidFormatException: Cannot deserialize value of type `java.lang.Long` from String "aaz": not a valid Long value
+ at [Source: (PushbackInputStream); line: 4, column: 14] (through reference chain: com.example.van.api.model.VanTransactionRequest["amount"])
+	at org.springframework.http.converter.json.AbstractJackson2HttpMessageConverter.readJavaType(AbstractJackson2HttpMessageConverter.java:245)
+	at org.springframework.http.converter.json.AbstractJackson2HttpMessageConverter.read(AbstractJackson2HttpMessageConverter.java:227)
+	at org.springframework.web.servlet.mvc.method.annotation.AbstractMessageConverterMethodArgumentResolver.readWithMessageConverters(AbstractMessageConverterMethodArgumentResolver.java:204)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestResponseBodyMethodProcessor.readWithMessageConverters(RequestResponseBodyMethodProcessor.java:157)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestResponseBodyMethodProcessor.resolveArgument(RequestResponseBodyMethodProcessor.java:130)
+	at org.springframework.web.method.support.HandlerMethodArgumentResolverComposite.resolveArgument(HandlerMethodArgumentResolverComposite.java:127)
+	at org.springframework.web.method.support.InvocableHandlerMethod.getMethodArgumentValues(InvocableHandlerMethod.java:167)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:134)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:104)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:892)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:797)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1039)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:942)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1005)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:908)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:665)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:882)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:750)
+	at io.undertow.servlet.handlers.ServletHandler.handleRequest(ServletHandler.java:74)
+	at io.undertow.servlet.handlers.FilterHandler$FilterChainImpl.doFilter(FilterHandler.java:129)
+	at org.springframework.boot.actuate.web.trace.servlet.HttpTraceFilter.doFilterInternal(HttpTraceFilter.java:88)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:118)
+	at io.undertow.servlet.core.ManagedFilter.doFilter(ManagedFilter.java:61)
+	at io.undertow.servlet.handlers.FilterHandler$FilterChainImpl.doFilter(FilterHandler.java:131)
+	at com.konasl.commonlib.logging.filter.LoggingFilter.doFilterInternal(LoggingFilter.java:87)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:118)
+	at io.undertow.servlet.core.ManagedFilter.doFilter(ManagedFilter.java:61)
+	at io.undertow.servlet.handlers.FilterHandler$FilterChainImpl.doFilter(FilterHandler.java:131)
+	at com.konasl.commonlib.springweb.correlation.CorrelationIdFilter.doFilterInternal(CorrelationIdFilter.java:29)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:118)
+	at io.undertow.servlet.core.ManagedFilter.doFilter(ManagedFilter.java:61)
+	at io.undertow.servlet.handlers.FilterHandler$FilterChainImpl.doFilter(FilterHandler.java:131)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:99)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:118)
+	at io.undertow.servlet.core.ManagedFilter.doFilter(ManagedFilter.java:61)
+	at io.undertow.servlet.handlers.FilterHandler$FilterChainImpl.doFilter(FilterHandler.java:131)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:92)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:118)
+	at io.undertow.servlet.core.ManagedFilter.doFilter(ManagedFilter.java:61)
+	at io.undertow.servlet.handlers.FilterHandler$FilterChainImpl.doFilter(FilterHandler.java:131)
+	at org.springframework.web.filter.HiddenHttpMethodFilter.doFilterInternal(HiddenHttpMethodFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:118)
+	at io.undertow.servlet.core.ManagedFilter.doFilter(ManagedFilter.java:61)
+	at io.undertow.servlet.handlers.FilterHandler$FilterChainImpl.doFilter(FilterHandler.java:131)
+	at org.springframework.boot.actuate.metrics.web.servlet.WebMvcMetricsFilter.filterAndRecordMetrics(WebMvcMetricsFilter.java:114)
+	at org.springframework.boot.actuate.metrics.web.servlet.WebMvcMetricsFilter.doFilterInternal(WebMvcMetricsFilter.java:104)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:118)
+	at io.undertow.servlet.core.ManagedFilter.doFilter(ManagedFilter.java:61)
+	at io.undertow.servlet.handlers.FilterHandler$FilterChainImpl.doFilter(FilterHandler.java:131)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:200)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:118)
+	at io.undertow.servlet.core.ManagedFilter.doFilter(ManagedFilter.java:61)
+	at io.undertow.servlet.handlers.FilterHandler$FilterChainImpl.doFilter(FilterHandler.java:131)
+	at io.undertow.servlet.handlers.FilterHandler.handleRequest(FilterHandler.java:84)
+	at io.undertow.servlet.handlers.security.ServletSecurityRoleHandler.handleRequest(ServletSecurityRoleHandler.java:62)
+	at io.undertow.servlet.handlers.ServletChain$1.handleRequest(ServletChain.java:68)
+	at io.undertow.servlet.handlers.ServletDispatchingHandler.handleRequest(ServletDispatchingHandler.java:36)
+	at io.undertow.servlet.handlers.RedirectDirHandler.handleRequest(RedirectDirHandler.java:68)
+	at io.undertow.servlet.handlers.security.SSLInformationAssociationHandler.handleRequest(SSLInformationAssociationHandler.java:132)
+	at io.undertow.servlet.handlers.security.ServletAuthenticationCallHandler.handleRequest(ServletAuthenticationCallHandler.java:57)
+	at io.undertow.server.handlers.PredicateHandler.handleRequest(PredicateHandler.java:43)
+	at io.undertow.security.handlers.AbstractConfidentialityHandler.handleRequest(AbstractConfidentialityHandler.java:46)
+	at io.undertow.servlet.handlers.security.ServletConfidentialityConstraintHandler.handleRequest(ServletConfidentialityConstraintHandler.java:64)
+	at io.undertow.security.handlers.AuthenticationMechanismsHandler.handleRequest(AuthenticationMechanismsHandler.java:60)
+	at io.undertow.servlet.handlers.security.CachedAuthenticatedSessionHandler.handleRequest(CachedAuthenticatedSessionHandler.java:77)
+	at io.undertow.security.handlers.AbstractSecurityContextAssociationHandler.handleRequest(AbstractSecurityContextAssociationHandler.java:43)
+	at io.undertow.server.handlers.PredicateHandler.handleRequest(PredicateHandler.java:43)
+	at io.undertow.server.handlers.GracefulShutdownHandler.handleRequest(GracefulShutdownHandler.java:69)
+	at io.undertow.server.handlers.PredicateHandler.handleRequest(PredicateHandler.java:43)
+	at io.undertow.servlet.handlers.ServletInitialHandler.handleFirstRequest(ServletInitialHandler.java:269)
+	at io.undertow.servlet.handlers.ServletInitialHandler.access$100(ServletInitialHandler.java:78)
+	at io.undertow.servlet.handlers.ServletInitialHandler$2.call(ServletInitialHandler.java:133)
+	at io.undertow.servlet.handlers.ServletInitialHandler$2.call(ServletInitialHandler.java:130)
+	at io.undertow.servlet.core.ServletRequestContextThreadSetupAction$1.call(ServletRequestContextThreadSetupAction.java:48)
+	at io.undertow.servlet.core.ContextClassLoaderSetupAction$1.call(ContextClassLoaderSetupAction.java:43)
+	at io.undertow.servlet.handlers.ServletInitialHandler.dispatchRequest(ServletInitialHandler.java:249)
+	at io.undertow.servlet.handlers.ServletInitialHandler.access$000(ServletInitialHandler.java:78)
+	at io.undertow.servlet.handlers.ServletInitialHandler$1.handleRequest(ServletInitialHandler.java:99)
+	at io.undertow.server.Connectors.executeRootHandler(Connectors.java:376)
+	at io.undertow.server.HttpServerExchange$1.run(HttpServerExchange.java:830)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1149)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+	at java.lang.Thread.run(Thread.java:748)
+Caused by: com.fasterxml.jackson.databind.exc.InvalidFormatException: Cannot deserialize value of type `java.lang.Long` from String "aaz": not a valid Long value
+ at [Source: (PushbackInputStream); line: 4, column: 14] (through reference chain: com.example.van.api.model.VanTransactionRequest["amount"])
+	at com.fasterxml.jackson.databind.exc.InvalidFormatException.from(InvalidFormatException.java:67)
+	at com.fasterxml.jackson.databind.DeserializationContext.weirdStringException(DeserializationContext.java:1549)
+	at com.fasterxml.jackson.databind.DeserializationContext.handleWeirdStringValue(DeserializationContext.java:911)
+	at com.fasterxml.jackson.databind.deser.std.NumberDeserializers$LongDeserializer._parseLong(NumberDeserializers.java:584)
+	at com.fasterxml.jackson.databind.deser.std.NumberDeserializers$LongDeserializer.deserialize(NumberDeserializers.java:557)
+	at com.fasterxml.jackson.databind.deser.std.NumberDeserializers$LongDeserializer.deserialize(NumberDeserializers.java:535)
+	at com.fasterxml.jackson.databind.deser.impl.FieldProperty.deserializeAndSet(FieldProperty.java:138)
+	at com.fasterxml.jackson.databind.deser.BeanDeserializer.vanillaDeserialize(BeanDeserializer.java:288)
+	at com.fasterxml.jackson.databind.deser.BeanDeserializer.deserialize(BeanDeserializer.java:151)
+	at com.fasterxml.jackson.databind.ObjectMapper._readMapAndClose(ObjectMapper.java:4014)
+	at com.fasterxml.jackson.databind.ObjectMapper.readValue(ObjectMapper.java:3085)
+	at org.springframework.http.converter.json.AbstractJackson2HttpMessageConverter.readJavaType(AbstractJackson2HttpMessageConverter.java:239)
+	... 83 common frames omitted
+2026-07-06 19:16:59.219.XNIO-1 task-12> INFO  T[260706191659-9149faf] U[] M[] - [CLIENT-RES] POST /van/order 200 9ms	{"code":"22_9001_000","message":"?„œë²??˜¤ë¥?"}
