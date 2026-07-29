@@ -136,7 +136,7 @@ java -jar van-service.jar \
 
 ## 2. 시퀀스 다이어그램
 
-### 2.1 정상 승인 (Happy Path)
+### 2.1 정상 승인
 
 ```mermaid
 sequenceDiagram
